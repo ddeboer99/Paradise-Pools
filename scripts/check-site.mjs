@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { routePaths } from '../src/data/routes.js';
+import { routePaths, indexablePaths } from '../src/data/routes.js';
 import { poolModels, comparePoolModels } from '../src/data/pools.js';
 import galleryPhotos from '../src/data/gallery.json' with { type: 'json' };
 import { legacyShortlinks } from '../src/data/legacy-shortlinks.js';
@@ -22,7 +22,20 @@ for (const path of paths) {
   assert.ok(title && !titles.has(title), `${path}: unique title`);
   titles.add(title);
   assert.match(html, /<meta name="description" content="[^"]+"/, `${path}: description`);
-  assert.ok(html.includes(`rel="canonical" href="${origin}${path}"`), `${path}: canonical`);
+  if (indexablePaths.includes(path)) {
+    assert.ok(html.includes(`rel="canonical" href="${origin}${path}"`), `${path}: canonical`);
+  } else {
+    assert.match(html, /name="robots" content="noindex, nofollow"/, `${path}: retained noindex policy`);
+    assert.ok(!html.includes('rel="canonical"'), `${path}: no indexing canonical`);
+  }
+  for (const icon of ['/assets/favicon.png', '/assets/apple-touch-icon.png']) {
+    assert.ok(html.includes(`href="${icon}"`), `${path}: brand icon declared`);
+  }
+  const shareImage = new URL(html.match(/property="og:image" content="([^"]+)"/)?.[1]);
+  assert.equal(shareImage.protocol, 'https:');
+  assert.ok(shareImage.pathname.startsWith('/assets/'));
+  await access(`dist${shareImage.pathname}`);
+  assert.match(html, /name="twitter:card" content="summary_large_image"/);
   assert.ok(!html.includes('href="#/'), `${path}: no hash-router navigation`);
   assert.ok(!html.includes('undefined'), `${path}: no missing template variables`);
   assert.match(html, /<main[^>]*>[\s\S]*<h1/, `${path}: content rendered without JavaScript`);
@@ -49,7 +62,7 @@ for (const src of assets) await access(`dist${src}`);
 // optimized /assets/ variants. No remote requests are needed during a build.
 const preservedPaths = new Set();
 for (const asset of legacyMedia.assets) {
-  assert.match(asset.path, /^\/wp-content\/uploads\/[a-zA-Z0-9_/-]+\.(jpg|jpeg|png)$/);
+  assert.match(asset.path, /^\/wp-content\/uploads\/[a-zA-Z0-9_/-]+\.(jpg|jpeg|png|pdf)$/);
   assert.ok(!preservedPaths.has(asset.path), `Unique legacy media path: ${asset.path}`);
   preservedPaths.add(asset.path);
   for (const directory of ['public', 'dist']) {
@@ -63,7 +76,7 @@ for (const [path, html] of documents) {
     if (!href.startsWith('/') && !href.startsWith('#')) continue;
     const target = new URL(href, `${origin}${path}`);
     if (target.pathname.startsWith('/_astro/')) continue;
-    if (galleryPhotos.some(photo => photo.originalPath === target.pathname)) {
+    if (target.pathname.startsWith('/assets/') || galleryPhotos.some(photo => photo.originalPath === target.pathname)) {
       await access(`dist${target.pathname}`);
       continue;
     }
@@ -74,8 +87,8 @@ for (const [path, html] of documents) {
 // These destinations existed on the live WordPress site. They must remain
 // present even if no new navigation link happens to reference the fragment.
 const retainedAnchors = {
-  '/pool-construction/': ['rectangle', 'freeform', 'tanning-ledges', 'spas', 'color-finish', 'tile-options'],
-  '/service/': ['automatic-pool-covers', 'equipment-repair', 'pool-inspections'],
+  '/pool-construction/': ['pool-designs-style', 'rectangle', 'freeform', 'tanning-ledges', 'spas', 'color-finish', 'tile-options'],
+  '/service/': ['automatic-pool-covers', 'equipment-repair', 'pool-inspections', 'replacement-liners'],
 };
 for (const [path, ids] of Object.entries(retainedAnchors)) {
   for (const id of ids) assert.ok(documents.get(path).includes(`id="${id}"`), `${path}#${id}: retained legacy section`);
@@ -101,11 +114,11 @@ const seasonal = documents.get('/service/pool-opening-and-closing-contract/');
 assert.ok(seasonal, 'Retain the existing seasonal page address');
 assert.ok(seasonal.includes('href="/contact/?topic=Pool%20service%20or%20repair#contact-inquiry"'), 'Seasonal inquiries use the existing contact flow');
 assert.ok(!seasonal.includes('<form'), 'Seasonal page does not introduce a separate contract or ordering form');
-for (const path of paths) assert.ok(sitemap.includes(`<loc>${origin}${path}</loc>`), `${path}: in sitemap`);
+for (const path of paths) assert.equal(sitemap.includes(`<loc>${origin}${path}</loc>`), indexablePaths.includes(path), `${path}: sitemap matches indexing policy`);
 // A future content edit must not leave a configured shortcut pointing at 404.
 for (const [id, path] of Object.entries(legacyShortlinks)) {
   assert.ok(paths.has(path), `WordPress ?p=${id}: retained destination exists`);
-  assert.ok(sitemap.includes(`<loc>${origin}${path}</loc>`), `WordPress ?p=${id}: destination in sitemap`);
+  assert.equal(sitemap.includes(`<loc>${origin}${path}</loc>`), indexablePaths.includes(path), `WordPress ?p=${id}: destination indexing policy`);
 }
 const functionRoutes = JSON.parse(await readFile('dist/_routes.json', 'utf8'));
 assert.deepEqual(functionRoutes.include, ['/', '/api/*'], 'Only homepage shortcuts and form APIs invoke Pages Functions');
@@ -115,7 +128,11 @@ for (const host of [':project.pages.dev', ':deployment.:project.pages.dev']) {
   assert.ok(previewHeaders.includes(`https://${host}/*\n  X-Robots-Tag: noindex, nofollow`), `${host}: preview header is deployed`);
 }
 const staticRedirects = (await readFile('dist/_redirects', 'utf8')).split('\n').map(line => line.trim()).filter(line => line && !line.startsWith('#'));
-assert.deepEqual(staticRedirects, ['/sitemap_index.xml /sitemap.xml 301', '/page-sitemap.xml /sitemap.xml 301'], 'Only approved sitemap aliases are explicit static redirects');
+assert.deepEqual(staticRedirects, [
+  '/sitemap_index.xml /sitemap.xml 301', '/page-sitemap.xml /sitemap.xml 301',
+  '/pool-supplies-and-products /pool-chemicals/ 301', '/pool-supplies-and-products/ /pool-chemicals/ 301',
+  '/gallery /photo-gallery/ 301', '/gallery/ /photo-gallery/ 301',
+], 'Only confirmed sitemap and backup aliases are explicit static redirects');
 const notFound = await readFile('dist/404.html', 'utf8');
 assert.match(notFound, /noindex/);
 assert.ok(!notFound.includes('rel="canonical"'));
@@ -123,6 +140,8 @@ const preview = process.env.PUBLIC_SITE_INDEXABLE !== 'true';
 if (preview) {
   for (const [path, html] of documents) assert.match(html, /name="robots" content="noindex, nofollow"/, `${path}: preview excluded from indexing`);
 } else {
-  for (const [path, html] of documents) assert.doesNotMatch(html, /name="robots" content="[^"]*noindex/, `${path}: approved production pages are indexable`);
+  for (const [path, html] of documents) {
+    if (indexablePaths.includes(path)) assert.doesNotMatch(html, /name="robots" content="[^"]*noindex/, `${path}: approved production pages are indexable`);
+  }
 }
 console.log(`Passed: ${paths.size} static pages, ${assets.size} responsive image assets, ${preservedPaths.size} preserved legacy media files, image dimensions, metadata, internal links/anchors, sitemap, 404 and ${preview ? 'preview noindex' : 'production'} checks.`);

@@ -14,5 +14,12 @@ export const routePaths = {
   "photo-gallery": "/photo-gallery/",
   "seasonal-service": "/service/pool-opening-and-closing-contract/",
   "privacy-policy": "/privacy-policy/",
+  "image-use": "/image-license-and-use/",
   "contact": "/contact/"
 };
+
+// This informational page was noindex on the original site as well.
+export const noindexRoutes = new Set(['image-use']);
+export const indexablePaths = Object.entries(routePaths)
+  .filter(([route]) => !noindexRoutes.has(route))
+  .map(([, path]) => path);

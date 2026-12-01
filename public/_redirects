@@ -2,6 +2,12 @@
 /sitemap_index.xml /sitemap.xml 301
 /page-sitemap.xml /sitemap.xml 301
 
+# Confirmed in RGB's November 19 WordPress .htaccess backup.
+/pool-supplies-and-products /pool-chemicals/ 301
+/pool-supplies-and-products/ /pool-chemicals/ 301
+/gallery /photo-gallery/ 301
+/gallery/ /photo-gallery/ 301
+
 # Retained directory pages use Pages' native permanent slash normalization.
 # WordPress ?p= links are handled by functions/index.js, not this file.
 # Do not add homepage catch-alls or redirects for unresolved legacy pages.

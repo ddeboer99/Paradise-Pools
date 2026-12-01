@@ -1,6 +1,6 @@
 // WordPress IDs observed on the existing live website, with retained pages.
 // Add a mapping only once the corresponding content/URL decision is confirmed.
-// IDs 6141 (BioGuard terms), 6745 (chemical orders), and 6173 (image use)
+// IDs 6141 (BioGuard terms) and 6745 (chemical orders)
 // remain unresolved and intentionally have no redirect yet.
 export const legacyShortlinks = Object.freeze({
   '5560': '/pool-construction/',
@@ -11,4 +11,5 @@ export const legacyShortlinks = Object.freeze({
   '5971': '/service/pool-opening-and-closing-contract/',
   '6064': '/photo-gallery/',
   '6113': '/privacy-policy/',
+  '6173': '/image-license-and-use/',
 });

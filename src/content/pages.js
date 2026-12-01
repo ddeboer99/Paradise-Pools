@@ -97,7 +97,7 @@ export const pages = {
       render: homePage
     },
     "new-pools": {
-      title: "Pool Construction & Latham Fiberglass Pools | Paradise Pools",
+      title: "Latham Fiberglass Pool Construction | Paradise Pools",
       description: "Explore Latham fiberglass pool models, colors and upgrades with Paradise Pools. Serving Michiana with pool construction since 1963.",
       eyebrow: "Latham fiberglass pools · Michiana since 1963",
       heading: "Your backyard,\nreimagined.",
@@ -124,7 +124,7 @@ export const pages = {
               <a class="button button-dark" href="#seasonal-pricing-title">View opening & closing rates <span aria-hidden="true">&#8594;</span></a>
               <a class="text-link seasonal-details-link" href="/service/pool-opening-and-closing-contract/">Plan your pool opening or closing <span aria-hidden="true">&#8594;</span></a>
             </article>
-            <article class="service-option liner-service-option">
+            <article class="service-option liner-service-option" id="replacement-liners">
               <p class="eyebrow light">A major part of our service work</p>
               <h2 id="liner-replacement-title">Vinyl liner replacement</h2>
               <p>Paradise Pools replaces more than 50 vinyl liners each year. Our experienced team helps existing vinyl-liner pool owners with measuring and fitting for a replacement.</p>
@@ -218,8 +218,8 @@ export const pages = {
       render: aboutPage
     },
     locations: {
-      title: "Paradise Pools Retail Locations | Elkhart & Granger, Indiana",
-      description: "Visit Paradise Pools retail locations in Elkhart or Granger for experienced pool, water and equipment advice, on-site water testing and BioGuard solutions.",
+      title: "Elkhart & Granger Pool Stores | Paradise Pools",
+      description: "Visit Paradise Pools in Elkhart or Granger for pool supplies, equipment advice, on-site water testing and BioGuard water care.",
       eyebrow: "Retail locations · Elkhart & Granger",
       heading: "Close by,\nall season long.",
       intro: "Our experienced retail teams know pools, water care and equipment. Bring in a water sample for on-site testing and get practical advice on the next step.",
@@ -261,7 +261,7 @@ export const pages = {
     },
     "seasonal-service": {
       title: "Pool Opening & Closing | Paradise Pools",
-      description: "Plan your pool opening or closing with Paradise Pools in Michiana. Explore seasonal service details and contact our team about dates and your pool's needs.",
+      description: "Plan your pool opening or closing with Paradise Pools in Michiana. Explore seasonal services and ask our team about dates and your pool's needs.",
       eyebrow: "Seasonal pool service · Michiana",
       heading: "Pool openings\n& closings.",
       intro: "Prepare your pool for swimming season or winter with help from Paradise Pools. Get in touch early to discuss your pool, cover arrangement and preferred service dates.",
@@ -275,6 +275,13 @@ export const pages = {
       title: "Privacy Policy | Paradise Pools",
       description: "Read how Paradise Pools handles website inquiries and pool owner feedback, the services that process information, and how to contact us about privacy.",
       render: privacyPage
+    },
+    "image-use": {
+      title: "Image Use & Questions | Paradise Pools",
+      description: "Contact Paradise Pools with a question about an image on this website. Include the page address and identify the image so our team can review it.",
+      render: () => `<header class="policy-heading"><p class="eyebrow">Paradise Pools</p><h1>About our website images</h1><p class="policy-intro">Have a question or concern about an image on this website? Please get in touch with our team.</p></header>
+        <div class="policy-layout"><nav class="policy-nav" aria-label="Related information"><p class="eyebrow">Get in touch</p><a href="/contact/">Contact Paradise Pools</a><a href="/about-us/">About our team</a><a href="/privacy-policy/">Privacy policy</a></nav>
+          <article class="policy-content" aria-label="Image questions"><section><h2>Contact us about an image</h2><p>Email <a href="mailto:service@thinkparadisepools.com">service@thinkparadisepools.com</a> or call <a href="tel:+15742642488">(574) 264-2488</a>. Include the page address and describe which image you are asking about so we can review your concern.</p><p>You can also find our store contact information on the <a href="/locations/">retail locations page</a>.</p></section></article></div>`
     },
     contact: {
       title: "Contact Paradise Pools | Pool Quotes & Service Inquiries",
@@ -352,7 +359,7 @@ export const pages = {
   }
 
   function poolShapeGuide() {
-    return `<section class="section pool-shape-guide" aria-labelledby="pool-shapes-title">
+    return `<section class="section pool-shape-guide" id="pool-designs-style" aria-labelledby="pool-shapes-title">
       <p class="eyebrow">Pool designs & styles</p><h2 id="pool-shapes-title">Find your shape.<br>Make it your own.</h2>
       ${serviceCards([
         { id: "rectangle", title: "Rectangular pools", copy: "Explore straight-sided Latham designs, including Olympia and Apollo. Use the catalog's Rectangular shape filter to compare models, sizes and listed features.", href: "#pool-models", link: "Browse pool models" },

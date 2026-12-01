@@ -8,6 +8,7 @@ const expected = [
   ['5566', '/pool-chemicals/'], ['5569', '/granger-store/'],
   ['5573', '/elkhart-store/'], ['5971', '/service/pool-opening-and-closing-contract/'],
   ['6064', '/photo-gallery/'], ['6113', '/privacy-policy/'],
+  ['6173', '/image-license-and-use/'],
 ];
 function context(path, method = 'GET', headers = {}) {
   return {
@@ -16,7 +17,7 @@ function context(path, method = 'GET', headers = {}) {
   };
 }
 
-test('all eight confirmed WordPress links permanently redirect on GET and HEAD', async () => {
+test('all confirmed WordPress links permanently redirect on GET and HEAD', async () => {
   for (const [id, path] of expected) {
     for (const method of ['GET', 'HEAD']) {
       const result = await onRequest(context(`/?p=${id}`, method));
@@ -39,7 +40,7 @@ test('removes only the legacy ID and preserves unrelated query values', async ()
 
 test('homepage, other paths, unconfirmed IDs and ambiguous requests are not redirected', async () => {
   for (const path of ['/', '/?utm_source=local', '/?topic=Pool+service+or+repair',
-    '/?p=6141', '/?p=6745', '/?p=6173', '/?p=999999', '/?p=', '/?p=5560junk',
+    '/?p=6141', '/?p=6745', '/?p=999999', '/?p=', '/?p=5560junk',
     '/?p=5560&p=5562', '/?p=5560&p=5560', '/?p=__proto__', '/?p=constructor',
     '/?page_id=5560', '/service/?p=5560', '/missing/?p=5560', '/api/contact?p=5560']) {
     const result = await onRequest(context(path));

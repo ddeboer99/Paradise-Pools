@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
-import { routePaths } from '../src/data/routes.js';
+import { routePaths, indexablePaths } from '../src/data/routes.js';
 import { legacyShortlinks } from '../src/data/legacy-shortlinks.js';
 
 // Run against Wrangler, not Astro preview: the HTTP boundary matters here.
@@ -23,7 +23,8 @@ async function request(path, method = 'GET') {
   return { response, body };
 }
 function checkPage(body, path) {
-  assert.ok(body.includes(`rel="canonical" href="${origin}${path}"`), `${path}: final canonical`);
+  if (indexablePaths.includes(path)) assert.ok(body.includes(`rel="canonical" href="${origin}${path}"`), `${path}: final canonical`);
+  else assert.ok(!body.includes('rel="canonical"'), `${path}: noindex information page`);
   assert.match(body, /name="robots" content="noindex, nofollow"/, `${path}: local preview noindex`);
   assert.equal((body.match(/<h1(?:\s|>)/g) || []).length, 1, `${path}: actual page content`);
 }
@@ -38,8 +39,8 @@ async function checkRedirect(source, destination, expectedStatus, method = 'GET'
     if (target.pathname === '/sitemap.xml') {
       assert.match(final.response.headers.get('content-type'), /xml/);
       assert.ok(final.body.includes('<urlset'));
-      assert.equal((final.body.match(/<loc>/g) || []).length, pagePaths.length);
-      for (const path of pagePaths) assert.ok(final.body.includes(`<loc>${origin}${path}</loc>`));
+      assert.equal((final.body.match(/<loc>/g) || []).length, indexablePaths.length);
+      for (const path of indexablePaths) assert.ok(final.body.includes(`<loc>${origin}${path}</loc>`));
     } else checkPage(final.body, target.pathname);
   }
 }
@@ -53,6 +54,16 @@ for (const source of ['/sitemap_index.xml', '/page-sitemap.xml']) {
   await checkRedirect(source, '/sitemap.xml', 301);
   await checkRedirect(source, '/sitemap.xml', 301, 'HEAD');
   await checkRedirect(`${source}?review=local`, '/sitemap.xml?review=local', 301);
+}
+for (const [source, destination] of [
+  ['/pool-supplies-and-products', '/pool-chemicals/'],
+  ['/gallery', '/photo-gallery/'],
+]) {
+  for (const suffix of ['', '/']) {
+    await checkRedirect(`${source}${suffix}`, destination, 301);
+    await checkRedirect(`${source}${suffix}`, destination, 301, 'HEAD');
+    await checkRedirect(`${source}${suffix}?utm_source=legacy&tag=one&tag=two`, `${destination}?utm_source=legacy&tag=one&tag=two`, 301);
+  }
 }
 // Verify Pages' existing normalization instead of duplicating it in _redirects.
 for (const path of pagePaths.filter(path => path !== '/')) {
@@ -68,13 +79,14 @@ for (const path of pagePaths) {
 }
 // Preserve ordinary query use, and make the unfinished WordPress IDs explicit.
 // Their current homepage fallback is NOT a completed migration or retirement.
-for (const path of ['/?utm_source=local', '/?topic=Pool+service+or+repair', '/?p=6141', '/?p=6745', '/?p=6173', '/?p=999999', '/?p=5560&p=5562', '/service/?p=5560']) {
+for (const path of ['/?utm_source=local', '/?topic=Pool+service+or+repair', '/?p=6141', '/?p=6745', '/?p=999999', '/?p=5560&p=5562', '/service/?p=5560']) {
   const { response } = await request(path);
   assert.equal(response.headers.has('location'), false, `${path}: no guessed redirect`);
 }
-for (const path of ['/chemical-order-request-form/', '/image-license-and-use/',
+for (const path of ['/chemical-order-request-form/',
   '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/',
-  '/service/pool-maintenance-contract/', '/not-a-real-paradise-page/', '/missing/?p=5560']) {
+  '/service/pool-maintenance-contract/', '/home-hidden/', '/pool-construction-test/',
+  '/gallery/not-a-real-album/', '/not-a-real-paradise-page/', '/missing/?p=5560']) {
   const { response, body } = await request(path);
   assert.equal(response.status, 404, `${path}: no homepage catch-all`);
   assert.match(body, /noindex/);
@@ -87,8 +99,9 @@ for (const path of ['/api/contact', '/api/feedback']) {
 const report = {
   checkedAt: new Date().toISOString(), base: base.origin,
   confirmedShortlinks: Object.keys(legacyShortlinks).length, sitemapAliases: 2,
+  backupPageAliases: 2,
   nativeSlashAliases: pagePaths.length - 1, retainedPages: pagePaths.length,
-  pendingShortlinks: ['6141', '6745', '6173'],
+  pendingShortlinks: ['6141', '6745'],
   scope: 'Local Wrangler HTTP checks only. No deployment, production host/TLS test or form delivery.',
   results,
 };
@@ -96,5 +109,5 @@ if (reportPath) {
   await mkdir(dirname(reportPath), { recursive: true });
   await writeFile(reportPath, `${JSON.stringify(report, null, 2)}\n`);
 }
-console.log(`Passed: ${results.length} HTTP checks; 8 WordPress redirects, 2 sitemap redirects, ${report.nativeSlashAliases} native slash redirects, ${pagePaths.length} retained pages, preview noindex, real 404s and unchanged API routing.`);
-console.log('Three unresolved WordPress IDs still fall through; their target decisions remain a launch gate.');
+console.log(`Passed: ${results.length} HTTP checks; ${report.confirmedShortlinks} WordPress redirects, 2 sitemap redirects, 2 backup page aliases (with/without slash), ${report.nativeSlashAliases} native slash redirects, ${pagePaths.length} retained pages, preview noindex, real 404s and unchanged API routing.`);
+console.log('Two unresolved WordPress IDs still fall through; Bryan requested leaving their target decisions pending.');

@@ -1,7 +1,7 @@
 {
   "source": "https://thinkparadisepools.com",
   "capturedOn": "2026-11-11",
-  "scope": "Public images referenced by the bounded live-page capture; not a complete WordPress export or rights approval.",
+  "scope": "Bounded live-page image capture plus all 252 original WordPress attachment files from the 2026-11-19 RGB backup. Includes historical media; not a current product catalog, complete generated-size inventory, or rights approval.",
   "assets": [
     {
       "path": "/wp-content/uploads/acapulco_paradise-pools.jpg",
@@ -4623,6 +4623,1602 @@
       "width": 955,
       "height": 660,
       "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/carmel_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/carmel_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 59241,
+      "sha256": "d26940dc16fd3583c0c22ab0e6451ca51392cb42fb5d7e06975519811f87d63a",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/traditional-freeform-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/traditional-freeform-icon.png"
+      ],
+      "bytes": 23579,
+      "sha256": "6a717a561c2a1098938e3820430d7017608532bc1b3fd2ca1a0cf929d917991e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/whisper-white_gel-coat_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/whisper-white_gel-coat_paradise-pools.jpg"
+      ],
+      "bytes": 27285,
+      "sha256": "6f28d503847276e2c84be5b99a0fc0db25ac25c4fbe1f3d116c01490fc9912ee",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-icon-2020.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-icon-2020.png"
+      ],
+      "bytes": 1770,
+      "sha256": "7d96be83d12402a8f5cba1a2b6591c06b3b56995bb7f8cc56a0256fa55ee6d60",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_barcelona_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_barcelona_paradise-pools.jpg"
+      ],
+      "bytes": 53384,
+      "sha256": "5acb709e74912626f8ee0b5a9d7b3677c7c075ee410425c15159ae8206ed24e4",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/persian_diamond-series_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/persian_diamond-series_paradise-pools.jpg"
+      ],
+      "bytes": 105782,
+      "sha256": "f458ed5a0c2077cb274230b3014c5a79877f3a8d4aafcf7bee02fb4b3336f59e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/sea-breeze_kidney-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/sea-breeze_kidney-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 56305,
+      "sha256": "17a474729f240f8062403d80e4cd467374a90beed4e5309dc1138ee94a65bfd0",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools_slider.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools_slider.jpg"
+      ],
+      "bytes": 316446,
+      "sha256": "dae7847797c5b95dbf9423fd824771170216331e921a548802dd2916d2f5c5da",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 1920,
+      "height": 700,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/2019-Kafko-Liners.pdf",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/2019-Kafko-Liners.pdf"
+      ],
+      "bytes": 11457787,
+      "sha256": "ff42f3216408301dc602548ad241892e1a3dd6e1390d578163ad4cb3b971d84e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "application/pdf",
+      "format": "pdf"
+    },
+    {
+      "path": "/wp-content/uploads/Kafko_Liners.pdf",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/Kafko_Liners.pdf"
+      ],
+      "bytes": 7855043,
+      "sha256": "0c83d9598358edfade17aee0c363565d4497a900c5b1e4ed0d4a273e972ca77f",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "application/pdf",
+      "format": "pdf"
+    },
+    {
+      "path": "/wp-content/uploads/fiji_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/fiji_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 57795,
+      "sha256": "44129089f3e0308736a46d769883d003fc9b18e5d0be59d7a0fcd448f871d330",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/st-lucia_kidney-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/st-lucia_kidney-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 56811,
+      "sha256": "71a4d30cdfa91345b09cc3cd8928f7c371929fc594861ef641eaf8c4a17ec78f",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_island-breeze-2_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_island-breeze-2_paradise-pools.jpg"
+      ],
+      "bytes": 59653,
+      "sha256": "962d03ece160d2bc50a73d726c39290ec69f694a20f50948a2546897e9ff18bb",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_tropicana_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_tropicana_paradise-pools.jpg"
+      ],
+      "bytes": 45782,
+      "sha256": "8ee7b4ed30ae05b04df29c7eff78ee41a5c3fd4f592142ee7fc706d7cb9b2fb1",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/gulfshore_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/gulfshore_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 63424,
+      "sha256": "6d0c9c36a5c83c4632c808eaa2f38c407cf8e66d748e09a02d6504d7fa1a9cae",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools_slider2.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools_slider2.jpg"
+      ],
+      "bytes": 291707,
+      "sha256": "5495a51affc4fbd75212490600e8a0f5441f629b0e6adedb8a52b637aa493a60",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 1920,
+      "height": 700,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/shale-grey-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/shale-grey-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 263729,
+      "sha256": "3c3966e3d816ebb68e77d4041a1299b5c9e8ebcf7569d6cde0877ab88b4d36fe",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/servicesl-submenu-call-to-action_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/servicesl-submenu-call-to-action_paradise-pools.jpg"
+      ],
+      "bytes": 42462,
+      "sha256": "a95610ff030ed2718ac73a88d2413717281ab753bdbf1d42304b5e07f0a63352",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 540,
+      "height": 300,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/jamaica_kidney-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/jamaica_kidney-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 55275,
+      "sha256": "b993ffd46658649f92bed6ac8d4684ee43725e99f71bb078388777187d687dc2",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/key-west-tile_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/key-west-tile_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 40035,
+      "sha256": "e25a0ee58a831fb5eaa1da45e05632d7cf7fdbbd5b775af57c84f2906c3256f7",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_claremont_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_claremont_paradise-pools.jpg"
+      ],
+      "bytes": 51690,
+      "sha256": "3621c0a1f6a376c5d49d90ee9cb069489a78760d341057685056b6a8261a3214",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/cambridge_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/cambridge_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 60531,
+      "sha256": "35cfe613734de35075382e0d6aaac37b3c508499002310655418df74d4ee0862",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-spring-2020-pool-opening.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-spring-2020-pool-opening.png"
+      ],
+      "bytes": 28008,
+      "sha256": "6d1cc578b4181188fc39f6f982ad861ec2d48a0a56e44f13eded22127451d5ed",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 789,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/key-west_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/key-west_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 53794,
+      "sha256": "c502e729efe3cb5744ca1da0443f2adaf841d6f8e74139551fb2290283495c62",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/classic-pool-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/classic-pool-icon.png"
+      ],
+      "bytes": 22545,
+      "sha256": "910d73341ac3fa4247b91e7d3ac18aacdf9595e551fcd6d7e00f335045a1ffdf",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/cezanne-glass_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/cezanne-glass_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 23551,
+      "sha256": "7abf9a9284e209a97425be75aeb15ed6b9c41699dfa03eaac06d2dfa715b564d",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-snowing.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-snowing.png"
+      ],
+      "bytes": 162602,
+      "sha256": "edbe25cf4fae6ec71487f5fbc1ea4d858d842ae4be380c1f27ec16bc12e62ca3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 789,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/aruba_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/aruba_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 59161,
+      "sha256": "43b8b4a9348c021312e6a6c0d361ad41afe4ad50a6be3e76011b3b5c1b099e23",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/whisper-white-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/whisper-white-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 97341,
+      "sha256": "860ebaa6db786caca57b04e616201edf8557472afbd0a38403e76a7bc0da27fb",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rainforest-tile_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rainforest-tile_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 49007,
+      "sha256": "8773af0979b6a2723de302cecddc0cbb8c3fc159a28b16a2435d7f2414e3fe60",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/trinidad_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/trinidad_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 65385,
+      "sha256": "f6f0d021a02ad1568ce46eae72e1678838a93cbbd54c7ba58ecdcfbf335bd1c7",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_delray_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_delray_paradise-pools.jpg"
+      ],
+      "bytes": 47713,
+      "sha256": "e2065cabcd7f53b0963852f103beccf81a8f5919b2a3abd31b0f74da267634e0",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 153165,
+      "sha256": "2374069f70027c6420ed7d26c8075854ef3648c8290c3b04ebb94ddca02d91e8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/bio-guard-pool-chemicals-paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/bio-guard-pool-chemicals-paradise-pools.jpg"
+      ],
+      "bytes": 43159,
+      "sha256": "5ce61f9fc8b290f2d90d9f54093526bf9557cc61745d540636e45890d208f315",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 975,
+      "height": 390,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/coronado_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/coronado_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 56027,
+      "sha256": "389b72b9e464fd5487c3003c3b7dac2873973937fcdcb70090005e7a3fff973a",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/tanning-ledge-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/tanning-ledge-icon.png"
+      ],
+      "bytes": 22225,
+      "sha256": "bcda5fd81ebed333ad821163b19147a6abc8dded6b6a286ba71275e07ae467a3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/geosheen-tile_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/geosheen-tile_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 88920,
+      "sha256": "83bb962481c791646de3cf6cb6c03bb6c05773ac0dfd4fcccf7ab9d8d7de3317",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/maui_kidney-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/maui_kidney-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 51065,
+      "sha256": "78dc3410305bc76d09206d157c78972ffc856dfcdfb7a5262d15e1297c3756d3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/laguna-deluxe_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/laguna-deluxe_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 66286,
+      "sha256": "9ddaf4ba8b8906d992c77bb89d55339fa08745fe8b5a58ac6c8026a41ef0c9ee",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/granite_crystite-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/granite_crystite-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 121190,
+      "sha256": "b011ba7b92557c759c357a636205e8286b9fa7dc7796aabaddfe1c5d71196fce",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 134178,
+      "sha256": "677b45ba555b277a40616900d922d729224f0796c44ce15ec008f3bd0db63aa8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/panama-2_lap-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/panama-2_lap-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 60813,
+      "sha256": "2c210ffee04cbbb324161a20021a4bbcd920353bc7e295d5015460283d91513f",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/chesapeake_classic-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/chesapeake_classic-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 59426,
+      "sha256": "4c14722b5c2345d9165f2dbf825da76fa4a1ff48a7cfe8e09c06d50ac68fee22",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/valencia_kidney-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/valencia_kidney-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 55145,
+      "sha256": "927190352b804fe55b5c297284625560fa2dca47c03d0c4ea1453f2e5ed926b1",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/viking-blue_gel-coat_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/viking-blue_gel-coat_paradise-pools.jpg"
+      ],
+      "bytes": 50815,
+      "sha256": "eb8db1e0de94adeda7cd72d89c80097ede9f88744a1ddb1eb86c609bc5dad180",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-snow.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-snow.png"
+      ],
+      "bytes": 162831,
+      "sha256": "ee5b8ac871f11d3f263f9df5c5e82ada0f1e05bec817acfae036a1ac7393ad1a",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 789,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/spa-icon-2020.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/spa-icon-2020.png"
+      ],
+      "bytes": 1914,
+      "sha256": "c3df757d0cb613cf2fa0de67837cf5b9ac402fb3551fa6017fdcd030a6e3f8b6",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/montego_classic-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/montego_classic-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 56308,
+      "sha256": "46369ee758df12dc1587ecdc20d44e6c527382c56113603d9492ce671a5064f6",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/kidney-pool-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/kidney-pool-icon.png"
+      ],
+      "bytes": 24036,
+      "sha256": "b2f498ad208947ef72687f11cd35ccb5a0faedfc94d815618b127e7cb6cf8f80",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/shale-grey-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/shale-grey-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 271507,
+      "sha256": "19247b0429f587a4753373f30cd0dc9d9c137e214681dcabaf6ebf11dd2c8b5c",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/2020-annual-spring-sale_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/2020-annual-spring-sale_paradise-pools.jpg"
+      ],
+      "bytes": 192362,
+      "sha256": "5160afb9ea266c87a3d74dbe47ac8f32a2228ec0c9d4f06fa2775a01aacd31a8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 1920,
+      "height": 740,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 145232,
+      "sha256": "e8d0b8ec0a7fda594e61b1e7bb246bdfea2d00504f11be5c5b2d5272b22a1a2c",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/coastal-bronze-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/coastal-bronze-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 255674,
+      "sha256": "90507590495a74dc1487f2a5c5a5202fbec05424e36f3a4ef54fa885263ee4f6",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/laguna_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/laguna_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 62436,
+      "sha256": "09a6764c38cd11b2a90250f77d940b4b227b8aef107198cc5bf3d565ae27f2d3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/venice_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/venice_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 63798,
+      "sha256": "8f1c3ab024b40e12d0adf8be28fd7aca6fbef7304d2282f55118650f22489d5b",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/martinique-tile_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/martinique-tile_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 36447,
+      "sha256": "5c90b3d886cd01254d293cfb31c1f0e0e9b7738ed37400ed5694b7b7b49e08d1",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/hermosa-tanning-ledges-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/hermosa-tanning-ledges-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 62432,
+      "sha256": "373367525e49985874bb4ed4820c6ad456a30a6905a0579ad8323bcf458606c8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/sapphire-blue-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/sapphire-blue-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 305583,
+      "sha256": "ff68ee0082fbbd59dc84a00961c77eb4a5443eff6ed802cdb31dd220290292be",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-long-with-snow.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-long-with-snow.png"
+      ],
+      "bytes": 160662,
+      "sha256": "10961f534710ba2cc055bfc186f1d16fa7278d93bb0baf61db91e0f97620ceb9",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 789,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-annual-spring-chemical-sale.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-annual-spring-chemical-sale.jpg"
+      ],
+      "bytes": 109108,
+      "sha256": "d8cb4baf5682ac437d48a365e2173c5261ed96cd899f832ea1cdac1b883ac09d",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 955,
+      "height": 420,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-long.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals-long.png"
+      ],
+      "bytes": 152933,
+      "sha256": "f1b63019415c06caf3b6d278072c016e32474a2790c4ba46f3a52daa6cc986ba",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 789,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/coastal-bronze-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/coastal-bronze-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 274819,
+      "sha256": "82023e538b73341e079e8753e4c1809e426791a3396660f8e07602bce5fa0ea9",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/maya_diamond-series_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/maya_diamond-series_paradise-pools.jpg"
+      ],
+      "bytes": 103422,
+      "sha256": "9d575b17f0ea82b5db974b9035e188170bc9951743573a5658e2f835746b11ab",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_milan_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_milan_paradise-pools.jpg"
+      ],
+      "bytes": 44500,
+      "sha256": "61f0b6884aef4a2b2ea1f141873561080cb6eee3cbf5535201477aabac312f3e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/clearwater_classic-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/clearwater_classic-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 50924,
+      "sha256": "f3cb18b91df0f1e662cbd8c23e43c19b0a245566cbd38d2339f915e6ba678bc3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/pebble-beach_crystite-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/pebble-beach_crystite-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 134562,
+      "sha256": "18fe05144e8d7a73f5392ad8932edf164203d6e2e92b36cc50644bc807b4a5c5",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/sapphire-blue-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/sapphire-blue-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 283257,
+      "sha256": "747a4e56c0ffb2f5ebef58a0b84737ff6fb8c2f2bcb22d9346ea072efd60e34e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/pool-opening-closing_paradise-pools-indiana.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/pool-opening-closing_paradise-pools-indiana.jpg"
+      ],
+      "bytes": 108424,
+      "sha256": "cb86f0eaa5a2a2b19e20ce34f2d2ec31072e4fc0f6655f3397eca3a0c50e3040",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 955,
+      "height": 420,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_olympia_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_olympia_paradise-pools.jpg"
+      ],
+      "bytes": 59493,
+      "sha256": "848404fc7559e5a8bf2a56e5a642ae15790a871968ab1d19881aa3a0149928a4",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/ocean-blue-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/ocean-blue-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 298838,
+      "sha256": "07bf55d5e7eca7c882acf460af9cee0601d7109d29c980e3c26c50e40c11a64b",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/azure_diamond-series_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/azure_diamond-series_paradise-pools.jpg"
+      ],
+      "bytes": 108435,
+      "sha256": "f3674d5288248879e76c06b3b358bae8caee050d2d2622e2004ade7600cedf9e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_ocean-breeze_paradise-pools-1.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_ocean-breeze_paradise-pools-1.jpg"
+      ],
+      "bytes": 76182,
+      "sha256": "8d33e8df5438692c24df8ce3a0d99426eb240667e9f4efa1594c123d9f579469",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/bioguard-true-blue-promise-paradise-pools-indiana.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/bioguard-true-blue-promise-paradise-pools-indiana.jpg"
+      ],
+      "bytes": 33565,
+      "sha256": "a509471f6080cfb785964c4db39067894dd0c12c19d0770d3c4c8393b1f99ffa",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 620,
+      "height": 243,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_empress_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_empress_paradise-pools.jpg"
+      ],
+      "bytes": 60040,
+      "sha256": "5e8521f76c0f9f9d10c569d52deacae0fd8ecba55d7e8ef966b53bcf736b58b1",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/modern-freeform-pool-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/modern-freeform-pool-icon.png"
+      ],
+      "bytes": 24054,
+      "sha256": "8c722fd9e7aecdfc56d1908ce620ea458d8b43df7288bca1000dae6810010133",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/freeform-icon-2020.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/freeform-icon-2020.png"
+      ],
+      "bytes": 1942,
+      "sha256": "5010ce444836b7144e42d99ab9447014de14db56f62143e1f8c1af0ae9a2afb2",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/paradise-pools-winter-2019-winter-chemicals.png"
+      ],
+      "bytes": 150225,
+      "sha256": "bda240a1dd3ad19277746d7dad90bb8fd33fc41bf44fde9694451ab714e7f892",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 600,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/cancun_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/cancun_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 62827,
+      "sha256": "14f89cfcc2e6057f8de2785448ad0c8963c547ca62d2e3c5f8be389ace46ec81",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_majesty_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_majesty_paradise-pools.jpg"
+      ],
+      "bytes": 56916,
+      "sha256": "fc1a834429fcab309d0713299acfe4fc2f6beda07290ba30f8f8ab758e9ac5a8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/mediterranean_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/mediterranean_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 58035,
+      "sha256": "56ddc90169f76ccb0e4b328047c98022366be620077a276fd948f1a247a1e62e",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_kingston_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_kingston_paradise-pools.jpg"
+      ],
+      "bytes": 52887,
+      "sha256": "6f0ab5ff5cc7cc7b59aa2db07065ad24e24a7e153362c8f344f543bc8e770287",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/lap-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/lap-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 139953,
+      "sha256": "64fc1f20ef30d3917594e57d0e6458744981931a490af0f496311f00f71057c8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/baja_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/baja_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 56313,
+      "sha256": "c25a48ef30c6a3214f86ca6e3253330a3f27f40371a734d2fd5d35b462c8dfaf",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/malibu_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/malibu_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 67819,
+      "sha256": "6b40446e35b34d0d0bd3ea932a582e677f4535aebb909fd43e86f84cbe6ce382",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/ocean-blue-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/ocean-blue-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 286377,
+      "sha256": "0f09dc6a76137585bf6e4303562d137521ec76e31e3fdec13e92dd032a92b84c",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_st-thomas_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_st-thomas_paradise-pools.jpg"
+      ],
+      "bytes": 54992,
+      "sha256": "4aa8e23f08b958ffff2cb7c0a7481045222a5ba51dc1536d0875a3bec90e4fa0",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/lap-pool-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/lap-pool-icon.png"
+      ],
+      "bytes": 21496,
+      "sha256": "f47ff940508020d727244ec1697a71d3919ce91c6781d795aa8d5b87d24b4f31",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_monaco_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_monaco_paradise-pools.jpg"
+      ],
+      "bytes": 58470,
+      "sha256": "5c4f0b6eb5efa7c80fd181ac2e7dae6bdd89500fe1f4a59d7779fc49d04b188f",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/pearl-white-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/pearl-white-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 234274,
+      "sha256": "0088f7ac5b4c4d7d010e4808ae82b6d34d81ce3a5bf164f9f64ae50aab0b3346",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/plam-tree-favicon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/plam-tree-favicon.png"
+      ],
+      "bytes": 45225,
+      "sha256": "eb0ef3b6c698b086a7fe86d44a55cd92b110cfe99c6a58f432654d3dd8315cb6",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 512,
+      "height": 512,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/parrot-overlay-background-image.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/parrot-overlay-background-image.jpg"
+      ],
+      "bytes": 40342,
+      "sha256": "d20d662778596fba013de33d6bcca1cf9b8c5d726f582d384bbc84947d178c15",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 970,
+      "height": 605,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/cancun-deluxe_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/cancun-deluxe_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 65727,
+      "sha256": "e4dc1a48d099283d126296bf9e9cdd741ef7a4fafc25c12e26d94183e410c456",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/caribbean_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/caribbean_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 65086,
+      "sha256": "87f9bce3345028639992f1b1618694ebfc2f630711898fbb888c84faf536dc26",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/panama-1_lap-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/panama-1_lap-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 58014,
+      "sha256": "e5e17431c06f20cce5a66d3386df553dab73f9b7858df6d11b83dbed66d34ec7",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/tanning-ledge-icon-2020.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/tanning-ledge-icon-2020.png"
+      ],
+      "bytes": 1566,
+      "sha256": "08ac40a153c9d44c4f927f10f92aed27de7cdf0fd9ba4ab3d57659481d002045",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/freeport_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/freeport_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 58192,
+      "sha256": "b000b6b621bd751c22547ff77e1e36b3b02b3988592f5556c4458392a307271a",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/custom-pool-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/custom-pool-icon.png"
+      ],
+      "bytes": 22651,
+      "sha256": "6897d5edeea64e8b843d2f5c0fc80055ba1d2b9c25c967eed950fad42c917de7",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_ocean-breeze_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_ocean-breeze_paradise-pools.jpg"
+      ],
+      "bytes": 60598,
+      "sha256": "991d58e18fddb27d5a7946f09d0f7abad27fafc8b373f21e9d6eb5f083e20715",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/bermuda_modern-freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/bermuda_modern-freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 67386,
+      "sha256": "cfe22f2104fdb17bbb991c090e3614f5e0e7e03fdba75665c5e2121ecf8dee84",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/triton_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/triton_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 53786,
+      "sha256": "3905453aaa7c3d81a64701e2d83f3acb627cf6c8855f10a025988c3b780e3ec5",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rockport_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rockport_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 64358,
+      "sha256": "6843501dea75c68b7d9a09b4a396f1fa88a98f6a199b07bd8e89f41c19849770",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/oceania_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/oceania_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 54956,
+      "sha256": "609cc1b1e4998c7244cc25c884b3dcab1e98f472c44c578a523249fe40bdb46c",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/night-sky-g3-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/night-sky-g3-finish_paradise-pools.jpg"
+      ],
+      "bytes": 263196,
+      "sha256": "eb9141cbb3cc5decf07414258e4c3cc4313fe263ed7d152986156d82dce802aa",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/gulf-coast_freeform-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/gulf-coast_freeform-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 67258,
+      "sha256": "709c5f89d07a6e067f8e0a406883ed1f088db67e6d3daff66b468b90e09a5811",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/acapulco_classic-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/acapulco_classic-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 53373,
+      "sha256": "6309ba7c47abbb221ad5a2b84c1d69eb13bb7e4412a211b6d93443b2b3a0d214",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/freeform-pool-design_maui_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/freeform-pool-design_maui_paradise-pools.jpg"
+      ],
+      "bytes": 66907,
+      "sha256": "b6c1ab97cf097a7c24687bab9816ae21a707108a8da5da1f645ba3d0799731af",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/revslider/hodges-overlay-slider/slid-small-rounf.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/revslider/hodges-overlay-slider/slid-small-rounf.png"
+      ],
+      "bytes": 6872,
+      "sha256": "8893c7bf8fffb849d729bbcfe51cd0b54770b9b4175e60832ae3f4d2744d158d",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 181,
+      "height": 181,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/revslider/hodges-overlay-slider/slid-mainround.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/revslider/hodges-overlay-slider/slid-mainround.png"
+      ],
+      "bytes": 3008,
+      "sha256": "683399506bd587a4debe1c82df82c6eb952558c452bb37989f238ffe0e004034",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 244,
+      "height": 214,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/revslider/hodges-shop-slider/shop-linebg.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/revslider/hodges-shop-slider/shop-linebg.png"
+      ],
+      "bytes": 926,
+      "sha256": "726f0013f0d309abba687e913370e9efb6def3d2f7b593e2ab2e04e2fad4b020",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 46,
+      "height": 1,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/servicesl-submenu-call-to-action_paradise-pools.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/servicesl-submenu-call-to-action_paradise-pools.png"
+      ],
+      "bytes": 24908,
+      "sha256": "4281df2acdc4c16141d1b88364d8ddab27ba5dea3cc02d8cc58578bf515b7768",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 600,
+      "height": 300,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/sapphire-blue_crystite-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/sapphire-blue_crystite-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 131223,
+      "sha256": "6a4eea6a0ae28d5727376ed9ef0e1f35014c137f8f4e840687f40eb5c80edaf3",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/cropped-plam-tree-favicon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/cropped-plam-tree-favicon.png"
+      ],
+      "bytes": 26716,
+      "sha256": "d7c98841dc9779857ee24ee9b656f5ef1a464cb0bc4474670d73d4443e49b000",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 512,
+      "height": 512,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/poseidon_custom-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/poseidon_custom-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 55497,
+      "sha256": "fa06ca0adc738dea8f075354e98910d6b9eef1a6debdc7bf3df44c9e18db7449",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/spa-pool-design_superior_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/spa-pool-design_superior_paradise-pools.jpg"
+      ],
+      "bytes": 52476,
+      "sha256": "ec93f4c1feb643b76984c6adeaa895ac261838890a322d156d9bd62250e52ed1",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/night-sky-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/night-sky-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 280300,
+      "sha256": "df2922511b661a2a93d9c1da019ef895be0afb3eef0ca5e6db3349cb34c44a10",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-pool-design_lake-shore_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-pool-design_lake-shore_paradise-pools.jpg"
+      ],
+      "bytes": 46557,
+      "sha256": "e709c55ffabe41dd08d7241dd7373591058dccf117240754a3eafe0603ed4b78",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/pacific-blue_crystite-g2-finish_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/pacific-blue_crystite-g2-finish_paradise-pools.jpg"
+      ],
+      "bytes": 131955,
+      "sha256": "96d5e4f226030a53098fc614a476547fe2c2d68adc36f09b875e333dbca711f2",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/pool-inspections-paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/pool-inspections-paradise-pools.jpg"
+      ],
+      "bytes": 95184,
+      "sha256": "2d31c31f865a8169e12eef7f1f95521c64f34f7b868b015c25ba814ac9968b71",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 1085,
+      "height": 407,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/rectangle-icon.png",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/rectangle-icon.png"
+      ],
+      "bytes": 23198,
+      "sha256": "173e32b8ec6282bbea98862ea4148ee75f5155f25e86e565b741375ef08c7471",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/png",
+      "width": 75,
+      "height": 40,
+      "format": "png"
+    },
+    {
+      "path": "/wp-content/uploads/gemstone-tile_paradise-pools-tile-options.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/gemstone-tile_paradise-pools-tile-options.jpg"
+      ],
+      "bytes": 71529,
+      "sha256": "a860718261eb61be865ee0dfc2d3acc040518e3e0ce5a581f47758ef24908989",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/semi-circle-tanning-ledges-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/semi-circle-tanning-ledges-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 57709,
+      "sha256": "96139d51f829d9b70122e304f217c029912b3567b368fcf62eb55dbe20eb6279",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/spa-pool-design_placid_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/spa-pool-design_placid_paradise-pools.jpg"
+      ],
+      "bytes": 47937,
+      "sha256": "ee227f7e363768342ce47493b06b3c76e4bc913c37575aa70847040554bef4c8",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "format": "jpeg"
+    },
+    {
+      "path": "/wp-content/uploads/santa-barbara_classic-pool-design_paradise-pools.jpg",
+      "sourceUrls": [
+        "https://thinkparadisepools.com/wp-content/uploads/santa-barbara_classic-pool-design_paradise-pools.jpg"
+      ],
+      "bytes": 52066,
+      "sha256": "75fecfbf84ad1120233e85dfe510cbfdd8ee6f790c05f41b886d678443555dff",
+      "source": "RGB WordPress backup, 2026-11-19",
+      "contentType": "image/jpeg",
+      "width": 800,
+      "height": 600,
+      "format": "jpeg"
     }
-  ]
+  ],
+  "reconciledOn": "2026-11-24"
 }

@@ -6,6 +6,7 @@ import '../styles/site.css';
 const { title, description, route, noindex = false } = Astro.props;
 const indexable = import.meta.env.PUBLIC_SITE_INDEXABLE === 'true' && !noindex;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const shareImage = new URL('/assets/images/0236-Latham-26-01-corinthian-14-main-SRGB-Medium-7ca06ef0bd2622cc-1024.jpg', import.meta.env.PUBLIC_ASSET_ORIGIN || Astro.site);
 ---
 <!doctype html>
 <html lang="en">
@@ -13,6 +14,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#082c3b" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
     <title>{title}</title>
     <meta name="description" content={description} />
     {!indexable && <meta name="robots" content="noindex, nofollow" />}
@@ -21,6 +24,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content="Paradise Pools" />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="675" />
+    <meta property="og:image:alt" content="Latham Corinthian 14 fiberglass pool" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareImage} />
+    <meta name="twitter:image:alt" content="Latham Corinthian 14 fiberglass pool" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />

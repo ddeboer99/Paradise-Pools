@@ -5,7 +5,7 @@ import { dirname } from 'node:path';
 import sharp from 'sharp';
 import legacyMedia from '../src/data/legacy-media.json' with { type: 'json' };
 
-// Verify originals against the saved capture; never fetch the live site here.
+// Verify originals against the saved capture/backup; never fetch the live site.
 // --base additionally verifies actual static delivery from local Pages.
 const args = process.argv.slice(2);
 const baseArgument = args.find(arg => arg.startsWith('--base='))?.slice(7);
@@ -22,16 +22,23 @@ let cursor = 0;
 async function worker() {
   while (cursor < legacyMedia.assets.length) {
     const asset = legacyMedia.assets[cursor++];
-    assert.match(asset.path, /^\/wp-content\/uploads\/[a-zA-Z0-9_/-]+\.(jpg|jpeg|png)$/);
+    assert.match(asset.path, /^\/wp-content\/uploads\/[a-zA-Z0-9_/-]+\.(jpg|jpeg|png|pdf)$/);
     const original = await readFile(`public${asset.path}`);
     assert.equal(original.length, asset.bytes, asset.path);
     assert.equal(sha256(original), asset.sha256, asset.path);
-    const metadata = await sharp(original, { failOn: 'error' }).metadata();
-    assert.equal(metadata.width, asset.width);
-    assert.equal(metadata.height, asset.height);
-    assert.equal(metadata.format, asset.format);
-    // Decode actual pixels too; dimensions alone can miss truncated images.
-    await sharp(original, { failOn: 'error' }).stats();
+    if (asset.format === 'pdf') {
+      assert.equal(asset.contentType, 'application/pdf');
+      assert.equal(original.subarray(0, 5).toString(), '%PDF-');
+      assert.match(original.subarray(-1024).toString(), /%%EOF/);
+      // Header/end checks plus source hashes are not a full PDF restoration test.
+    } else {
+      const metadata = await sharp(original, { failOn: 'error' }).metadata();
+      assert.equal(metadata.width, asset.width);
+      assert.equal(metadata.height, asset.height);
+      assert.equal(metadata.format, asset.format);
+      // Decode actual pixels too; dimensions alone can miss truncated images.
+      await sharp(original, { failOn: 'error' }).stats();
+    }
     const http = [];
     if (base) {
       for (const source of asset.sourceUrls) {
@@ -40,15 +47,15 @@ async function worker() {
         assert.equal(old.pathname, asset.path);
         const path = `${old.pathname}${old.search}`;
         const response = await fetch(new URL(path, base), { redirect: 'manual', signal: AbortSignal.timeout(15000) });
-        assert.equal(response.status, 200, `${path}: actual image, not redirect/404`);
+        assert.equal(response.status, 200, `${path}: actual file, not redirect/404`);
         const type = response.headers.get('content-type')?.split(';')[0];
-        assert.equal(type, asset.contentType, `${path}: correct image content type`);
+        assert.equal(type, asset.contentType, `${path}: correct content type`);
         const bytes = Buffer.from(await response.arrayBuffer());
         assert.equal(sha256(bytes), asset.sha256, `${path}: HTTP response preserves original bytes`);
         http.push({ path, status: response.status, contentType: type, bytes: bytes.length, sha256: sha256(bytes) });
       }
     }
-    results.push({ path: asset.path, decoded: true, bytes: asset.bytes, width: asset.width, height: asset.height, http });
+    results.push({ path: asset.path, format: asset.format, validation: asset.format === 'pdf' ? 'signature-and-source-hash' : 'decoded-and-source-hash', bytes: asset.bytes, width: asset.width, height: asset.height, http });
     if (results.length % 100 === 0) console.log(`Verified ${results.length}/${legacyMedia.assets.length} legacy files`);
   }
 }
@@ -62,9 +69,10 @@ if (base) {
   await response.body?.cancel();
 }
 const report = { checkedAt: new Date().toISOString(), base: base?.origin || null, files: results.length,
-  bytes: results.reduce((sum, item) => sum + item.bytes, 0), imageRequests: results.reduce((sum, item) => sum + item.http.length, 0), missingPathStatus, results };
+  images: results.filter(item => item.format !== 'pdf').length, pdfs: results.filter(item => item.format === 'pdf').length,
+  bytes: results.reduce((sum, item) => sum + item.bytes, 0), assetRequests: results.reduce((sum, item) => sum + item.http.length, 0), missingPathStatus, results };
 if (reportPath) {
   await mkdir(dirname(reportPath), { recursive: true });
   await writeFile(reportPath, `${JSON.stringify(report, null, 2)}\n`);
 }
-console.log(`Passed: ${report.files} decoded legacy images, ${report.bytes} preserved bytes${base ? `, ${report.imageRequests} exact HTTP responses and a genuine missing-media 404` : ''}.`);
+console.log(`Passed: ${report.images} decoded legacy images and ${report.pdfs} PDF signature/hash checks, ${report.bytes} preserved bytes${base ? `, ${report.assetRequests} exact HTTP responses and a genuine missing-media 404` : ''}.`);
