@@ -88,10 +88,21 @@ export function initializeForms(root) {
     availability.textContent = 'Loading spam protection…';
     try {
       turnstile = await loadTurnstile();
-      widget = turnstile.render(form.querySelector('[data-form-verification]'), {
-        // Compact remains within the form column on small phones, including
-        // after resizing a page that initially loaded on a wide screen.
-        sitekey: siteKey, action: type, theme: 'light', size: 'compact',
+      const holder = form.querySelector('[data-form-verification]');
+      // The wide bar lines up with the form fields but is never narrower than
+      // 300px. Where the form column is narrower (small phones, the two-column
+      // tablet layout), shrink it to fit instead of letting it overflow.
+      const frame = document.createElement('div');
+      frame.style.transformOrigin = 'left top';
+      holder.append(frame);
+      const fit = () => {
+        const scale = Math.min(1, holder.clientWidth / 300);
+        frame.style.width = scale < 1 ? '300px' : '';
+        frame.style.transform = scale < 1 ? `scale(${scale})` : '';
+        holder.style.height = scale < 1 ? `${Math.ceil(frame.offsetHeight * scale)}px` : '';
+      };
+      widget = turnstile.render(frame, {
+        sitekey: siteKey, action: type, theme: 'light', size: 'flexible',
         callback: value => { token = value; button.disabled = busy; availability.hidden = true; },
         'expired-callback': () => {
           token = '';
@@ -105,6 +116,10 @@ export function initializeForms(root) {
           availability.textContent = 'Spam protection is unavailable. Please refresh the page or call (574) 264-2488.';
         },
       });
+      fit();
+      const observer = new ResizeObserver(fit);
+      observer.observe(holder);
+      observer.observe(frame);
     } catch {
       availability.textContent = 'Spam protection could not load. Please refresh the page or call (574) 264-2488.';
     }
