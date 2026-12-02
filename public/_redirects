@@ -8,6 +8,12 @@
 /gallery /photo-gallery/ 301
 /gallery/ /photo-gallery/ 301
 
+# Retired by Daniel on December 1, 2026. Old links land on Pool Chemicals.
+/chemical-order-request-form /pool-chemicals/ 301
+/chemical-order-request-form/ /pool-chemicals/ 301
+/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions /pool-chemicals/ 301
+/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/ /pool-chemicals/ 301
+
 # Retained directory pages use Pages' native permanent slash normalization.
 # WordPress ?p= links are handled by functions/index.js, not this file.
 # Do not add homepage catch-alls or redirects for unresolved legacy pages.

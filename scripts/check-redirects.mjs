@@ -58,6 +58,9 @@ for (const source of ['/sitemap_index.xml', '/page-sitemap.xml']) {
 for (const [source, destination] of [
   ['/pool-supplies-and-products', '/pool-chemicals/'],
   ['/gallery', '/photo-gallery/'],
+  // Retired by Daniel on December 1, 2026.
+  ['/chemical-order-request-form', '/pool-chemicals/'],
+  ['/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions', '/pool-chemicals/'],
 ]) {
   for (const suffix of ['', '/']) {
     await checkRedirect(`${source}${suffix}`, destination, 301);
@@ -83,9 +86,7 @@ for (const path of ['/?utm_source=local', '/?topic=Pool+service+or+repair', '/?p
   const { response } = await request(path);
   assert.equal(response.headers.has('location'), false, `${path}: no guessed redirect`);
 }
-for (const path of ['/chemical-order-request-form/',
-  '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/',
-  '/service/pool-maintenance-contract/', '/home-hidden/', '/pool-construction-test/',
+for (const path of ['/service/pool-maintenance-contract/', '/home-hidden/', '/pool-construction-test/',
   '/gallery/not-a-real-album/', '/not-a-real-paradise-page/', '/missing/?p=5560']) {
   const { response, body } = await request(path);
   assert.equal(response.status, 404, `${path}: no homepage catch-all`);
@@ -99,7 +100,7 @@ for (const path of ['/api/contact', '/api/feedback']) {
 const report = {
   checkedAt: new Date().toISOString(), base: base.origin,
   confirmedShortlinks: Object.keys(legacyShortlinks).length, sitemapAliases: 2,
-  backupPageAliases: 2,
+  backupPageAliases: 2, retiredPageRedirects: 2,
   nativeSlashAliases: pagePaths.length - 1, retainedPages: pagePaths.length,
   pendingShortlinks: ['6141', '6745'],
   scope: 'Local Wrangler HTTP checks only. No deployment, production host/TLS test or form delivery.',
@@ -109,5 +110,5 @@ if (reportPath) {
   await mkdir(dirname(reportPath), { recursive: true });
   await writeFile(reportPath, `${JSON.stringify(report, null, 2)}\n`);
 }
-console.log(`Passed: ${results.length} HTTP checks; ${report.confirmedShortlinks} WordPress redirects, 2 sitemap redirects, 2 backup page aliases (with/without slash), ${report.nativeSlashAliases} native slash redirects, ${pagePaths.length} retained pages, preview noindex, real 404s and unchanged API routing.`);
+console.log(`Passed: ${results.length} HTTP checks; ${report.confirmedShortlinks} WordPress redirects, 2 sitemap redirects, 2 backup page aliases and 2 retired page redirects (with/without slash), ${report.nativeSlashAliases} native slash redirects, ${pagePaths.length} retained pages, preview noindex, real 404s and unchanged API routing.`);
 console.log('Two unresolved WordPress IDs still fall through; Bryan requested leaving their target decisions pending.');

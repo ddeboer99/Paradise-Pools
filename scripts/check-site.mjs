@@ -132,7 +132,10 @@ assert.deepEqual(staticRedirects, [
   '/sitemap_index.xml /sitemap.xml 301', '/page-sitemap.xml /sitemap.xml 301',
   '/pool-supplies-and-products /pool-chemicals/ 301', '/pool-supplies-and-products/ /pool-chemicals/ 301',
   '/gallery /photo-gallery/ 301', '/gallery/ /photo-gallery/ 301',
-], 'Only confirmed sitemap and backup aliases are explicit static redirects');
+  '/chemical-order-request-form /pool-chemicals/ 301', '/chemical-order-request-form/ /pool-chemicals/ 301',
+  '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions /pool-chemicals/ 301',
+  '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/ /pool-chemicals/ 301',
+], 'Only confirmed sitemap, backup and retired-page aliases are explicit static redirects');
 const notFound = await readFile('dist/404.html', 'utf8');
 assert.match(notFound, /noindex/);
 assert.ok(!notFound.includes('rel="canonical"'));
