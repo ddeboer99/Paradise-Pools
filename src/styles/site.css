@@ -346,6 +346,11 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .seasonal-table thead th { color: white; background: var(--ink); font-size: 11px; }
 .seasonal-table tbody th { font-weight: 600; }
 .seasonal-table tbody tr:last-child th, .seasonal-table tbody tr:last-child td { border-bottom: 0; }
+.service-pricing { padding-top: 78px; padding-bottom: 20px; }
+.service-price-table td:nth-child(2) { min-width: 300px; max-width: 560px; color: var(--muted); font-size: 12px; line-height: 1.7; white-space: normal; }
+.service-price-table tbody th { white-space: normal; min-width: 170px; }
+.service-price-table td:last-child { font-weight: 600; }
+.service-pricing-details { margin-top: 34px; }
 .seasonal-rate-note { margin: 14px 0 38px; color: var(--muted); font-size: 11px; line-height: 1.7; }
 .seasonal-service-details { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .seasonal-service-details article { padding-top: 18px; border-top: 1px solid var(--line); }

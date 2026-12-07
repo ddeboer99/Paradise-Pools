@@ -139,16 +139,16 @@ export const pages = {
             </div>
             <p class="table-scroll-hint" id="seasonal-table-hint">Swipe across the table to see all rates, or focus it and use the arrow keys.</p><div class="seasonal-table-wrap" role="region" aria-label="Seasonal service rates" aria-describedby="seasonal-table-hint" tabindex="0">
               <table class="seasonal-table">
-                <thead><tr><th scope="col">Cover arrangement</th><th scope="col">Opening</th><th scope="col">Closing</th><th scope="col">Gold annual</th></tr></thead>
+                <thead><tr><th scope="col">Cover arrangement</th><th scope="col">Opening</th><th scope="col">Closing</th><th scope="col">Combined</th><th scope="col">Gold annual</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Solid or mesh cover</th><td>$340</td><td>$365</td><td>$634.50</td></tr>
-                  <tr><th scope="row">Automatic cover</th><td>$215</td><td>$215</td><td>$387</td></tr>
-                  <tr><th scope="row">Without a cover</th><td>$215</td><td>$215</td><td>$387</td></tr>
-                  <tr><th scope="row">Waterbag cover</th><td>$375</td><td>$400</td><td>$697.50</td></tr>
+                  <tr><th scope="row">Without a cover</th><td>$225</td><td>$225</td><td>$450</td><td>$405</td></tr>
+                  <tr><th scope="row">Automatic cover</th><td>$275</td><td>$225</td><td>$500</td><td>$450</td></tr>
+                  <tr><th scope="row">Standard solid or mesh safety cover</th><td>$350</td><td>$370</td><td>$720</td><td>$648</td></tr>
+                  <tr><th scope="row">Waterbag cover</th><td>$360</td><td>$400</td><td>$760</td><td>$684</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="seasonal-rate-note">Gold annual pricing includes 10% off the combined standard opening-and-closing package. Confirm current service details and appointment availability when scheduling.</p>
+            <p class="seasonal-rate-note">Gold annual pricing includes 10% off the combined standard opening-and-closing package. Closings scheduled after October 15 may incur an additional $50 surcharge. Parts, repairs, attached spas, travel and applicable taxes may cost extra. Confirm current service details and appointment availability when scheduling.</p>
             <div class="seasonal-service-details">
               <article><h3>Pool opening</h3><p>We reassemble pool equipment, prime the pump, address minor start-up issues, install ladders and handrails, and attach applicable lights. Removable winter covers are cleaned, folded and placed in your storage area when available.</p><p>Opening service does not include chemicals. Please set the water at the center of the skimmer and have accessories ready with clear equipment access.</p></article>
               <article><h3>Pool closing</h3><p>We winterize accessible pool plumbing and equipment, add antifreeze to the skimmer line, and remove ladders and handrails when needed. Cover handling depends on your arrangement.</p><p>Please test and balance water one week before closing. Water level depends on cover type and pool features; contact our team when requirements overlap.</p></article>
@@ -159,11 +159,34 @@ export const pages = {
             <div class="gold-benefits">
               <article><strong>10% seasonal savings</strong><p>Save 10% on your combined annual opening-and-closing package. The Gold annual rates are shown in the table above.</p></article>
               <article><strong>Priority scheduling</strong><p>Get preferred scheduling for your seasonal appointments and priority service when you need pool assistance.</p></article>
-              <article><strong>Lower service-call fee</strong><p>Gold members pay $100 per service call instead of the standard $150, a $50 savings on the call fee. Additional work and materials are quoted separately.</p></article>
-              <article><strong>Clear annual terms</strong><p>Annual payment is charged on or about February 1 only under your signed authorization. Weather and safe service conditions still apply; confirm annual pricing and dates before the charge.</p></article>
+              <article><strong>Clear annual terms</strong><p>Annual billing is planned for early February, only under your signed authorization. Weather and safe service conditions still apply; confirm annual pricing and dates before the charge.</p></article>
             </div>
             <p class="gold-fine-print">Gold covers standard opening and closing service. Repairs, labor, parts, specialty chemicals, extensive cleaning, travel and tax are additional. Automatic-cover mechanism repairs are excluded. We explain additional work before proceeding.</p>
             <a class="button button-coral" href="/contact/">Ask about Gold or reserve seasonal service <span aria-hidden="true">&#8594;</span></a>
+          </section>
+          <section class="section service-pricing" aria-labelledby="service-pricing-title">
+            <div class="seasonal-section-heading">
+              <div><p class="eyebrow">2027 service guide</p><h2 id="service-pricing-title">Additional pool services</h2></div>
+              <p>Expert guidance, troubleshooting and maintenance services to help you enjoy your pool with confidence.</p>
+            </div>
+            <p class="table-scroll-hint" id="service-pricing-hint">Swipe across the table to see all prices, or focus it and use the arrow keys.</p><div class="seasonal-table-wrap" role="region" aria-label="Additional pool service prices" aria-describedby="service-pricing-hint" tabindex="0">
+              <table class="seasonal-table service-price-table">
+                <thead><tr><th scope="col">Service</th><th scope="col">What it includes</th><th scope="col">Price</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Diagnostic service visit</th><td>Our pool professional travels to your home, evaluates the pool or equipment concern, diagnoses the problem and explains recommended next steps. Repair labor and parts are additional.</td><td>$100</td></tr>
+                  <tr><th scope="row">Paradise Pools 101: new to pool ownership</th><td>A personalized introduction to your pool equipment, how it works, and how to operate and care for your pool. Includes a $100 gift certificate toward chemicals at either Paradise Pools retail location.</td><td>$149</td></tr>
+                  <tr><th scope="row">Paradise Pools 101 with another paid service</th><td>The same pool ownership education and equipment walkthrough when scheduled with any other paid service. Includes a $100 gift certificate toward chemicals at either retail location.</td><td>$100</td></tr>
+                  <tr><th scope="row">Autocover pit cleaning</th><td>Professional cleaning of the automatic pool cover receptacle to remove accumulated dirt and debris, helping keep the cover housing clean and clear.</td><td>$200</td></tr>
+                  <tr><th scope="row">Sand change service</th><td>Replacement of the sand in your pool filter to help maintain proper filtration.</td><td>$265</td></tr>
+                  <tr><th scope="row">Pool inspection</th><td>Professional inspection of your pool and equipment. Includes a $100 gift certificate toward chemicals at either Paradise Pools retail location.</td><td>$200</td></tr>
+                  <tr><th scope="row">Pressure test</th><td>Pressure testing to help identify potential leaks in pool plumbing.</td><td>$275</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="seasonal-service-details service-pricing-details">
+              <article><h3>Repair pricing</h3><p>If you approve a repair, labor is $100 for up to the first 60 minutes, then $50 for each additional hour. Replacement parts are charged separately. We explain the recommended repair and costs before proceeding.</p><p>Example: a 30-minute repair is the $100 diagnostic visit, plus $100 labor, plus a $50 replacement part, for $250 total.</p></article>
+              <article><h3>If a part must be ordered</h3><p>When a part is not on the truck, we return on another scheduled date to complete the repair. On the return visit you pay only the repair labor and the cost of the part. There is no second service visit fee.</p><p>Diagnostic visits include assessment only. Other services may require additional parts, chemicals or work; please confirm scope when scheduling.</p></article>
+            </div>
           </section>
           <section class="section additional-services">
             <p class="eyebrow">More ways we can help</p><h2>Support between seasons.</h2>
