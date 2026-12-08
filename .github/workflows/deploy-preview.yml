@@ -19,9 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      PUBLIC_SITE_INDEXABLE: 'false'
-      PUBLIC_ASSET_ORIGIN: 'https://paradise-pools-dan-preview.pages.dev'
-      # Public Turnstile widget key (preview hostname only). The secret key is a Pages secret.
+      PUBLIC_SITE_INDEXABLE: 'true'
+      PUBLIC_ASSET_ORIGIN: 'https://thinkparadisepools.com'
+      # Public Turnstile widget key (business domain and preview hostnames). The secret key is a Pages secret.
       PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAGbl6qj4fMlGkvnK'
     steps:
       - name: Check out the requested commit
@@ -33,7 +33,7 @@ jobs:
           cache: npm
       - name: Install locked dependencies
         run: npm ci
-      - name: Test handlers and build the noindex preview
+      - name: Test handlers and build the production site
         run: |
           npm test
           npm run build

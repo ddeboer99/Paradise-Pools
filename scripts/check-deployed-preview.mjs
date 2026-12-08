@@ -24,12 +24,15 @@ for (const path of Object.values(routePaths)) {
   assert.equal(response.status, 200, path);
   noindex(response, path);
   const html = await response.text();
-  assert.match(html, /name="robots" content="noindex, nofollow"/, `${path}: noindex meta`);
+  // Launched December 8, 2026: approved pages are indexable on the business domain.
+  // The pages.dev copy stays out of search through the response header checked above.
+  if (indexablePaths.includes(path)) assert.doesNotMatch(html, /name="robots" content="[^"]*noindex/, `${path}: production page is indexable`);
+  else assert.match(html, /name="robots" content="noindex, nofollow"/, `${path}: noindex meta`);
   if (indexablePaths.includes(path)) assert.ok(html.includes(`rel="canonical" href="https://thinkparadisepools.com${path}"`), `${path}: retained canonical`);
   else assert.ok(!html.includes('rel="canonical"'), `${path}: retained noindex information page`);
   assert.match(html, /rel="icon"[^>]+href="\/assets\/favicon.png"/);
   assert.match(html, /rel="apple-touch-icon"[^>]+href="\/assets\/apple-touch-icon.png"/);
-  assert.match(html, /property="og:image" content="https:\/\/paradise-pools-dan-preview\.pages\.dev\/assets\//);
+  assert.match(html, /property="og:image" content="https:\/\/thinkparadisepools\.com\/assets\//);
 }
 for (const [id, destination] of Object.entries(legacyShortlinks)) {
   const response = await get(`/?p=${id}&utm_source=deployment-check`, 301);
@@ -63,7 +66,7 @@ assert.equal(missing.status, 404);
 noindex(missing, 'missing page');
 const robots = await get('/robots.txt', 200);
 assert.equal(robots.status, 200);
-assert.doesNotMatch(await robots.text(), /Sitemap:/i);
+assert.match(await robots.text(), /^Sitemap: https:\/\/thinkparadisepools\.com\/sitemap\.xml$/m);
 for (const asset of [legacyMedia.assets[0], ...legacyMedia.assets.filter(asset => asset.path.endsWith('.pdf'))]) {
   const media = await get(asset.path, 200);
   assert.equal(media.status, 200, asset.path);
@@ -75,4 +78,4 @@ for (const [path, type] of [['/assets/favicon.png', 'image/png'], ['/assets/appl
   assert.equal(asset.headers.get('content-type'), type, path);
   await asset.body?.cancel();
 }
-console.log(`Verified ${base.origin}: all ${Object.keys(routePaths).length} pages noindex, retained canonicals, legacy redirects, both Functions, real 404, robots, icons/share image, and original media/PDFs.`);
+console.log(`Verified ${base.origin}: all ${Object.keys(routePaths).length} pages with the preview noindex header, retained canonicals, legacy redirects, both Functions, real 404, robots, icons/share image, and original media/PDFs.`);

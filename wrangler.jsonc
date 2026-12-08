@@ -9,7 +9,7 @@
     "FORM_FROM_EMAIL": "website@forms.thinkparadisepools.com",
     "CONTACT_TO_EMAIL": "service@thinkparadisepools.com",
     "FEEDBACK_TO_EMAIL": "service@thinkparadisepools.com",
-    // Add the business domain origins here at launch.
-    "FORM_ALLOWED_ORIGINS": "https://paradise-pools-dan-preview.pages.dev"
+    // Business domain origins added at launch on December 8, 2026.
+    "FORM_ALLOWED_ORIGINS": "https://thinkparadisepools.com,https://www.thinkparadisepools.com,https://paradise-pools-dan-preview.pages.dev"
   }
 }
