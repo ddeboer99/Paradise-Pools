@@ -327,7 +327,7 @@ export const pages = {
     address: "655 County Road 17, Suite 11",
     city: "Elkhart, IN 46516",
     directions: "https://www.google.com/maps?ll=41.684287,-85.890114&z=16&t=m&hl=en-US&gl=US&mapclient=embed&cid=18209573714655241702",
-    hours: ["In season · April–October", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed", "Off season · November–March", "Tue–Fri 10am–5pm", "Saturday 9am–1pm", "Sunday & Monday closed"]
+    hours: ["Open year-round", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed"]
   };
   const granger = {
     name: "Granger",
@@ -523,8 +523,8 @@ export const pages = {
   function retailLocationPage(location) {
     const other = location === elkhart ? granger : elkhart;
     const seasonalNote = location === elkhart
-      ? "Our Elkhart store is open Monday–Friday and Saturday during April–October. From November–March, visit Tuesday–Friday or Saturday; we are closed Sunday and Monday. Check the hours alongside this note before making the trip."
-      : "Visit Granger Monday–Friday or Saturday during April–July. From August–October, the store is closed on Mondays as well as Sundays. Granger is closed November–March; our Elkhart store has winter hours if you need help during the off season.";
+      ? "Our Elkhart store keeps the same hours all year: Monday–Friday and Saturday, closed Sunday. Check the hours alongside this note before making the trip."
+      : "Visit Granger Monday–Friday or Saturday during April–July. From August–October, the store is closed on Mondays as well as Sundays. Granger is closed November–March; our Elkhart store is open year-round if you need help during the off season.";
     return `${hero(pages[location.route], false, location)}
       <section class="locations-grid store-location-detail" id="store-details" aria-label="${location.name} store hours and contact details">
         ${locationCard(location, true)}
@@ -532,7 +532,7 @@ export const pages = {
           <p>${seasonalNote}</p><p>Bring a water sample for on-site testing, or call ahead about product availability and holiday hours.</p>
           <a class="text-link" href="mailto:service@thinkparadisepools.com">Email our service team <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="/contact/">Send a pool or service inquiry <span aria-hidden="true">&#8594;</span></a>
-          <a class="text-link" href="${other.path}">${location === granger ? 'See Elkhart winter hours' : 'See our Granger store'} <span aria-hidden="true">&#8594;</span></a>
+          <a class="text-link" href="${other.path}">${location === granger ? 'See Elkhart store hours' : 'See our Granger store'} <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="/locations/">View both retail locations <span aria-hidden="true">&#8594;</span></a>
         </div>
       </section>
