@@ -252,10 +252,10 @@ export const pages = {
     },
     "elkhart-store": {
       title: "Elkhart Store | Paradise Pools",
-      description: "Visit Paradise Pools at 655 County Road 17, Suite 11 in Elkhart. Find seasonal store hours, directions, water testing and pool supplies.",
+      description: "Visit Paradise Pools at 655 County Road 17, Suite 11 in Elkhart. Find store hours, directions, water testing and pool supplies.",
       eyebrow: "Retail location · Elkhart, Indiana",
       heading: "Your Elkhart\npool store.",
-      intro: "Visit our Elkhart team on County Road 17 for pool supplies, water testing and equipment advice. We're open in both the swimming season and the winter months, with seasonal hours below.",
+      intro: "Visit our Elkhart team on County Road 17 for pool supplies, water testing and equipment advice. We're open year-round, with store hours below.",
       image: cleanPhoto,
       imageAlt: "Clear swimming pool water",
       render: () => retailLocationPage(elkhart)
