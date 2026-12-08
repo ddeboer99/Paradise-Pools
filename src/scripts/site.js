@@ -1,5 +1,6 @@
 import { routePaths } from '../data/routes.js';
 import { initializeForms } from './forms.js';
+import { initializeReveal } from './reveal.js';
 
 // Support bookmarks from Dan's original hash-routed draft, without intercepting
 // ordinary section anchors such as #main and #seasonal-pricing-title.
@@ -72,6 +73,7 @@ document.addEventListener('keydown', event => {
 });
 
 initializeForms(document.querySelector('#main'));
+initializeReveal(document.querySelector('#main'));
 if (document.body.dataset.route === 'new-pools') {
   import('./pool-catalog.js').then(({ initializeCatalog }) => initializeCatalog(document.querySelector('#main')));
 }

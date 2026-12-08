@@ -711,3 +711,11 @@ body[data-route="seasonal-service"] .service-callout .text-link { margin-top: 22
   .policy-draft { padding: 16px; }
   .policy-nav { column-gap: 16px; }
 }
+
+/* Scroll-in motion. These classes are added and removed by src/scripts/reveal.js,
+   only for content that starts below the first screen. */
+.reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s cubic-bezier(.22, .61, .36, 1), transform .7s cubic-bezier(.22, .61, .36, 1); transition-delay: var(--reveal-delay, 0ms); will-change: opacity, transform; }
+.reveal.reveal-left { transform: translateX(-30px); }
+.reveal.reveal-right { transform: translateX(30px); }
+.reveal.is-visible { opacity: 1; transform: none; }
+@media print { .reveal { opacity: 1; transform: none; } }
