@@ -10,7 +10,7 @@ import { poolModels, matchesPool, comparePoolModels } from "../data/pools.js";
         ["Features", "features"],
         ["Backyard fit", "fit"]
       ];
-      return `<table class="compare-table"><thead><tr><th scope="col">Compare</th>${selected.map((model) => `<th scope="col">${model.name}</th>`).join("")}</tr></thead><tbody>${rows.map(([label, key]) => `<tr><th scope="row">${label}</th>${selected.map((model) => `<td>${model[key]}</td>`).join("")}</tr>`).join("")}<tr><th scope="row">Latham details</th>${selected.map((model) => `<td><a href="${model.url}" target="_blank" rel="noreferrer">Open ${model.name} specs <span aria-hidden="true">&#8599;</span></a></td>`).join("")}</tr></tbody></table>`;
+      return `<table class="compare-table"><thead><tr><th scope="col">Compare</th>${selected.map((model) => `<th scope="col">${model.name}</th>`).join("")}</tr></thead><tbody>${rows.map(([label, key]) => `<tr><th scope="row">${label}</th>${selected.map((model) => `<td>${model[key]}</td>`).join("")}</tr>`).join("")}<tr><th scope="row">Latham details</th>${selected.map((model) => `<td><a href="${model.url}" target="_blank" rel="noreferrer">Open ${model.name} specs <span aria-hidden="true">&#8599;&#65038;</span></a></td>`).join("")}</tr></tbody></table>`;
     }
 
     function bindPoolComparison(root, models) {

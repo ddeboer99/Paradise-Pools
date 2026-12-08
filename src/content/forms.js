@@ -35,7 +35,7 @@ export function poolReviewSection(models) {
       <label class="review-wide">Your pool story<textarea name="review" rows="4" maxlength="5000" required placeholder="What do you enjoy about your pool?"></textarea></label>
       <p class="review-consent">Your feedback goes privately to the Paradise Pools service team. We will ask permission before sharing it publicly. <a href="/privacy-policy/">Read our privacy policy</a>.</p>
       ${protection('feedback')}
-      <div class="review-public-links"><a href="https://www.google.com/maps/search/?api=1&query=Paradise+Pools+Elkhart+Indiana" target="_blank" rel="noreferrer">Elkhart customer reviews <span aria-hidden="true">&#8599;</span></a><a href="https://www.google.com/maps/search/?api=1&query=Paradise+Pools+Granger+Indiana" target="_blank" rel="noreferrer">Granger customer reviews <span aria-hidden="true">&#8599;</span></a></div>
+      <div class="review-public-links"><a href="https://www.google.com/maps/search/?api=1&query=Paradise+Pools+Elkhart+Indiana" target="_blank" rel="noreferrer">Elkhart customer reviews <span aria-hidden="true">&#8599;&#65038;</span></a><a href="https://www.google.com/maps/search/?api=1&query=Paradise+Pools+Granger+Indiana" target="_blank" rel="noreferrer">Granger customer reviews <span aria-hidden="true">&#8599;&#65038;</span></a></div>
     </form>
   </section>`;
 }

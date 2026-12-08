@@ -723,3 +723,53 @@ body[data-route="seasonal-service"] .service-callout .text-link { margin-top: 22
 .reveal.reveal-right { transform: translateX(30px); }
 .reveal.is-visible { opacity: 1; transform: none; }
 @media print { .reveal { opacity: 1; transform: none; } }
+
+/* Homepage first screen: the hero and the light blue stripe together end at the
+   bottom of the visible screen; the hero takes whatever height the stripe leaves. */
+.home-first-screen { display: flex; flex-direction: column; min-height: calc(100vh - var(--hero-offset)); min-height: calc(100svh - var(--hero-offset)); }
+.home-first-screen .home-hero { flex: 1 0 auto; min-height: 0; padding-top: clamp(28px, 6vh, 70px); padding-bottom: clamp(56px, 8vh, 70px); }
+.home-first-screen .hero-proof { margin-top: clamp(22px, 6vh, 70px); }
+.home-first-screen .hero-side-note { bottom: clamp(18px, 4vh, 42px); }
+.home-first-screen .home-hero h1 { font-size: clamp(44px, min(7.8vw, 12.5vh), 106px); }
+@media (max-height: 800px) and (min-width: 621px) {
+  /* Short laptop screens: drop the figure the stripe repeats and tighten up. */
+  .home-first-screen .home-hero { padding-top: 26px; padding-bottom: 48px; }
+  .home-first-screen .home-hero h1 { margin-bottom: 14px; }
+  .home-first-screen .hero-actions { margin-top: 20px; }
+  .home-first-screen .hero-proof { display: none; }
+  .home-first-screen .trust-band { padding-top: 14px; padding-bottom: 14px; }
+}
+@media (max-width: 620px) {
+  /* Phones: tighter type and spacing so the hero, the stripe and the action bar
+     share one screen. The stripe just below already shows the 1,500+ figure. */
+  .home-first-screen .home-hero { padding-top: 26px; padding-bottom: 46px; }
+  .home-first-screen .home-hero h1 { margin-bottom: 14px; font-size: clamp(42px, 13vw, 64px); }
+  .home-first-screen .home-hero .eyebrow { margin-bottom: 12px; }
+  .home-first-screen .hero-actions { margin-top: 20px; }
+  .home-first-screen .hero-proof { display: none; }
+  .home-first-screen .hero-side-note { bottom: 14px; }
+  .home-first-screen .trust-band { padding-top: 12px; padding-bottom: 12px; }
+  .home-first-screen .trust-band > div { min-height: 58px; }
+}
+
+/* Keep arrows as plain text symbols; some phones otherwise draw them as emoji. */
+body { font-variant-emoji: text; }
+
+/* Phones: Call and Contact sit in a slim bar at the bottom of the screen, and the
+   header keeps just the logo, phone number and menu. */
+.mobile-action-bar { display: none; }
+@media (max-width: 620px) {
+  :root { --action-bar: 56px; --hero-offset: calc(96px + var(--action-bar) + env(safe-area-inset-bottom, 0px)); }
+  .header-contact { display: none; }
+  .header-call { margin-right: 14px; }
+  .header-call strong { font-size: 13px; }
+  .mobile-action-bar { position: fixed; z-index: 11; right: 0; bottom: 0; left: 0; display: grid; grid-template-columns: 1fr 1fr; padding-bottom: env(safe-area-inset-bottom, 0px); background: var(--ink-deep); border-top: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 -6px 18px rgba(8, 44, 59, .18); }
+  .mobile-action-bar a { display: flex; min-height: var(--action-bar); align-items: center; justify-content: center; gap: 8px; color: white; font-size: 13px; font-weight: 700; white-space: nowrap; }
+  .mobile-action-contact { background: var(--coral); }
+  body { padding-bottom: calc(var(--action-bar) + env(safe-area-inset-bottom, 0px)); }
+  .compare-dock { bottom: calc(var(--action-bar) + 8px + env(safe-area-inset-bottom, 0px)); }
+  /* Out of the way on the contact page and while someone is typing in a form. */
+  body[data-route="contact"] .mobile-action-bar, body:has(input:focus, textarea:focus, select:focus) .mobile-action-bar { display: none; }
+  body[data-route="contact"] { padding-bottom: 0; }
+}
+@media print { .mobile-action-bar { display: none; } }
