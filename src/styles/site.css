@@ -380,6 +380,10 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .faq-answer p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .faq-product-image { display: block; width: min(100%, 260px); max-height: 170px; margin-top: 14px; object-fit: contain; object-position: left center; background: white; }
 .faq-answer .text-link { margin-top: 12px; }
+/* Call to action that closes the equipment FAQ; it continues the FAQ's background. */
+.faq-follow-up { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 32px; margin-top: -40px; padding: 0 9% 100px; background: var(--paper-deep); text-align: center; }
+.faq-follow-up p { margin: 0; font-family: var(--serif); font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; }
+@media (max-width: 900px) { .faq-follow-up { margin-top: -20px; padding: 0 6% 64px; } }
 .water-product-section { background: var(--paper-deep); }
 .water-help-heading { max-width: 720px; margin-bottom: 32px; }
 .water-help-heading h2 { margin-bottom: 13px; font-size: clamp(36px, 4.4vw, 54px); }
