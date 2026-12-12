@@ -14,6 +14,11 @@
 /pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions /pool-chemicals/ 301
 /pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/ /pool-chemicals/ 301
 
+# Already dead on the old site (flagged by Google since 2023). Approved by
+# Bryan on December 12, 2026: old links land on Pool Service.
+/service/pool-maintenance-contract /service/ 301
+/service/pool-maintenance-contract/ /service/ 301
+
 # Retained directory pages use Pages' native permanent slash normalization.
 # WordPress ?p= links are handled by functions/index.js, not this file.
 # Do not add homepage catch-alls or redirects for unresolved legacy pages.
