@@ -68,6 +68,7 @@ export function initializeForms(root) {
           form.reset();
           submissionId = undefined;
           message(result.message, 'success');
+          if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form_type: type, page_path: location.pathname });
         } else {
           message(result.message || 'We could not confirm your message was sent. Please try again or call (574) 264-2488.', 'error');
         }

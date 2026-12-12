@@ -2,9 +2,12 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import business from '../data/business.json';
+import { googleTagId } from '../data/analytics.js';
 import '../styles/site.css';
 const { title, description, route, noindex = false } = Astro.props;
 const indexable = import.meta.env.PUBLIC_SITE_INDEXABLE === 'true' && !noindex;
+// Count visits on the live site only, never on local or preview builds.
+const analyticsId = import.meta.env.PUBLIC_SITE_INDEXABLE === 'true' ? googleTagId : '';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const shareImage = new URL('/assets/images/0236-Latham-26-01-corinthian-14-main-SRGB-Medium-7ca06ef0bd2622cc-1024.jpg', import.meta.env.PUBLIC_ASSET_ORIGIN || Astro.site);
 ---
@@ -39,6 +42,15 @@ const shareImage = new URL('/assets/images/0236-Latham-26-01-corinthian-14-main-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
     <script type="application/ld+json" set:html={JSON.stringify(business)} />
+    {analyticsId && <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${analyticsId}`}></script>}
+    {analyticsId && <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      // Visit counts only: no advertising features or ad personalization.
+      gtag('set', 'allow_google_signals', false);
+      gtag('set', 'allow_ad_personalization_signals', false);
+      gtag('js', new Date());
+    </script>}
   </head>
   <body data-route={route} data-turnstile-site-key={import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || undefined}>
     <Header route={route} />

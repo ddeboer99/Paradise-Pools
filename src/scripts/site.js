@@ -11,6 +11,24 @@ function followLegacyBookmark() {
 followLegacyBookmark();
 window.addEventListener('hashchange', followLegacyBookmark);
 
+// Analytics events. window.gtag exists only on the live site, so these do
+// nothing on local and preview builds.
+export function track(name, details = {}) {
+  if (typeof window.gtag === 'function') window.gtag('event', name, details);
+}
+const storeFor = text => /277-?6444|15065|Granger/i.test(text) ? 'Granger' : /264-?2488|County\+?Road|Elkhart/i.test(text) ? 'Elkhart' : 'Unknown';
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href]');
+  if (!link) return;
+  const href = link.getAttribute('href');
+  if (href.startsWith('tel:')) {
+    track('phone_click', { store: storeFor(href), phone_number: href.slice(4), page_path: location.pathname });
+  } else if (/google\.com\/maps/.test(href) && /directions/i.test(link.textContent)) {
+    const card = link.closest('.location-card');
+    track('directions_click', { store: storeFor(card ? card.textContent : href), page_path: location.pathname });
+  }
+});
+
 const toggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#mobile-navigation');
 function setMenu(open) {
