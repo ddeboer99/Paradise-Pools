@@ -262,10 +262,10 @@ export const pages = {
     },
     "granger-store": {
       title: "Granger Store | Paradise Pools",
-      description: "Visit Paradise Pools at 15065 State Road 23 in Granger. Find directions and seasonal hours. The Granger store is closed November through March.",
+      description: "The Paradise Pools Granger store is closed for the season and plans to reopen March 30. Our Elkhart store is open year-round. Find directions and seasonal hours.",
       eyebrow: "Retail location · Granger, Indiana",
       heading: "Your Granger\npool store.",
-      intro: "Our Granger store on State Road 23 helps with pool supplies and water care during the swimming season. Hours change in August, and the store is closed November through March.",
+      intro: "Our Granger store is closed for the season and plans to reopen March 30. Our Elkhart store is open year-round for pool supplies, water testing and advice.",
       image: cleanPhoto,
       imageAlt: "Clear swimming pool water",
       render: () => retailLocationPage(granger)
@@ -338,7 +338,8 @@ export const pages = {
     address: "15065 State Road 23",
     city: "Granger, IN 46530",
     directions: "https://www.google.com/maps/place/Paradise+Pools/@41.7327988,-86.1628588,17z/data=!4m13!1m7!3m6!1s0x8816d19c3b87f8d7:0x6ccdbf700d5aa7f3!2s15065+IN-23,+Granger,+IN+46530!3b1!8m2!3d41.7327948!4d-86.1606701!3m4!1s0x8816d19c1ba3f8af:0xb9c063f297fe1ea2!8m2!3d41.7327677!4d-86.1604204",
-    hours: ["In season · April–July", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed", "Late season · August–October", "Tue–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday & Monday closed", "Off season · November–March", "Closed"]
+    hours: ["In season · April–July", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed", "Late season · August–October", "Tue–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday & Monday closed", "Off season · November–March", "Closed"],
+    notice: { title: "Closed for the season", text: "We plan to reopen March 30. Our Elkhart store is open year-round." }
   };
 
   function link(href, text, className = "text-link") {
@@ -517,7 +518,7 @@ export const pages = {
   }
 
   function locationCard(location, detail = false) {
-    return `<article class="location-card"><div class="location-card-top"><p class="eyebrow">Paradise Pools · ${location.name}</p><h2>${location.name}</h2><a class="location-phone" href="tel:${location.tel}">${location.phone}</a></div><address>${location.address}<br>${location.city}</address><a class="text-link" href="${location.directions}" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">&#8599;&#65038;</span></a><div class="location-hours"><h3>Store hours</h3>${location.hours.map((hour) => `<p>${hour}</p>`).join("")}</div>${detail ? '' : `<a class="text-link location-details-link" href="${location.path}">Visit our ${location.name} store page <span aria-hidden="true">&#8594;</span></a>`}</article>`;
+    return `<article class="location-card"><div class="location-card-top"><p class="eyebrow">Paradise Pools · ${location.name}</p><h2>${location.name}</h2><a class="location-phone" href="tel:${location.tel}">${location.phone}</a></div><address>${location.address}<br>${location.city}</address><a class="text-link" href="${location.directions}" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">&#8599;&#65038;</span></a>${location.notice ? `<p class="location-notice"><strong>${location.notice.title}</strong>${location.notice.text}</p>` : ''}<div class="location-hours"><h3>Store hours</h3>${location.hours.map((hour) => `<p>${hour}</p>`).join("")}</div>${detail ? '' : `<a class="text-link location-details-link" href="${location.path}">Visit our ${location.name} store page <span aria-hidden="true">&#8594;</span></a>`}</article>`;
   }
 
   function retailLocationPage(location) {
