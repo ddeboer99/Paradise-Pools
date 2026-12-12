@@ -135,6 +135,7 @@ assert.deepEqual(staticRedirects, [
   '/chemical-order-request-form /pool-chemicals/ 301', '/chemical-order-request-form/ /pool-chemicals/ 301',
   '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions /pool-chemicals/ 301',
   '/pool-chemicals/bioguard-trublue-promise-program-consumer-terms-conditions/ /pool-chemicals/ 301',
+  '/service/pool-maintenance-contract /service/ 301', '/service/pool-maintenance-contract/ /service/ 301',
 ], 'Only confirmed sitemap, backup and retired-page aliases are explicit static redirects');
 const notFound = await readFile('dist/404.html', 'utf8');
 assert.match(notFound, /noindex/);
