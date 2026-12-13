@@ -4,6 +4,7 @@ import { localizeImages } from "./images.js";
 import { poolModels, poolModelFacets, comparePoolModels } from "../data/pools.js";
 import galleryPhotos from "../data/gallery.json" with { type: "json" };
 import { privacyPage } from "./privacy.js";
+import storePhotos from "../data/store-photos.json" with { type: "json" };
 
       function waterCareProductSection() {
         const products = [
@@ -524,6 +525,19 @@ export const pages = {
     return `<article class="location-card"><div class="location-card-top"><p class="eyebrow">Paradise Pools · ${location.name}</p><h2>${location.name}</h2><a class="location-phone" href="tel:${location.tel}">${location.phone}</a></div><address>${location.address}<br>${location.city}</address><a class="text-link" href="${location.directions}" target="_blank" rel="noreferrer">Get directions <span aria-hidden="true">&#8599;&#65038;</span></a>${location.notice ? `<p class="location-notice"><strong>${location.notice.title}</strong>${location.notice.text}</p>` : ''}<div class="location-hours"><h3>Store hours</h3>${location.hours.map((hour) => `<p>${hour}</p>`).join("")}</div>${detail ? '' : `<a class="text-link location-details-link" href="${location.path}">Visit our ${location.name} store page <span aria-hidden="true">&#8594;</span></a>`}</article>`;
   }
 
+  // Dan's own photos of the Elkhart store, sent December 12, 2026.
+  function elkhartStorePhotos() {
+    const photos = [
+      ["storefront-side", "Front of the Paradise Pools store in Elkhart", "Our Elkhart store front"],
+      ["storefront-front", "Paradise Pools store building on County Road 17 in Elkhart", "On County Road 17"],
+      ["front-counter", "Front counter at the Paradise Pools Elkhart store", "The front counter"],
+      ["chemical-aisle", "BioGuard pool chemicals on the shelves at the Elkhart store", "BioGuard pool chemicals"],
+      ["water-care-shelves", "Water care products on display at the Elkhart store", "Water care products"],
+      ["equipment-display", "Pool heater, filters and pump on display at the Elkhart store", "Heaters, filters and pumps"]
+    ];
+    return `<section class="section photo-gallery-section" aria-labelledby="store-photos-title"><div class="gallery-intro"><p class="eyebrow">Inside the store</p><h2 id="store-photos-title">See the Elkhart store<br>before you visit.</h2><p>Pool chemicals, water care products and equipment are on the floor, and our team is at the counter to help.</p></div><div class="photo-gallery-grid">${photos.map(([key, alt, caption]) => { const sources = storePhotos[key]; const largest = sources.at(-1); return `<figure class="photo-gallery-item"><img src="${largest.src}" alt="${alt}" width="${largest.width}" height="${largest.height}" srcset="${sources.map((source) => `${source.src} ${source.width}w`).join(", ")}" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 27vw" loading="lazy" decoding="async"><figcaption>${caption}</figcaption></figure>`; }).join("")}</div></section>`;
+  }
+
   function retailLocationPage(location) {
     const other = location === elkhart ? granger : elkhart;
     const seasonalNote = location === elkhart
@@ -540,6 +554,7 @@ export const pages = {
           <a class="text-link" href="/locations/">View both retail locations <span aria-hidden="true">&#8594;</span></a>
         </div>
       </section>
+      ${location === elkhart ? elkhartStorePhotos() : ''}
       <section class="section store-services"><p class="eyebrow">Pool, water & equipment know-how</p><h2>How can we help?</h2>
         ${serviceCards([
           { title: 'Water care & supplies', copy: 'Explore BioGuard and Mineral Springs water care, and bring your questions to our retail team.', href: '/pool-chemicals/', link: 'Explore water care' },

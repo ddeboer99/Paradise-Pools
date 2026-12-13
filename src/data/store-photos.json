@@ -1,0 +1,122 @@
+{
+  "storefront-front": [
+    {
+      "src": "/assets/images/elkhart-store-storefront-front-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 25544
+    },
+    {
+      "src": "/assets/images/elkhart-store-storefront-front-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 99072
+    },
+    {
+      "src": "/assets/images/elkhart-store-storefront-front-1448.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 210500
+    }
+  ],
+  "storefront-side": [
+    {
+      "src": "/assets/images/elkhart-store-storefront-side-480.webp",
+      "width": 480,
+      "height": 240,
+      "bytes": 18732
+    },
+    {
+      "src": "/assets/images/elkhart-store-storefront-side-960.webp",
+      "width": 960,
+      "height": 480,
+      "bytes": 63990
+    },
+    {
+      "src": "/assets/images/elkhart-store-storefront-side-1774.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 184934
+    }
+  ],
+  "front-counter": [
+    {
+      "src": "/assets/images/elkhart-store-front-counter-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 43716
+    },
+    {
+      "src": "/assets/images/elkhart-store-front-counter-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 167168
+    },
+    {
+      "src": "/assets/images/elkhart-store-front-counter-1448.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 347358
+    }
+  ],
+  "chemical-aisle": [
+    {
+      "src": "/assets/images/elkhart-store-chemical-aisle-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 50232
+    },
+    {
+      "src": "/assets/images/elkhart-store-chemical-aisle-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 171156
+    },
+    {
+      "src": "/assets/images/elkhart-store-chemical-aisle-1448.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 324822
+    }
+  ],
+  "water-care-shelves": [
+    {
+      "src": "/assets/images/elkhart-store-water-care-shelves-480.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 24418
+    },
+    {
+      "src": "/assets/images/elkhart-store-water-care-shelves-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 73454
+    },
+    {
+      "src": "/assets/images/elkhart-store-water-care-shelves-1536.webp",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 149630
+    }
+  ],
+  "equipment-display": [
+    {
+      "src": "/assets/images/elkhart-store-equipment-display-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 40610
+    },
+    {
+      "src": "/assets/images/elkhart-store-equipment-display-960.webp",
+      "width": 960,
+      "height": 720,
+      "bytes": 168520
+    },
+    {
+      "src": "/assets/images/elkhart-store-equipment-display-1448.webp",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 350580
+    }
+  ]
+}
