@@ -97,8 +97,8 @@ export const pages = {
       render: homePage
     },
     "new-pools": {
-      title: "Latham Fiberglass Pool Construction | Paradise Pools",
-      description: "Explore Latham fiberglass pool models, colors and upgrades with Paradise Pools. Serving Michiana with pool construction since 1963.",
+      title: "Fiberglass Pool Installation & Construction | Paradise Pools",
+      description: "Latham fiberglass pool installation and construction in Elkhart, Granger and across Michiana. Explore models, colors and upgrades. Building pools since 1963.",
       eyebrow: "Latham fiberglass pools · Michiana since 1963",
       heading: "Your backyard,\nreimagined.",
       intro: "Paradise Pools specializes in Latham fiberglass pools. Explore different models, finishes and upgrades, then work with our local team to plan the pool around your backyard.",
@@ -222,7 +222,7 @@ export const pages = {
     },
     chemicals: {
       title: "Water Care & BioGuard Pool Chemicals | Paradise Pools",
-      description: "Find BioGuard and Mineral Springs water care in Elkhart and Granger. Learn what to do about green, cloudy or unbalanced pool water.",
+      description: "Free in-store pool water testing, plus BioGuard and Mineral Springs chemicals in Elkhart and Granger. Help with green, cloudy or unbalanced water.",
       eyebrow: "Water care · BioGuard dealer · Elkhart & Granger",
       heading: "Water care,\nmade simpler.",
       intro: "BioGuard is more than a shelf of chemicals: its three-step approach pairs sanitizing, shock treatment and algae prevention. Paradise Pools carries BioGuard and Mineral Springs products to help Michiana pool owners care for their water.",
@@ -242,7 +242,7 @@ export const pages = {
     },
     locations: {
       title: "Elkhart & Granger Pool Stores | Paradise Pools",
-      description: "Visit Paradise Pools in Elkhart or Granger for pool supplies, equipment advice, on-site water testing and BioGuard water care.",
+      description: "Visit Paradise Pools in Elkhart or Granger for free on-site water testing, BioGuard pool chemicals, pool supplies and equipment advice.",
       eyebrow: "Retail locations · Elkhart & Granger",
       heading: "Close by,\nall season long.",
       intro: "Our experienced retail teams know pools, water care and equipment. Bring in a water sample for on-site testing and get practical advice on the next step.",
@@ -252,7 +252,7 @@ export const pages = {
     },
     "elkhart-store": {
       title: "Elkhart Store | Paradise Pools",
-      description: "Visit Paradise Pools at 655 County Road 17, Suite 11 in Elkhart. Find store hours, directions, water testing and pool supplies.",
+      description: "Visit Paradise Pools at 655 County Road 17, Suite 11 in Elkhart for free water testing, pool chemicals and supplies. Store hours and directions.",
       eyebrow: "Retail location · Elkhart, Indiana",
       heading: "Your Elkhart\npool store.",
       intro: "Visit our Elkhart team on County Road 17 for pool supplies, water testing and equipment advice. We're open year-round, with store hours below.",
@@ -327,7 +327,9 @@ export const pages = {
     address: "655 County Road 17, Suite 11",
     city: "Elkhart, IN 46516",
     directions: "https://www.google.com/maps?ll=41.684287,-85.890114&z=16&t=m&hl=en-US&gl=US&mapclient=embed&cid=18209573714655241702",
-    hours: ["Open year-round", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed"]
+    hours: ["Open year-round", "Mon–Fri 9am–5:30pm", "Saturday 9am–1pm", "Sunday closed"],
+    // Remove after January 2, 2027.
+    notice: { title: "Holiday hours", text: "Closed December 24, 25 and 26. Closing at noon on December 31. Closed January 1 and 2." }
   };
   const granger = {
     name: "Granger",
@@ -395,7 +397,7 @@ export const pages = {
   }
 
   function fiberglassPoolPage() {
-    return `${hero(pages["new-pools"])}${trustBand()}<section class="section fiberglass-intro"><div><p class="eyebrow">Our focus: Latham fiberglass</p><h2>One-piece strength.<br>Made for your backyard.</h2><p>Paradise Pools specializes in installing Latham fiberglass pools, with a range of shapes from clean-lined rectangles to relaxed freeforms. Choose a model, then personalize the look and features with our team.</p><a class="text-link" href="/photo-gallery/">Browse the pool photo gallery <span aria-hidden="true">&#8594;</span></a></div><div class="fiberglass-aside"><strong>Since 1963</strong><p>Local pool construction experience, with more than 1,500 in-ground pools built across Michiana.</p></div></section>${poolShapeGuide()}<section class="section model-section" id="pool-models"><p class="eyebrow">Explore Latham fiberglass models</p><h2>Different shapes.<br>Same Latham craftsmanship.</h2>${modelGallery()}<p class="model-disclaimer">Model availability, dimensions and features can vary. Ask Paradise Pools about current Latham options for your site.</p></section><section class="upgrade-section" id="tile-options"><div class="upgrade-heading"><p class="eyebrow light">Personalize your pool</p><h2>Latham upgrades<br>& available options</h2><p>Build your pool around how you want to use it. Final selections depend on model, site conditions and project scope.</p></div><div class="upgrade-grid"><div><strong>Lighting</strong><span>Extend the swim and set the evening mood.</span></div><div><strong>Heaters & heat pumps</strong><span>Choose heating equipment for your comfort and season.</span></div><div><strong>Slides</strong><span>Add a playful feature where the layout allows.</span></div><div><strong>Automatic pool cleaners</strong><span>Explore cleaner options to simplify regular upkeep.</span></div><div><strong>Water features</strong><span>Consider a waterfall, fountain or other feature.</span></div><div><strong>Salt system options</strong><span>Discuss saltwater-compatible equipment and setup.</span></div><div id="color-finish"><strong>Finishes & colors</strong><span>Compare Latham fiberglass finishes and color choices with our team. Final selections depend on your pool model and current availability.</span></div><div><strong>Tile & mosaics</strong><span>Ask about tile and mosaic options when planning your pool. We will confirm compatible choices for your selected model and finish.</span></div><div><strong>Concrete deck</strong><span>Plan the deck area around access, seating and circulation.</span></div><div><strong>Additional concrete</strong><span>Extra concrete can be discussed and is an additional cost.</span></div></div><p class="upgrade-note">Options and compatibility vary by pool model, site and equipment package. We'll review what's available for your project.</p></section><section class="section vinyl-note"><div><p class="eyebrow">Already have a vinyl liner pool?</p><h2>Liner replacement is a service.</h2><p>We replace more than 50 vinyl liners each year. Learn about liner replacement and our other pool services.</p><a class="button button-dark" href="/service/">Explore pool service <span aria-hidden="true">&#8594;</span></a></div></section><section class="bottom-cta"><div><p class="eyebrow">Ready when you are</p><h2>Let's plan your Latham pool.</h2></div><a class="button button-dark" href="/contact/">Request a fiberglass pool quote <span aria-hidden="true">&#8594;</span></a></section>`;
+    return `${hero(pages["new-pools"])}${trustBand()}<section class="section fiberglass-intro"><div><p class="eyebrow">Our focus: Latham fiberglass</p><h2>One-piece strength.<br>Made for your backyard.</h2><p>Paradise Pools specializes in installing Latham fiberglass pools, with a range of shapes from clean-lined rectangles to relaxed freeforms. Choose a model, then personalize the look and features with our team.</p><a class="text-link" href="/photo-gallery/">Browse the pool photo gallery <span aria-hidden="true">&#8594;</span></a></div><div class="fiberglass-aside"><strong>Since 1963</strong><p>Local pool construction experience, with more than 1,500 in-ground pools built across Michiana.</p></div></section><section class="section split-section" id="installation-timeline"><div><p class="eyebrow">Fiberglass pool installation</p><h2>How long does<br>installation take?</h2></div><div class="split-note"><p>Once construction starts, installing a fiberglass pool is a 3 to 5 day process. A fiberglass pool arrives as a single finished shell, which is why it goes in faster than a pool built in place.</p><p>Concrete, pavers or other decking may not be finished at the time the pool is installed. We will walk you through the full schedule for your backyard before work begins.</p><a class="text-link" href="/contact/">Ask about installation dates <span aria-hidden="true">&#8594;</span></a></div></section>${poolShapeGuide()}<section class="section model-section" id="pool-models"><p class="eyebrow">Explore Latham fiberglass models</p><h2>Different shapes.<br>Same Latham craftsmanship.</h2>${modelGallery()}<p class="model-disclaimer">Model availability, dimensions and features can vary. Ask Paradise Pools about current Latham options for your site.</p></section><section class="upgrade-section" id="tile-options"><div class="upgrade-heading"><p class="eyebrow light">Personalize your pool</p><h2>Latham upgrades<br>& available options</h2><p>Build your pool around how you want to use it. Final selections depend on model, site conditions and project scope.</p></div><div class="upgrade-grid"><div><strong>Lighting</strong><span>Extend the swim and set the evening mood.</span></div><div><strong>Heaters & heat pumps</strong><span>Choose heating equipment for your comfort and season.</span></div><div><strong>Slides</strong><span>Add a playful feature where the layout allows.</span></div><div><strong>Automatic pool cleaners</strong><span>Explore cleaner options to simplify regular upkeep.</span></div><div><strong>Water features</strong><span>Consider a waterfall, fountain or other feature.</span></div><div><strong>Salt system options</strong><span>Discuss saltwater-compatible equipment and setup.</span></div><div id="color-finish"><strong>Finishes & colors</strong><span>Compare Latham fiberglass finishes and color choices with our team. Final selections depend on your pool model and current availability.</span></div><div><strong>Tile & mosaics</strong><span>Ask about tile and mosaic options when planning your pool. We will confirm compatible choices for your selected model and finish.</span></div><div><strong>Concrete deck</strong><span>Plan the deck area around access, seating and circulation.</span></div><div><strong>Additional concrete</strong><span>Extra concrete can be discussed and is an additional cost.</span></div></div><p class="upgrade-note">Options and compatibility vary by pool model, site and equipment package. We'll review what's available for your project.</p></section><section class="section vinyl-note"><div><p class="eyebrow">Already have a vinyl liner pool?</p><h2>Liner replacement is a service.</h2><p>We replace more than 50 vinyl liners each year. Learn about liner replacement and our other pool services.</p><a class="button button-dark" href="/service/">Explore pool service <span aria-hidden="true">&#8594;</span></a></div></section><section class="bottom-cta"><div><p class="eyebrow">Ready when you are</p><h2>Let's plan your Latham pool.</h2></div><a class="button button-dark" href="/contact/">Request a fiberglass pool quote <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
   function equipmentPage() {
@@ -408,6 +410,7 @@ export const pages = {
 
       function waterCareFaq() {
         return faqSection("Water care questions", "Clear answers for clearer water.", "Water problems can have more than one cause. Test first, then match the next step to your pool and its equipment.", [
+          { question: "Is pool water testing free?", answer: "Yes. Bring a pool water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step for your pool. We reserve the right to charge for testing if no chemicals are ever purchased." },
           { question: "How often should I test my pool water?", answer: "BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Test again after heavy use, storms or a noticeable change in the water. Bring a sample to an Elkhart or Granger retail location for on-site testing and help interpreting the results." },
           { question: "What should I do if my pool water turns cloudy?", answer: "Check sanitizer and water balance, and make sure the pump and filter are circulating properly. Organic contaminants can contribute to cloudy water; after testing, the team may recommend a BioGuard shock such as Smart Shock. Follow the product label for your pool and sanitation system.", image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/24362d65c32110d487a5a879addfaae4/shock-product-feature.png", imageAlt: "BioGuard Smart Shock product visual" },
           { question: "The water looks dirty. Should I add chemicals?", answer: "Leaves, grit and visible debris need physical cleaning first: empty skimmer and pump baskets, brush surfaces, and vacuum as appropriate. If the water stays hazy after circulation and cleaning, bring in a sample so the water can be tested before selecting BioGuard treatment." },
@@ -467,7 +470,7 @@ export const pages = {
           <p class="eyebrow">Water care you can feel good about</p>
           <h2>BioGuard is a<br>care system, not<br>just a chemical.</h2>
           <p>Consistent water care helps protect swimmers, keep water comfortable and clear, and avoid preventable wear on pool surfaces and equipment. BioGuard's three-step program starts with sanitizer, follows with shock to remove contaminants, and includes algae control and prevention.</p>
-          <p>Paradise Pools carries BioGuard and Mineral Springs products. Visit one of our retail locations for regular on-site water testing and a product plan matched to your pool.</p>
+          <p>Paradise Pools carries BioGuard and Mineral Springs products. Bring a water sample to one of our retail locations for free on-site water testing and a product plan matched to your pool.</p>
           <a class="button button-dark" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a>
         </div>
         <div class="chemical-note">
@@ -494,7 +497,7 @@ export const pages = {
           <p>Bring a water sample to either retail location for frequent testing and a BioGuard product recommendation based on the results. Product selection depends on pool surface, sanitation system and test results.</p>
         </div>
       </section>
-      <section class="feature-strip"><img src="${cleanPhoto}" alt="Clear water in a Latham fiberglass pool" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, on-site water testing and the right supplies for your pool.</p><a class="button button-light" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a></div></section>`;
+      <section class="feature-strip"><img src="${cleanPhoto}" alt="Clear water in a Latham fiberglass pool" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, free on-site water testing and the right supplies for your pool.</p><a class="button button-light" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a></div></section>`;
   }
 
   function retailStoresPage() {
@@ -502,11 +505,11 @@ export const pages = {
       <section class="section retail-expertise">
         <p class="eyebrow">Experienced pool people, close to home</p>
         <h2>Bring your questions.<br>Leave with a plan.</h2>
-        <p>Our Elkhart and Granger retail teams bring years of hands-on knowledge about pools, water care and equipment. Stop in for regular on-site water tests: test results can point to the right BioGuard chemicals and a clear next step for your pool.</p>
+        <p>Our Elkhart and Granger retail teams bring years of hands-on knowledge about pools, water care and equipment. Stop in for free on-site water tests: test results can point to the right BioGuard chemicals and a clear next step for your pool.</p>
         <a class="button button-dark" href="/pool-chemicals/">Explore BioGuard water care <span aria-hidden="true">&#8594;</span></a>
       </section>
       <section class="locations-grid">${locationCard(elkhart)}${locationCard(granger)}</section>
-      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site and help you understand what your water needs, including BioGuard and Mineral Springs options.</p></section>
+      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options. We reserve the right to charge for testing if no chemicals are ever purchased.</p></section>
       ${reviewSection()}`;
   }
 
@@ -530,7 +533,7 @@ export const pages = {
       <section class="locations-grid store-location-detail" id="store-details" aria-label="${location.name} store hours and contact details">
         ${locationCard(location, true)}
         <div class="store-visit-copy"><p class="eyebrow">Plan your visit</p><h2>${location === elkhart ? 'Here through<br>every season.' : 'Your stop for<br>swimming season.'}</h2>
-          <p>${seasonalNote}</p><p>Bring a water sample for on-site testing, or call ahead about product availability and holiday hours.</p>
+          <p>${seasonalNote}</p><p>Bring a water sample for free on-site testing, or call ahead about product availability and holiday hours. We reserve the right to charge for testing if no chemicals are ever purchased.</p>
           <a class="text-link" href="mailto:service@thinkparadisepools.com">Email our service team <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="/contact/">Send a pool or service inquiry <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="${other.path}">${location === granger ? 'See Elkhart store hours' : 'See our Granger store'} <span aria-hidden="true">&#8594;</span></a>
