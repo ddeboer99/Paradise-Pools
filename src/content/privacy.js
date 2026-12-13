@@ -13,6 +13,7 @@ const sections = [
   ['security', 'Security'],
   ['external-links', 'Other websites'],
   ['privacy-contact', 'Contact us'],
+  ['store-offers', 'In-store water testing'],
   ['website-terms', 'Website terms'],
 ];
 
@@ -64,6 +65,9 @@ export function privacyPage() {
         <p>For a question or request about your information, contact Paradise Pools:</p>
         <address>655 County Road 17, Suite 11<br>Elkhart, IN 46516<br><a href="tel:+15742642488">(574) 264-2488</a><br><a href="mailto:service@thinkparadisepools.com">service@thinkparadisepools.com</a></address>
         <p>You can also use our <a href="/contact/">contact page</a> or find <a href="/locations/">both retail locations</a>. Learn more <a href="/about-us/">about Paradise Pools</a>.</p>
+      </section>
+      <section id="store-offers"><h2>In-store water testing</h2>
+        <p>Pool water testing at our retail locations is free. We reserve the right to charge for testing if no chemicals are ever purchased.</p>
       </section>
       <section id="website-terms"><h2>Website Terms and Conditions</h2>
         ${websiteTerms.blocks.map(block => `<${block.tag}>${escapeHtml(block.text)}</${block.tag}>`).join('\n')}

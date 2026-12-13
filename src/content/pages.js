@@ -411,7 +411,7 @@ export const pages = {
 
       function waterCareFaq() {
         return faqSection("Water care questions", "Clear answers for clearer water.", "Water problems can have more than one cause. Test first, then match the next step to your pool and its equipment.", [
-          { question: "Is pool water testing free?", answer: "Yes. Bring a pool water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step for your pool. We reserve the right to charge for testing if no chemicals are ever purchased." },
+          { question: "Is pool water testing free?", answer: "Yes. Bring a pool water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step for your pool." },
           { question: "How often should I test my pool water?", answer: "BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Test again after heavy use, storms or a noticeable change in the water. Bring a sample to an Elkhart or Granger retail location for on-site testing and help interpreting the results." },
           { question: "What should I do if my pool water turns cloudy?", answer: "Check sanitizer and water balance, and make sure the pump and filter are circulating properly. Organic contaminants can contribute to cloudy water; after testing, the team may recommend a BioGuard shock such as Smart Shock. Follow the product label for your pool and sanitation system.", image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/24362d65c32110d487a5a879addfaae4/shock-product-feature.png", imageAlt: "BioGuard Smart Shock product visual" },
           { question: "The water looks dirty. Should I add chemicals?", answer: "Leaves, grit and visible debris need physical cleaning first: empty skimmer and pump baskets, brush surfaces, and vacuum as appropriate. If the water stays hazy after circulation and cleaning, bring in a sample so the water can be tested before selecting BioGuard treatment." },
@@ -510,7 +510,7 @@ export const pages = {
         <a class="button button-dark" href="/pool-chemicals/">Explore BioGuard water care <span aria-hidden="true">&#8594;</span></a>
       </section>
       <section class="locations-grid">${locationCard(elkhart)}${locationCard(granger)}</section>
-      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options. We reserve the right to charge for testing if no chemicals are ever purchased.</p></section>
+      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options.</p></section>
       ${reviewSection()}`;
   }
 
@@ -547,7 +547,7 @@ export const pages = {
       <section class="locations-grid store-location-detail" id="store-details" aria-label="${location.name} store hours and contact details">
         ${locationCard(location, true)}
         <div class="store-visit-copy"><p class="eyebrow">Plan your visit</p><h2>${location === elkhart ? 'Here through<br>every season.' : 'Your stop for<br>swimming season.'}</h2>
-          <p>${seasonalNote}</p><p>Bring a water sample for free on-site testing, or call ahead about product availability and holiday hours. We reserve the right to charge for testing if no chemicals are ever purchased.</p>
+          <p>${seasonalNote}</p><p>Bring a water sample for free on-site testing, or call ahead about product availability and holiday hours.</p>
           <a class="text-link" href="mailto:service@thinkparadisepools.com">Email our service team <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="/contact/">Send a pool or service inquiry <span aria-hidden="true">&#8594;</span></a>
           <a class="text-link" href="${other.path}">${location === granger ? 'See Elkhart store hours' : 'See our Granger store'} <span aria-hidden="true">&#8594;</span></a>
