@@ -14,6 +14,7 @@ export const routePaths = {
   "granger-store": "/granger-store/",
   "photo-gallery": "/photo-gallery/",
   "seasonal-service": "/service/pool-opening-and-closing-contract/",
+  "liner-replacement": "/vinyl-liner-replacement/",
   "privacy-policy": "/privacy-policy/",
   "image-use": "/image-license-and-use/",
   "contact": "/contact/"
