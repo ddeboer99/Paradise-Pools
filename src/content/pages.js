@@ -567,7 +567,7 @@ export const pages = {
 
   function waterTestingPage() {
     return `${hero(pages["water-testing"])}
-      <section class="section section-centered">
+      <section class="section section-centered water-testing-steps">
         <p class="eyebrow">How it works</p><h2>Three steps to<br>water you can trust.</h2>
         ${serviceCards([
           { title: "Bring a sample", copy: "Fill a clean container with pool or spa water and bring it to our Elkhart or Granger store.", href: "#water-testing-stores", link: "Find a store" },
@@ -585,8 +585,8 @@ export const pages = {
           <h3>What to do next</h3><p>A product plan matched to your pool surface, sanitation system and results.</p>
         </div>
       </section>
-      <section class="section visit-note"><p class="eyebrow">When to test</p><h2>A good habit<br>all season.</h2><p>BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Bring a sample any time the water changes color, turns cloudy, or after heavy use or a storm.</p></section>
-      <section class="locations-grid" id="water-testing-stores" aria-label="Where to bring your water sample">${locationCard(elkhart)}${locationCard(granger)}</section>`;
+      <section class="feature-strip water-testing-habit"><img src="/assets/images/elkhart-store-front-counter-1448.webp" width="1448" height="1086" alt="Front counter at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">When to test</p><h2>A good habit<br>all season.</h2><p>BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Bring a sample any time the water changes color, turns cloudy, or after heavy use or a storm.</p></div></section>
+      <section class="locations-grid locations-grid-plain" id="water-testing-stores" aria-label="Where to bring your water sample">${locationCard(elkhart)}${locationCard(granger)}</section>`;
   }
 
   function retailStoresPage() {

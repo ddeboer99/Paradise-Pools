@@ -308,6 +308,10 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .location-hours p { margin-bottom: 7px; color: #59655f; font-size: 12px; }
 .location-hours p:nth-child(2), .location-hours p:nth-child(6), .location-hours p:nth-child(10) { margin-top: 16px; color: var(--ink); font-weight: 700; }
 .visit-note { text-align: center; }
+.water-testing-steps { padding-top: 72px; padding-bottom: 64px; }
+.water-testing-steps > h2 { margin-bottom: 8px; }
+.water-testing-habit > div > p:not(.eyebrow) { margin-bottom: 0; }
+.locations-grid-plain { background: var(--paper); }
 .visit-note > p:last-child { max-width: 540px; margin: 0 auto; }
 .contact-layout { display: grid; grid-template-columns: 1.3fr .7fr; gap: 10%; padding: 85px 12%; background: var(--paper-deep); }
 .inquiry-form { display: grid; grid-template-columns: .8fr 1.2fr; gap: 32px; }
