@@ -99,7 +99,7 @@ export const pages = {
     },
     "new-pools": {
       title: "Fiberglass Pool Installation & Construction | Paradise Pools",
-      description: "Latham fiberglass pool installation and construction in Elkhart, Granger and across Michiana. Explore models, colors and upgrades. Building pools since 1963.",
+      description: "Latham fiberglass pool installation in Elkhart, Granger and across Michiana. See how it works, how long it takes, and every model. Building pools since 1963.",
       eyebrow: "Latham fiberglass pools · Michiana since 1963",
       heading: "Your backyard,\nreimagined.",
       intro: "Paradise Pools specializes in Latham fiberglass pools. Explore different models, finishes and upgrades, then work with our local team to plan the pool around your backyard.",
@@ -230,6 +230,18 @@ export const pages = {
       image: cleanPhoto,
       imageAlt: "Bright, clean swimming pool water",
       render: waterCarePage
+    },
+    "water-testing": {
+      title: "Free Pool Water Testing in Elkhart & Granger | Paradise Pools",
+      description: "Bring a pool water sample to Paradise Pools in Elkhart or Granger for a free in-store test and a BioGuard care plan matched to your results.",
+      eyebrow: "Water testing · Elkhart & Granger",
+      heading: "Free pool\nwater testing.",
+      intro: "Bring a sample of your pool water to our Elkhart or Granger store. We test it while you wait and tell you what your water needs.",
+      image: "/assets/images/elkhart-store-chemical-aisle-1448.webp",
+      imageAlt: "BioGuard pool chemicals at the Paradise Pools Elkhart store",
+      primaryHref: "#water-testing-stores",
+      primaryLabel: "Where to bring your sample",
+      render: waterTestingPage
     },
     "about-us": {
       title: "About Paradise Pools | Serving Michiana Since 1963",
@@ -398,7 +410,12 @@ export const pages = {
   }
 
   function fiberglassPoolPage() {
-    return `${hero(pages["new-pools"])}${trustBand()}<section class="section fiberglass-intro"><div><p class="eyebrow">Our focus: Latham fiberglass</p><h2>One-piece strength.<br>Made for your backyard.</h2><p>Paradise Pools specializes in installing Latham fiberglass pools, with a range of shapes from clean-lined rectangles to relaxed freeforms. Choose a model, then personalize the look and features with our team.</p><a class="text-link" href="/photo-gallery/">Browse the pool photo gallery <span aria-hidden="true">&#8594;</span></a></div><div class="fiberglass-aside"><strong>Since 1963</strong><p>Local pool construction experience, with more than 1,500 in-ground pools built across Michiana.</p></div></section><section class="section split-section" id="installation-timeline"><div><p class="eyebrow">Fiberglass pool installation</p><h2>How long does<br>installation take?</h2></div><div class="split-note"><p>Once construction starts, installing a fiberglass pool is a 3 to 5 day process. A fiberglass pool arrives as a single finished shell, which is why it goes in faster than a pool built in place.</p><p>Concrete, pavers or other decking may not be finished at the time the pool is installed. We will walk you through the full schedule for your backyard before work begins.</p><a class="text-link" href="/contact/">Ask about installation dates <span aria-hidden="true">&#8594;</span></a></div></section>${poolShapeGuide()}<section class="section model-section" id="pool-models"><p class="eyebrow">Explore Latham fiberglass models</p><h2>Different shapes.<br>Same Latham craftsmanship.</h2>${modelGallery()}<p class="model-disclaimer">Model availability, dimensions and features can vary. Ask Paradise Pools about current Latham options for your site.</p></section><section class="upgrade-section" id="tile-options"><div class="upgrade-heading"><p class="eyebrow light">Personalize your pool</p><h2>Latham upgrades<br>& available options</h2><p>Build your pool around how you want to use it. Final selections depend on model, site conditions and project scope.</p></div><div class="upgrade-grid"><div><strong>Lighting</strong><span>Extend the swim and set the evening mood.</span></div><div><strong>Heaters & heat pumps</strong><span>Choose heating equipment for your comfort and season.</span></div><div><strong>Slides</strong><span>Add a playful feature where the layout allows.</span></div><div><strong>Automatic pool cleaners</strong><span>Explore cleaner options to simplify regular upkeep.</span></div><div><strong>Water features</strong><span>Consider a waterfall, fountain or other feature.</span></div><div><strong>Salt system options</strong><span>Discuss saltwater-compatible equipment and setup.</span></div><div id="color-finish"><strong>Finishes & colors</strong><span>Compare Latham fiberglass finishes and color choices with our team. Final selections depend on your pool model and current availability.</span></div><div><strong>Tile & mosaics</strong><span>Ask about tile and mosaic options when planning your pool. We will confirm compatible choices for your selected model and finish.</span></div><div><strong>Concrete deck</strong><span>Plan the deck area around access, seating and circulation.</span></div><div><strong>Additional concrete</strong><span>Extra concrete can be discussed and is an additional cost.</span></div></div><p class="upgrade-note">Options and compatibility vary by pool model, site and equipment package. We'll review what's available for your project.</p></section><section class="section vinyl-note"><div><p class="eyebrow">Already have a vinyl liner pool?</p><h2>Liner replacement is a service.</h2><p>We replace more than 50 vinyl liners each year. Learn about liner replacement and our other pool services.</p><a class="button button-dark" href="/service/">Explore pool service <span aria-hidden="true">&#8594;</span></a></div></section><section class="bottom-cta"><div><p class="eyebrow">Ready when you are</p><h2>Let's plan your Latham pool.</h2></div><a class="button button-dark" href="/contact/">Request a fiberglass pool quote <span aria-hidden="true">&#8594;</span></a></section>`;
+    return `${hero(pages["new-pools"])}${trustBand()}<section class="section fiberglass-intro"><div><p class="eyebrow">Our focus: Latham fiberglass</p><h2>One-piece strength.<br>Made for your backyard.</h2><p>Paradise Pools specializes in installing Latham fiberglass pools, with a range of shapes from clean-lined rectangles to relaxed freeforms. Choose a model, then personalize the look and features with our team.</p><a class="text-link" href="/photo-gallery/">Browse the pool photo gallery <span aria-hidden="true">&#8594;</span></a></div><div class="fiberglass-aside"><strong>Since 1963</strong><p>Local pool construction experience, with more than 1,500 in-ground pools built across Michiana.</p></div></section><section class="section split-section" id="installation-timeline"><div><p class="eyebrow">Fiberglass pool installation</p><h2>How long does<br>installation take?</h2></div><div class="split-note"><p>Once construction starts, installing a fiberglass pool is a 3 to 5 day process. A fiberglass pool arrives as a single finished shell, which is why it goes in faster than a pool built in place.</p><p>Concrete, pavers or other decking may not be finished at the time the pool is installed. We will walk you through the full schedule for your backyard before work begins.</p><a class="text-link" href="/contact/">Ask about installation dates <span aria-hidden="true">&#8594;</span></a></div></section><section class="section section-centered" id="installation-steps"><p class="eyebrow">From first visit to first swim</p><h2>How a fiberglass pool<br>installation works.</h2>${serviceCards([
+        { title: "Choose your pool", copy: "Pick a Latham fiberglass model, size and finish with our team, then add the options that fit how you want to use it.", href: "#pool-models", link: "Browse pool models" },
+        { title: "Plan your backyard", copy: "We talk through where the pool will sit, access to your yard and the features around it, so you know the plan before work starts.", href: "/contact/", link: "Start planning" },
+        { title: "Install the pool", copy: "Once construction starts, putting the pool in is a 3 to 5 day process. We keep you posted on the schedule along the way.", href: "#installation-timeline", link: "See the timeline" },
+        { title: "Finish the space", copy: "Decking such as concrete or pavers may follow the pool itself. Add an automatic cover, lighting or a water feature to make it yours.", href: "#tile-options", link: "Explore upgrades" }
+      ])}</section><section class="section split-section" id="fiberglass-vs-vinyl"><div><p class="eyebrow">Fiberglass or vinyl liner?</p><h2>Why we install<br>fiberglass.</h2><p>Paradise Pools has built gunite, vinyl liner and fiberglass pools since 1963, and we still replace more than 50 vinyl liners a year. That experience is why our new pools today are Latham fiberglass.</p></div><div class="split-note"><h3>One finished shell</h3><p>A fiberglass pool is made in one piece and delivered ready to set, so installation takes days once construction starts.</p><h3>No liner to replace</h3><p>A vinyl liner pool needs a new liner from time to time. A fiberglass pool has no liner.</p><h3>Shapes and features built in</h3><p>Steps, benches, tanning ledges and built-in spas are part of the shell on the models that include them.</p><h3>Already own a vinyl liner pool?</h3><p>We can help with that too. Ask about liner replacement on our pool service page.</p><a class="text-link" href="/service/">Explore pool service <span aria-hidden="true">&#8594;</span></a></div></section>${poolShapeGuide()}<section class="section model-section" id="pool-models"><p class="eyebrow">Explore Latham fiberglass models</p><h2>Different shapes.<br>Same Latham craftsmanship.</h2>${modelGallery()}<p class="model-disclaimer">Model availability, dimensions and features can vary. Ask Paradise Pools about current Latham options for your site.</p></section><section class="upgrade-section" id="tile-options"><div class="upgrade-heading"><p class="eyebrow light">Personalize your pool</p><h2>Latham upgrades<br>& available options</h2><p>Build your pool around how you want to use it. Final selections depend on model, site conditions and project scope.</p></div><div class="upgrade-grid"><div><strong>Lighting</strong><span>Extend the swim and set the evening mood.</span></div><div><strong>Heaters & heat pumps</strong><span>Choose heating equipment for your comfort and season.</span></div><div><strong>Slides</strong><span>Add a playful feature where the layout allows.</span></div><div><strong>Automatic pool cleaners</strong><span>Explore cleaner options to simplify regular upkeep.</span></div><div><strong>Water features</strong><span>Consider a waterfall, fountain or other feature.</span></div><div><strong>Salt system options</strong><span>Discuss saltwater-compatible equipment and setup.</span></div><div id="color-finish"><strong>Finishes & colors</strong><span>Compare Latham fiberglass finishes and color choices with our team. Final selections depend on your pool model and current availability.</span></div><div><strong>Tile & mosaics</strong><span>Ask about tile and mosaic options when planning your pool. We will confirm compatible choices for your selected model and finish.</span></div><div><strong>Concrete deck</strong><span>Plan the deck area around access, seating and circulation.</span></div><div><strong>Additional concrete</strong><span>Extra concrete can be discussed and is an additional cost.</span></div></div><p class="upgrade-note">Options and compatibility vary by pool model, site and equipment package. We'll review what's available for your project.</p></section><section class="section vinyl-note"><div><p class="eyebrow">Already have a vinyl liner pool?</p><h2>Liner replacement is a service.</h2><p>We replace more than 50 vinyl liners each year. Learn about liner replacement and our other pool services.</p><a class="button button-dark" href="/service/">Explore pool service <span aria-hidden="true">&#8594;</span></a></div></section><section class="bottom-cta"><div><p class="eyebrow">Ready when you are</p><h2>Let's plan your Latham pool.</h2></div><a class="button button-dark" href="/contact/">Request a fiberglass pool quote <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
   function equipmentPage() {
@@ -407,6 +424,39 @@ export const pages = {
 
       function faqSection(eyebrow, title, introduction, questions) {
         return `<section class="section faq-section"><div class="faq-heading"><p class="eyebrow">${eyebrow}</p><h2>${title}</h2><p>${introduction}</p></div><div class="faq-list">${questions.map((item) => `<details><summary>${item.question}<span aria-hidden="true">+</span></summary><div class="faq-answer"><p>${item.answer}</p>${item.image ? `<img class="faq-product-image" src="${item.image}" alt="${item.imageAlt}" loading="lazy">` : ""}${item.link ? `<a class="text-link" href="${item.link.href}">${item.link.label} <span aria-hidden="true">&#8594;</span></a>` : ""}</div></details>`).join("")}</div></section>`;
+      }
+
+      // Question-and-answer data for search engines. Answers are plain text.
+      function faqSchema(questions) {
+        const data = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: questions.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) };
+        return `<script type="application/ld+json">${JSON.stringify(data).replaceAll("<", "\\u003c")}</script>`;
+      }
+
+      function installationFaq() {
+        const questions = [
+          { question: "How long does it take to install a fiberglass pool?", answer: "Once construction starts, installing the pool is a 3 to 5 day process. Planning, choosing your model and scheduling come before that, so talk with us early about the season you have in mind." },
+          { question: "How much does a fiberglass pool cost?", answer: "Pricing for a fiberglass pool begins in the mid $60,000 to $110,000 range. That is an installed base price. Options and add-ons are additional. Contact us for a quote on the model you have in mind.", link: { href: "/contact/", label: "Request a fiberglass pool quote" } },
+          { question: "Will the concrete or pavers be finished when the pool is installed?", answer: "Not always. Concrete, pavers or other decking may not be completed at the time the pool is installed. We will go over the full schedule for your backyard before work begins." },
+          { question: "What kind of pools does Paradise Pools install?", answer: `We install Latham fiberglass in-ground pools. Our catalog includes ${poolModels.length} Latham models, from rectangular designs such as Olympia and Apollo to freeform shapes, with options like tanning ledges and built-in spas on selected models.` },
+          { question: "Do you still build vinyl liner or gunite pools?", answer: "Our history includes gunite, vinyl liner and fiberglass pools. Today our new pool construction is focused on Latham fiberglass. If you already own a vinyl liner pool, we replace more than 50 liners a year.", link: { href: "/service/", label: "Explore pool service" } },
+          { question: "Can I add an automatic cover to a new fiberglass pool?", answer: "Yes. Paradise Pools installs and services Coverstar automatic covers, and several Latham models in our catalog are listed as automatic-cover ready. We will confirm what fits your selected model.", link: { href: "/automatic-covers/", label: "Explore pool covers" } },
+          { question: "Where do you install pools?", answer: "We install pools across Michiana, including Elkhart, Granger, Edwardsburg, Osceola, Mishawaka, Niles, Goshen, Bristol and South Bend. Not sure if you are in our area? Ask us." },
+          { question: "How do I get a quote for a fiberglass pool?", answer: "Send us a message through the contact page or call our Elkhart or Granger store. Tell us about your backyard and the models you like, and our team will follow up.", link: { href: "/contact/", label: "Request a fiberglass pool quote" } }
+        ];
+        return faqSection("Fiberglass pool installation questions", "Straight answers before you dig.", "A few things homeowners ask us first. For anything about your own backyard, our team is glad to talk it through.", questions) + faqSchema(questions);
+      }
+
+      function waterTestingFaq() {
+        const questions = [
+          { question: "Is pool water testing free?", answer: "Yes. Bring a pool water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step for your pool." },
+          { question: "How long does a water test take?", answer: "About five minutes in the store. You can wait while we run it and go over the results with you." },
+          { question: "Do you test spa and hot tub water too?", answer: "Yes. Bring a spa water sample the same way you would a pool sample and we will test it in store." },
+          { question: "What does the water test check?", answer: "Our BioGuard ALEX analysis reports chlorine, pH, total alkalinity, total hardness, stabilizer (cyanuric acid), total dissolved solids, copper, iron and phosphate, plus salt for saltwater pools. It also gives an overall water balance reading." },
+          { question: "How often should I have my pool water tested?", answer: "BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Test again after heavy use, storms or a noticeable change in the water." },
+          { question: "My pool is green or cloudy. Should I bring a sample?", answer: "Yes. Color and cloudiness are clues, not a complete diagnosis. Testing first lets us match the treatment to what your water actually needs.", link: { href: "/pool-chemicals/", label: "Explore water care" } },
+          { question: "Where can I get my pool water tested?", answer: "At our Elkhart store, 655 County Road 17, Suite 11, which is open year-round, and at our Granger store, 15065 State Road 23, during its season. Check store hours before you come.", link: { href: "/locations/", label: "See both retail locations" } }
+        ];
+        return faqSection("Water testing questions", "Good to know before you stop in.", "Quick answers about bringing in a sample. Call either store if you have a question we did not cover.", questions) + faqSchema(questions);
       }
 
       function waterCareFaq() {
@@ -471,7 +521,7 @@ export const pages = {
           <p class="eyebrow">Water care you can feel good about</p>
           <h2>BioGuard is a<br>care system, not<br>just a chemical.</h2>
           <p>Consistent water care helps protect swimmers, keep water comfortable and clear, and avoid preventable wear on pool surfaces and equipment. BioGuard's three-step program starts with sanitizer, follows with shock to remove contaminants, and includes algae control and prevention.</p>
-          <p>Paradise Pools carries BioGuard and Mineral Springs products. Bring a water sample to one of our retail locations for free on-site water testing and a product plan matched to your pool.</p>
+          <p>Paradise Pools carries BioGuard and Mineral Springs products. Bring a water sample to one of our retail locations for <a href="/pool-water-testing/">free on-site water testing</a> and a product plan matched to your pool.</p>
           <a class="button button-dark" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a>
         </div>
         <div class="chemical-note">
@@ -501,6 +551,30 @@ export const pages = {
       <section class="feature-strip"><img src="${cleanPhoto}" alt="Clear water in a Latham fiberglass pool" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, free on-site water testing and the right supplies for your pool.</p><a class="button button-light" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a></div></section>`;
   }
 
+  function waterTestingPage() {
+    return `${hero(pages["water-testing"])}
+      <section class="section section-centered">
+        <p class="eyebrow">How it works</p><h2>Three steps to<br>water you can trust.</h2>
+        ${serviceCards([
+          { title: "Bring a sample", copy: "Fill a clean container with pool or spa water and bring it to our Elkhart or Granger store.", href: "#water-testing-stores", link: "Find a store" },
+          { title: "We test it in store", copy: "Our team runs a BioGuard ALEX water analysis, which looks at your readings together instead of one at a time. It takes about five minutes.", href: "https://bioguard.com/bioguard-alex-professional-water-testing", link: "How ALEX testing works" },
+          { title: "Leave with a plan", copy: "We explain the results in plain terms and point you to the BioGuard or Mineral Springs products your water needs.", href: "/pool-chemicals/", link: "Explore water care" }
+        ])}
+      </section>
+      <section class="section split-section">
+        <div><p class="eyebrow">What a test tells you</p><h2>Stop guessing.<br>Start with a test.</h2><p>Clear water can still be out of balance, and cloudy or green water can have more than one cause. A test shows what is going on before you spend money on products.</p></div>
+        <div class="split-note">
+          <h3>Chlorine</h3><p>Whether there is enough sanitizer working in the water to keep it clean.</p>
+          <h3>pH, alkalinity and hardness</h3><p>Balance affects swimmer comfort and how well your sanitizer works.</p>
+          <h3>Stabilizer, salt and dissolved solids</h3><p>Readings that change how your sanitizer performs over the season.</p>
+          <h3>Copper, iron and phosphate</h3><p>These can be behind staining, scale or stubborn water problems.</p>
+          <h3>What to do next</h3><p>A product plan matched to your pool surface, sanitation system and results.</p>
+        </div>
+      </section>
+      <section class="section visit-note"><p class="eyebrow">When to test</p><h2>A good habit<br>all season.</h2><p>BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Bring a sample any time the water changes color, turns cloudy, or after heavy use or a storm.</p></section>
+      <section class="locations-grid" id="water-testing-stores" aria-label="Where to bring your water sample">${locationCard(elkhart)}${locationCard(granger)}</section>`;
+  }
+
   function retailStoresPage() {
     return `${hero(pages.locations)}
       <section class="section retail-expertise">
@@ -508,6 +582,7 @@ export const pages = {
         <h2>Bring your questions.<br>Leave with a plan.</h2>
         <p>Our Elkhart and Granger retail teams bring years of hands-on knowledge about pools, water care and equipment. Stop in for free on-site water tests: test results can point to the right BioGuard chemicals and a clear next step for your pool.</p>
         <a class="button button-dark" href="/pool-chemicals/">Explore BioGuard water care <span aria-hidden="true">&#8594;</span></a>
+        <a class="text-link" href="/pool-water-testing/">How free water testing works <span aria-hidden="true">&#8594;</span></a>
       </section>
       <section class="locations-grid">${locationCard(elkhart)}${locationCard(granger)}</section>
       <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options.</p></section>
@@ -557,7 +632,7 @@ export const pages = {
       ${location === elkhart ? elkhartStorePhotos() : ''}
       <section class="section store-services"><p class="eyebrow">Pool, water & equipment know-how</p><h2>How can we help?</h2>
         ${serviceCards([
-          { title: 'Water care & supplies', copy: 'Explore BioGuard and Mineral Springs water care, and bring your questions to our retail team.', href: '/pool-chemicals/', link: 'Explore water care' },
+          { title: 'Free water testing', copy: 'Bring a pool water sample and we will test it in store, then match BioGuard and Mineral Springs care to your results.', href: '/pool-water-testing/', link: 'How water testing works' },
           { title: 'Pool service', copy: 'Plan openings and closings, ask about liner replacement, or arrange help with an existing pool.', href: '/service/', link: 'Explore pool service' },
           { title: 'Equipment advice', copy: 'Get guidance on pool pumps, filters, heaters and other equipment that needs attention.', href: '/equipment/', link: 'Explore equipment help' }
         ])}
@@ -590,7 +665,8 @@ export function renderRawPage(route) {
   let content = pages[route].render();
   if (route === 'chemicals') content += waterCareProductSection() + waterCareFaq() + waterCareVideoSection();
   if (route === 'equipment') content += equipmentFaq() + '<section class="faq-follow-up"><p>Still can’t get it to work?</p><a class="button button-coral" href="/contact/">Schedule a service call today <span aria-hidden="true">&#8594;</span></a></section>';
-  if (route === 'new-pools') content += poolCompareControls() + poolReviewSection(poolModels);
+  if (route === 'new-pools') content += installationFaq() + poolCompareControls() + poolReviewSection(poolModels);
+  if (route === 'water-testing') content += waterTestingFaq() + '<section class="faq-follow-up"><p>Ready when you are.</p><a class="button button-coral" href="/locations/">Find store hours &amp; directions <span aria-hidden="true">&#8594;</span></a></section>';
   return content;
 }
 

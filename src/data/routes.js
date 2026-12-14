@@ -7,6 +7,7 @@ export const routePaths = {
   "automatic-covers": "/automatic-covers/",
   "equipment": "/equipment/",
   "chemicals": "/pool-chemicals/",
+  "water-testing": "/pool-water-testing/",
   "about-us": "/about-us/",
   "locations": "/locations/",
   "elkhart-store": "/elkhart-store/",
