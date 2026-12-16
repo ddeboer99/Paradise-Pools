@@ -678,6 +678,9 @@ main [id] { scroll-margin-top: 120px; }
 .photo-gallery-item figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding-top: 14px; font-size: 12px; line-height: 1.6; }
 .photo-gallery-item figcaption span { color: var(--coral-dark); }
 .gallery-next { background: var(--paper-deep); }
+.latham-gallery { background: var(--paper-deep); }
+.latham-gallery .photo-gallery-item img { background: var(--paper); }
+.latham-gallery > .text-link { display: inline-block; margin-top: 34px; }
 .gallery-next > p { max-width: 660px; }
 .gallery-next .hero-actions { flex-wrap: wrap; }
 .seasonal-intro { padding-bottom: 64px; }

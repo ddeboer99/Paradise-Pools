@@ -1,0 +1,122 @@
+{
+  "corinthian-14-lawn": [
+    {
+      "src": "/assets/images/latham-corinthian-14-lawn-480.webp",
+      "width": 480,
+      "height": 360,
+      "bytes": 46382
+    },
+    {
+      "src": "/assets/images/latham-corinthian-14-lawn-960.webp",
+      "width": 960,
+      "height": 721,
+      "bytes": 199742
+    },
+    {
+      "src": "/assets/images/latham-corinthian-14-lawn-1000.webp",
+      "width": 1000,
+      "height": 751,
+      "bytes": 228404
+    }
+  ],
+  "bermuda-night-lights": [
+    {
+      "src": "/assets/images/latham-bermuda-night-lights-480.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 27858
+    },
+    {
+      "src": "/assets/images/latham-bermuda-night-lights-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 102366
+    },
+    {
+      "src": "/assets/images/latham-bermuda-night-lights-1000.webp",
+      "width": 1000,
+      "height": 667,
+      "bytes": 118510
+    }
+  ],
+  "axiom-aerial-stone-deck": [
+    {
+      "src": "/assets/images/latham-axiom-aerial-stone-deck-480.webp",
+      "width": 480,
+      "height": 320,
+      "bytes": 33500
+    },
+    {
+      "src": "/assets/images/latham-axiom-aerial-stone-deck-960.webp",
+      "width": 960,
+      "height": 640,
+      "bytes": 110610
+    },
+    {
+      "src": "/assets/images/latham-axiom-aerial-stone-deck-1200.webp",
+      "width": 1200,
+      "height": 800,
+      "bytes": 155130
+    }
+  ],
+  "corinthian-16-aerial-garden": [
+    {
+      "src": "/assets/images/latham-corinthian-16-aerial-garden-480.webp",
+      "width": 480,
+      "height": 300,
+      "bytes": 45390
+    },
+    {
+      "src": "/assets/images/latham-corinthian-16-aerial-garden-960.webp",
+      "width": 960,
+      "height": 599,
+      "bytes": 154454
+    },
+    {
+      "src": "/assets/images/latham-corinthian-16-aerial-garden-1200.webp",
+      "width": 1200,
+      "height": 749,
+      "bytes": 220814
+    }
+  ],
+  "astoria-12-patio": [
+    {
+      "src": "/assets/images/latham-astoria-12-patio-480.webp",
+      "width": 480,
+      "height": 270,
+      "bytes": 28144
+    },
+    {
+      "src": "/assets/images/latham-astoria-12-patio-960.webp",
+      "width": 960,
+      "height": 540,
+      "bytes": 101128
+    },
+    {
+      "src": "/assets/images/latham-astoria-12-patio-1200.webp",
+      "width": 1200,
+      "height": 675,
+      "bytes": 137958
+    }
+  ],
+  "corinthian-night-fire": [
+    {
+      "src": "/assets/images/latham-corinthian-night-fire-480.webp",
+      "width": 480,
+      "height": 395,
+      "bytes": 46636
+    },
+    {
+      "src": "/assets/images/latham-corinthian-night-fire-960.webp",
+      "width": 960,
+      "height": 790,
+      "bytes": 160008
+    },
+    {
+      "src": "/assets/images/latham-corinthian-night-fire-999.webp",
+      "width": 999,
+      "height": 822,
+      "bytes": 174976
+    }
+  ]
+}

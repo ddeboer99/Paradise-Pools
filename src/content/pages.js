@@ -5,6 +5,7 @@ import { poolModels, poolModelFacets, comparePoolModels } from "../data/pools.js
 import galleryPhotos from "../data/gallery.json" with { type: "json" };
 import { privacyPage } from "./privacy.js";
 import storePhotos from "../data/store-photos.json" with { type: "json" };
+import lathamPhotos from "../data/latham-photos.json" with { type: "json" };
 
       function waterCareProductSection() {
         const products = [
@@ -753,6 +754,18 @@ export const pages = {
 
   function photoGalleryPage() {
     return `${hero(pages["photo-gallery"])}
+      <section class="section photo-gallery-section latham-gallery" id="fiberglass-photos" aria-labelledby="fiberglass-photos-title">
+        <div class="gallery-intro"><p class="eyebrow">What we install today</p><h2 id="fiberglass-photos-title">Latham fiberglass pools<br>in real backyards.</h2><p>Paradise Pools installs Latham fiberglass pools. These photos from Latham show a few of the models in finished backyards, by day and at night.</p></div>
+        <div class="photo-gallery-grid">${[
+          ["corinthian-14-lawn", "Latham Corinthian 14 fiberglass pool with a stone deck and fence", "Corinthian 14"],
+          ["bermuda-night-lights", "Latham Bermuda fiberglass pool with a spa, lit at night", "Bermuda with spa, at night"],
+          ["axiom-aerial-stone-deck", "Latham Axiom freeform fiberglass pool with a paver deck", "Axiom"],
+          ["corinthian-16-aerial-garden", "Latham Corinthian 16 fiberglass pool seen from above", "Corinthian 16"],
+          ["astoria-12-patio", "Latham Astoria fiberglass pool with a built-in spa", "Astoria with spa"],
+          ["corinthian-night-fire", "Latham Corinthian fiberglass pool at night beside a fire feature", "Corinthian, at night"]
+        ].map(([key, alt, caption]) => { const sources = lathamPhotos[key]; const largest = sources.at(-1); return `<figure class="photo-gallery-item"><img src="${largest.src}" alt="${alt}" width="${largest.width}" height="${largest.height}" srcset="${sources.map((source) => `${source.src} ${source.width}w`).join(", ")}" sizes="(max-width: 620px) 86vw, (max-width: 900px) 42vw, 27vw" loading="lazy" decoding="async"><figcaption>${caption}</figcaption></figure>`; }).join("")}</div>
+        <a class="text-link" href="/pool-construction/#pool-models">See every Latham model we offer <span aria-hidden="true">&#8594;</span></a>
+      </section>
       <section class="section photo-gallery-section" id="gallery-photos" aria-labelledby="gallery-title">
         <div class="gallery-intro"><p class="eyebrow">A closer look</p><h2 id="gallery-title">Shapes, water features<br>& poolside details.</h2><p>Select a photo to open the full image in a new tab. The gallery includes a range of pool styles; our team can help you explore current models and available options.</p></div>
         <div class="photo-gallery-grid">${galleryPhotos.map(photo => `<a class="photo-gallery-link" href="${photo.originalPath}" target="_blank" rel="noopener" aria-label="Open full-size photo: ${photo.alt} (new tab)"><figure class="photo-gallery-item"><img class="gallery-photo" src="${photo.source}" alt="${photo.alt}" loading="lazy"><figcaption>${photo.caption}<span aria-hidden="true">&#8599;&#65038;</span></figcaption></figure></a>`).join("")}</div>

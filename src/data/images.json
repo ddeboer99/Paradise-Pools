@@ -2266,5 +2266,31 @@
         "bytes": 113990
       }
     ]
+  },
+  "https://www.lathampoolpro.com/wp-content/uploads/2026/09/bermuda-fiberglass-pool-4.jpg": {
+    "src": "/assets/images/bermuda-fiberglass-pool-4-8956194120d36f62-1200.jpg",
+    "width": 1200,
+    "height": 900,
+    "originalBytes": 77949,
+    "sources": [
+      {
+        "src": "/assets/images/bermuda-fiberglass-pool-4-8956194120d36f62-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 37726
+      },
+      {
+        "src": "/assets/images/bermuda-fiberglass-pool-4-8956194120d36f62-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 97644
+      },
+      {
+        "src": "/assets/images/bermuda-fiberglass-pool-4-8956194120d36f62-1200.jpg",
+        "width": 1200,
+        "height": 900,
+        "bytes": 77949
+      }
+    ]
   }
 }
