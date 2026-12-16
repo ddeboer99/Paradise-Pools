@@ -270,8 +270,8 @@ export const pages = {
       eyebrow: "Retail location · Elkhart, Indiana",
       heading: "Your Elkhart\npool store.",
       intro: "Visit our Elkhart team on County Road 17 for pool supplies, water testing and equipment advice. We're open year-round, with store hours below.",
-      image: cleanPhoto,
-      imageAlt: "Clear swimming pool water",
+      image: "/assets/images/elkhart-store-storefront-front-1448.webp",
+      imageAlt: "Paradise Pools store on County Road 17 in Elkhart",
       render: () => retailLocationPage(elkhart)
     },
     "granger-store": {
@@ -280,8 +280,8 @@ export const pages = {
       eyebrow: "Retail location · Granger, Indiana",
       heading: "Your Granger\npool store.",
       intro: "Our Granger store is closed for the season and plans to reopen March 30. Our Elkhart store is open year-round for pool supplies, water testing and advice.",
-      image: cleanPhoto,
-      imageAlt: "Clear swimming pool water",
+      image: "/assets/images/latham-corinthian-14-lawn-1000.webp",
+      imageAlt: "Latham Corinthian fiberglass pool in a backyard",
       render: () => retailLocationPage(granger)
     },
     "photo-gallery": {
