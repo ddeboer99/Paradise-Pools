@@ -379,6 +379,30 @@ export const pages = {
       primaryLabel: "Start your pool project",
       render: () => townPage("town-elkhart-county")
     },
+    "town-edwardsburg": {
+      title: "Pool Installation in Edwardsburg, MI | Paradise Pools",
+      description: "Planning a pool in Edwardsburg? Paradise Pools installs Latham fiberglass pools. See how Village and Ontwa Township permit and fence rules differ.",
+      eyebrow: "Pool installation · Edwardsburg, Michigan",
+      heading: "Fiberglass pools\nin Edwardsburg.",
+      intro: "An Edwardsburg address can sit in the Village or in Ontwa Township, and the two have different pool rules. Here is how to tell which applies before you plan a Latham fiberglass pool.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-edwardsburg")
+    },
+    "town-niles": {
+      title: "Fiberglass Pool Installation in Niles, MI | Paradise Pools",
+      description: "Planning a pool in Niles or Buchanan? Paradise Pools installs Latham fiberglass pools. See the Niles fence, setback and permit rules and who to call.",
+      eyebrow: "Pool installation · Niles, Michigan",
+      heading: "Fiberglass pools\nin Niles.",
+      intro: "Niles writes its pool rules into the city zoning ordinance: fence height, distance from the house and a separate fence permit. Buchanan, next door, does it differently. Both are covered here.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-niles")
+    },
     "privacy-policy": {
       title: "Privacy Policy | Paradise Pools",
       description: "Read how Paradise Pools handles website inquiries and pool owner feedback, the services that process information, and how to contact us about privacy.",
@@ -846,7 +870,7 @@ export const pages = {
     return faqSection("Liner replacement questions", "Good to know before you call.", "Quick answers about replacing a vinyl liner. For anything about your own pool, our team is glad to talk it through.", questions) + faqSchema(questions);
   }
 
-  // Town pages. Local rules come from official sources read December 15, 2026:
+  // Town pages. Local rules come from official sources read December 15 and 16, 2026:
   // see output/reporting/seo/town-research/ (private). Re-check rules before editing.
   const townQuoteHref = "/contact/?topic=New%20fiberglass%20pool#contact-inquiry";
   const stateRuleUrl = "https://www.law.cornell.edu/regulations/indiana/675-IAC-14-4.4-38";
@@ -1015,15 +1039,101 @@ export const pages = {
         { question: "Can an automatic cover take the place of a fence?", answer: "The state code the county uses accepts a power safety cover as one option. Ask Elkhart County how it applies to you. In Bristol's overlay area, a new fence also needs a permit from the Town Clerk.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
         { question: "What does a fiberglass pool cost in Bristol, Middlebury or Jimtown?", answer: "The town does not change the price. Fiberglass pool pricing begins in the mid $60,000 to $110,000 range as an installed base price, with options and add-ons priced for your project.", link: { href: "/pool-construction/", label: "Explore fiberglass pools" } }
       ]
+    },
+    "town-edwardsburg": {
+      name: "Edwardsburg",
+      sourceNote: "Read in the Village and Township zoning ordinances and on their websites, December 2026. Both offices can confirm what applies to your address.",
+      lead: "<p>Edwardsburg is one of the Michigan communities where Paradise Pools has installed pools. Our Granger and Elkhart stores are a short drive south, and the pools we build today are one-piece Latham fiberglass.</p><p>The first thing to settle is which local government your lot is in. The Village of Edwardsburg and Ontwa Township each issue their own permits, and their pool rules are not the same.</p>",
+      leadHeading: "Village or<br>township?",
+      notes: [
+        ["Cass County does not issue the permit", "The county says building permits are handled by the property's own township, village or city. So it is one of the two offices below."],
+        ["Village of Edwardsburg", "The village is just under one square mile. Its office is at 26296 U.S. 12, open Monday to Friday, 8 to 4. Phone (269) 663-8484."],
+        ["Ontwa Township", "Everything around the village, including most of the lake homes. The office is across the road at 26225 US 12, open Monday to Friday, 8 to 2. Phone 269-663-2347."],
+        ["Not sure which one?", "Either office can tell you from your address. Ask before you measure the yard, because the fence and setback rules differ."]
+      ],
+      stripImage: ["water-care-shelves-1536", 1536, 1024, "Water care products on the shelves at the Paradise Pools store"],
+      stripEyebrow: "Fence rules",
+      stripHeading: "Two fence rules,<br>one zip code.",
+      stripCopy: "The Village zoning ordinance asks for a fence, wall or other structure at least 5 feet high, with no more than 4 inches open underneath and a self-closing gate that latches on the pool side. Ontwa Township's ordinance asks for a permanent fence at least 4 feet high with self-closing, latching gates, unless the state building or pool code permits otherwise. Confirm the height with your office before you order a fence.",
+      placeHeading: "Where the pool<br>can sit.",
+      placeIntro: "Both ordinances keep a pool 10 feet back. The details around that are different.",
+      placeList: [
+        "Village: at least 10 feet from any property line, and not in the front yard.",
+        "Village: the gate has to lead to the shallow end of the pool.",
+        "Township: the pool and its filter system at least 10 feet from any side or rear lot line.",
+        "Township: no part of the pool or its fence in a yard next to a street.",
+        "Township lake lots: the ordinance treats the lake side as the front of the lot, so talk to the Zoning Administrator before you settle on a spot."
+      ],
+      placeNote: "In the township, zoning approval comes first and the building permit second. The township's pool form also says a final inspection is needed before the pool is used. In the village, the building permit form carries both a building and a zoning sign-off.",
+      sources: [
+        ["Village of Edwardsburg zoning", "https://villageofedwardsburg.org/zoning"],
+        ["Village permits", "https://villageofedwardsburg.org/permits"],
+        ["Ontwa Township ordinances", "https://www.ontwatwp.org/ordinances"],
+        ["Ontwa Township forms", "https://www.ontwatwp.org/downloads"],
+        ["Cass County permit directory", "https://casscountymi.org/143/Apply-For"]
+      ],
+      faqTitle: "Edwardsburg pool questions.",
+      faqIntro: "Most answers depend on whether your lot is in the Village or in Ontwa Township, so each one says which.",
+      faq: [
+        { question: "Who issues pool permits in Edwardsburg, Michigan?", answer: "Inside the village limits, the Village of Edwardsburg at 26296 U.S. 12, (269) 663-8484. Outside them, Ontwa Township at 26225 US 12, 269-663-2347. Cass County does not issue building permits." },
+        { question: "How do I know if my home is in the Village or in Ontwa Township?", answer: "An Edwardsburg mailing address covers both. The village itself is just under one square mile, and most lake homes are in the township. Either office can confirm from your address." },
+        { question: "How tall does a pool fence need to be in Edwardsburg?", answer: "The Village zoning ordinance says at least 5 feet. Ontwa Township's ordinance says at least 4 feet unless the state building or pool code permits otherwise. Confirm with your office before you buy a fence." },
+        { question: "Can an automatic cover take the place of a fence in Edwardsburg?", answer: "Do not plan on it without asking. The Village text names a fence, wall or other structure. The Township rule defers to the state codes, so ask the Building Inspector how a powered safety cover is treated.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "How close to the property line can a pool be in Edwardsburg?", answer: "In the village, no closer than 10 feet to any property line and not in the front yard. In the township, the pool and filter stay 10 feet from side and rear lot lines and out of any yard next to a street." },
+        { question: "Can I put a pool on a lake lot near Edwardsburg?", answer: "Often, but placement needs care. Ontwa Township treats the lake side of a waterfront lot as the front, and it bars pools from yards next to a street. Talk with the township Zoning Administrator early." }
+      ]
+    },
+    "town-niles": {
+      name: "Niles",
+      sourceNote: "From the Niles zoning ordinance effective August 2025, the city fee schedule revised July 2025 and Buchanan's building pages, read December 2026. Confirm with the city before you build.",
+      lead: "<p>Niles and Buchanan are both on the list of places where Paradise Pools has put in pools. We build with Latham fiberglass now, a one-piece pool made in a factory and set in your yard.</p><p>Niles is specific about pools. Its zoning ordinance covers the fence, the distance from your house and the permits. Here is what it says.</p>",
+      leadHeading: "What Niles asks<br>of a new pool.",
+      notes: [
+        ["One city office", "The Building Safety Division is at 1345 E. Main Street, in the east end of the Niles Fire Department Complex. Phone (269) 683-2374."],
+        ["A building permit for the pool", "The zoning ordinance allows a pool designed to hold more than 24 inches of water only with a city building permit."],
+        ["A second permit for the fence", "Niles asks for a zoning compliance permit before any fence goes up. The one-page form asks for a site plan with setbacks."],
+        ["Fees follow project value", "The city's schedule, revised July 2025, lists $647 for the first $50,000 of value plus $7 per $1,000 above that. Plan review can add up to 65% of the permit cost."]
+      ],
+      stripImage: ["chemical-aisle-1448", 1448, 1086, "BioGuard pool chemicals at the Paradise Pools store in Elkhart"],
+      stripEyebrow: "The Niles fence",
+      stripHeading: "At least 4 feet.<br>No more than 6.",
+      stripCopy: "An in-ground pool with 2 feet or more of water has to sit inside a fenced enclosure. The fence must be at least 4 feet and not more than 6 feet high, with a self-closing, self-latching gate that keeps the enclosure secured from the outside at all times. Fences cannot go in a road right of way or a drainage easement.",
+      placeHeading: "Ten feet,<br>three ways.",
+      placeIntro: "Section 313 of the Niles zoning ordinance sets three distances for a pool.",
+      placeList: [
+        "The pool basin at least 10 feet from any side or rear lot line.",
+        "No part of the pool in a required front yard.",
+        "At least 10 feet from any adjacent building, measured from the water's edge.",
+        "That building distance can drop to 5 feet for buildings or structures under one story."
+      ],
+      placeNote: "<strong>In Buchanan?</strong> The rules are different. Buchanan has no pool fence rule of its own: its development code says a pool fence must meet the State of Michigan Building Code. Zoning approval comes before the building permit, and the city notes that mechanical and plumbing permits are issued by the State of Michigan. The Building Department is at 302 N. Redbud Trail, 269-695-0011.",
+      sources: [
+        ["Niles Building Safety Division", "https://nilesmi.org/departments_and_divisions/building_safety_division/"],
+        ["Niles zoning", "https://www.nilesmi.org/departments_and_divisions/zoning.php"],
+        ["Niles construction fees", "https://www.nilesmi.org/document_center/Assessing%20Department/Construction%20fees.pdf"],
+        ["Buchanan Building Department", "https://www.cityofbuchanan.com/building"],
+        ["Buchanan permit steps", "https://www.cityofbuchanan.com/building/page/building-permit-regulations-forms-applications"]
+      ],
+      faqTitle: "Niles and Buchanan pool questions.",
+      faqIntro: "Quick answers for Niles first, then two for Buchanan.",
+      faq: [
+        { question: "Do I need a permit for a pool in Niles, Michigan?", answer: "Yes. A pool designed to be filled deeper than 24 inches needs a building permit from the City of Niles. The fence needs its own zoning compliance permit." },
+        { question: "Where do I get a pool permit in Niles?", answer: "From the Building Safety Division at 1345 E. Main Street, in the east end of the Niles Fire Department Complex. The phone number is (269) 683-2374." },
+        { question: "What are the pool fence rules in Niles?", answer: "The fence must be at least 4 feet and not more than 6 feet high, with a self-closing and self-latching gate. An in-ground pool with 2 feet or more of water has to be inside a fenced enclosure." },
+        { question: "How far does a pool have to be from my house in Niles?", answer: "Ten feet from any adjacent building, measured from the water's edge. That can drop to 5 feet for buildings or structures under one story. The basin also stays 10 feet from side and rear lot lines." },
+        { question: "Does an automatic cover replace the fence in Niles?", answer: "The Niles ordinance says an in-ground pool shall be within a fenced enclosure and does not mention covers. Plan on a fence, and ask the city before assuming otherwise.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "Who handles pool permits in Buchanan, Michigan?", answer: "The City of Buchanan Building Department at 302 N. Redbud Trail, 269-695-0011. The city's Zoning Administrator approves a pool first, then the building permit follows." },
+        { question: "What is the pool fence rule in Buchanan?", answer: "Buchanan's development code does not set its own height. It says fences that enclose a pool must meet the permit requirements and standards of the State of Michigan Building Code." }
+      ]
     }
   };
 
   function townGuideLinks(current) {
     const guides = [
       ["town-south-bend", "South Bend"], ["town-mishawaka", "Mishawaka"], ["town-goshen", "Goshen"],
-      ["town-elkhart-county", "Bristol, Middlebury & Jimtown"], ["elkhart-store", "Elkhart", "#building-a-pool"], ["granger-store", "Granger", "#building-a-pool"]
+      ["town-elkhart-county", "Bristol, Middlebury & Jimtown"], ["town-edwardsburg", "Edwardsburg"], ["town-niles", "Niles & Buchanan"], ["elkhart-store", "Elkhart", "#building-a-pool"], ["granger-store", "Granger", "#building-a-pool"]
     ];
-    const paths = { "town-south-bend": "/pool-installation-south-bend/", "town-mishawaka": "/pool-installation-mishawaka/", "town-goshen": "/pool-installation-goshen/", "town-elkhart-county": "/pool-installation-bristol-middlebury-jimtown/", "elkhart-store": "/elkhart-store/", "granger-store": "/granger-store/" };
+    const paths = { "town-south-bend": "/pool-installation-south-bend/", "town-mishawaka": "/pool-installation-mishawaka/", "town-goshen": "/pool-installation-goshen/", "town-elkhart-county": "/pool-installation-bristol-middlebury-jimtown/", "town-edwardsburg": "/pool-installation-edwardsburg/", "town-niles": "/pool-installation-niles/", "elkhart-store": "/elkhart-store/", "granger-store": "/granger-store/" };
     return `<p class="town-guides"><strong>Local pool guides:</strong> ${guides.filter(([route]) => route !== current).map(([route, label, hash = ""]) => `<a href="${paths[route]}${hash}">${label}</a>`).join(" · ")}</p>`;
   }
 

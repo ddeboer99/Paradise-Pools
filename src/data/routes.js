@@ -20,6 +20,8 @@ export const routePaths = {
   "town-mishawaka": "/pool-installation-mishawaka/",
   "town-goshen": "/pool-installation-goshen/",
   "town-elkhart-county": "/pool-installation-bristol-middlebury-jimtown/",
+  "town-edwardsburg": "/pool-installation-edwardsburg/",
+  "town-niles": "/pool-installation-niles/",
   "privacy-policy": "/privacy-policy/",
   "image-use": "/image-license-and-use/",
   "contact": "/contact/"
