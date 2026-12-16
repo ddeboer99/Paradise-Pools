@@ -331,6 +331,54 @@ export const pages = {
       primaryLabel: "Ask about a liner replacement",
       render: linerReplacementPage
     },
+    "town-south-bend": {
+      title: "Fiberglass Pool Installation in South Bend | Paradise Pools",
+      description: "Planning a pool in South Bend? Paradise Pools installs Latham fiberglass pools. See the city's permit office, fence rule, placement rules and fees.",
+      eyebrow: "Pool installation · South Bend, Indiana",
+      heading: "Fiberglass pools\nin South Bend.",
+      intro: "A Latham fiberglass pool for your South Bend backyard, from a local team that has built Michiana pools since 1963. Plus the city's permit, fence and placement rules in plain English.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-south-bend")
+    },
+    "town-mishawaka": {
+      title: "Fiberglass Pool Installation in Mishawaka | Paradise Pools",
+      description: "Planning a pool in Mishawaka? Paradise Pools installs Latham fiberglass pools. See the city's own fence rule, permit offices and the $20 zoning permit.",
+      eyebrow: "Pool installation · Mishawaka, Indiana",
+      heading: "Fiberglass pools\nin Mishawaka.",
+      intro: "Thinking about a pool in the Princess City? Paradise Pools installs Latham fiberglass pools, and this page walks through Mishawaka's own permit steps and fence rule.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-mishawaka")
+    },
+    "town-goshen": {
+      title: "Fiberglass Pool Installation in Goshen | Paradise Pools",
+      description: "Planning a pool in Goshen? Paradise Pools installs Latham fiberglass pools. See Goshen's Building Department, pool permit fee and placement rules.",
+      eyebrow: "Pool installation · Goshen, Indiana",
+      heading: "Fiberglass pools\nin Goshen.",
+      intro: "Paradise Pools brings Latham fiberglass pools to Goshen backyards. Below: who to call at the city, what the pool permit costs and where a pool can go on your lot.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-goshen")
+    },
+    "town-elkhart-county": {
+      title: "Pools in Bristol, Middlebury & Jimtown | Paradise Pools",
+      description: "Planning a pool in Bristol, Middlebury or Jimtown? Paradise Pools installs Latham fiberglass pools. See how Elkhart County handles permits and fences.",
+      eyebrow: "Pool installation · Elkhart County, Indiana",
+      heading: "Pools in Bristol,\nMiddlebury & Jimtown.",
+      intro: "Three Elkhart County communities, one permit office. See how a Latham fiberglass pool from Paradise Pools gets planned in Bristol, Middlebury and Jimtown.",
+      image: poolPhoto,
+      imageAlt: "Fiberglass swimming pool in a backyard",
+      primaryHref: "/contact/?topic=New%20fiberglass%20pool#contact-inquiry",
+      primaryLabel: "Start your pool project",
+      render: () => townPage("town-elkhart-county")
+    },
     "privacy-policy": {
       title: "Privacy Policy | Paradise Pools",
       description: "Read how Paradise Pools handles website inquiries and pool owner feedback, the services that process information, and how to contact us about privacy.",
@@ -624,7 +672,7 @@ export const pages = {
         <a class="text-link" href="/pool-water-testing/">How free water testing works <span aria-hidden="true">&#8594;</span></a>
       </section>
       <section class="locations-grid">${locationCard(elkhart)}${locationCard(granger)}</section>
-      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options.</p></section>
+      <section class="section visit-note"><p class="eyebrow">Two retail locations · One local team</p><h2>Pool, water and equipment<br>know-how since 1963.</h2><p>Bring a water sample when you visit. Our team can test it on site for free and help you understand what your water needs, including BioGuard and Mineral Springs options.</p>${townGuideLinks('')}</section>
       ${reviewSection()}`;
   }
 
@@ -668,14 +716,15 @@ export const pages = {
           <a class="text-link" href="/locations/">View both retail locations <span aria-hidden="true">&#8594;</span></a>
         </div>
       </section>
-      ${location === elkhart ? elkhartStorePhotos() : ''}
+      ${location === elkhart ? elkhartStorePhotos() + storeBuildSection(location) : ''}
       <section class="section store-services"><p class="eyebrow">Pool, water & equipment know-how</p><h2>How can we help?</h2>
         ${serviceCards([
           { title: 'Free water testing', copy: 'Bring a pool water sample and we will test it in store, then match BioGuard and Mineral Springs care to your results.', href: '/pool-water-testing/', link: 'How water testing works' },
           { title: 'Pool service', copy: 'Plan openings and closings, ask about liner replacement, or arrange help with an existing pool.', href: '/service/', link: 'Explore pool service' },
           { title: 'Equipment advice', copy: 'Get guidance on pool pumps, filters, heaters and other equipment that needs attention.', href: '/equipment/', link: 'Explore equipment help' }
         ])}
-      </section>`;
+      </section>
+      ${location === granger ? storeBuildSection(location) : ''}`;
   }
 
   function photoGalleryPage() {
@@ -797,6 +846,243 @@ export const pages = {
     return faqSection("Liner replacement questions", "Good to know before you call.", "Quick answers about replacing a vinyl liner. For anything about your own pool, our team is glad to talk it through.", questions) + faqSchema(questions);
   }
 
+  // Town pages. Local rules come from official sources read December 15, 2026:
+  // see output/reporting/seo/town-research/ (private). Re-check rules before editing.
+  const townQuoteHref = "/contact/?topic=New%20fiberglass%20pool#contact-inquiry";
+  const stateRuleUrl = "https://www.law.cornell.edu/regulations/indiana/675-IAC-14-4.4-38";
+  const towns = {
+    "town-south-bend": {
+      name: "South Bend",
+      sourceNote: "Read on the city's pages in December 2026. Rules change, so check with the Building Department before you build.",
+      lead: "<p>Paradise Pools has installed pools in South Bend and across Michiana since 1963. Today we install Latham fiberglass pools, and once construction starts the pool itself goes in over 3 to 5 days.</p><p>The city has its own rules for where a pool can sit. Here is what South Bend asks for, with links to the city's own pages.</p>",
+      leadHeading: "Planning a pool<br>in South Bend.",
+      notes: [
+        ["One office for the permit", "South Bend shares a Building Department with St. Joseph County, at 215 S. Martin Luther King Jr. Blvd. downtown. Phone 574-235-9554."],
+        ["Every in-ground pool needs one", "The department lists any in-ground swimming pool as needing a permit. Fences and electrical work need permits too."],
+        ["One online form", "The swimming pool permit form asks for a site plan or aerial view of your lot and a signed contract."],
+        ["Fees follow project cost", "The 2026 schedule runs on a sliding scale with a $60 minimum. A project of $99,001 to $100,000 is listed at $545. Pool wiring and bonding is $60."]
+      ],
+      stripImage: ["storefront-front-1448", 1448, 1086, "Front of the Paradise Pools store in Elkhart"],
+      stripEyebrow: "Fence and safety",
+      stripHeading: "South Bend follows<br>the state rule.",
+      stripCopy: "For a new pool, the city points to Indiana's residential pool rule. That rule asks for a fence or wall at least 4 feet high around the pool and deck, with self-closing, latching gates that can be locked. The same rule lists a power safety cover as another accepted option. Confirm what applies to your yard with the Building Department.",
+      placeHeading: "Where the pool<br>can go.",
+      placeIntro: "South Bend's zoning ordinance treats a pool as an accessory structure. These points come from that ordinance.",
+      placeList: [
+        "Not in a front yard or a corner yard.",
+        "It may come within 5 feet of the rear lot line.",
+        "Side setbacks depend on your zoning district.",
+        "Not on a platted or recorded easement.",
+        "Kept an adequate distance from overhead electrical wires."
+      ],
+      placeNote: "A quick way to tell which rules apply: a 3 or 4 digit house number with a South Bend mailing address is inside the city. A 5 digit house number is in the county, where the rules are different.",
+      sources: [
+        ["South Bend Building Department", "https://southbendin.gov/department/building"],
+        ["City list of work that needs a permit", "https://southbendin.gov/wp-content/uploads/2025/10/yes-you-need-a-permit-for-that.pdf"],
+        ["2026 permit fee schedule", "https://southbendin.gov/wp-content/uploads/2026/01/FeeSchedule-2026-1.pdf"],
+        ["Indiana residential pool rule", stateRuleUrl]
+      ],
+      faqTitle: "South Bend pool questions.",
+      faqIntro: "Short answers on South Bend permits, fences and timing. For your own yard, our team is glad to talk it through.",
+      faq: [
+        { question: "Do I need a permit for an in-ground pool in South Bend?", answer: "Yes. The St. Joseph County and City of South Bend Building Department lists any in-ground swimming pool as needing a permit. Fences and electrical work need permits as well." },
+        { question: "Who issues pool permits in South Bend?", answer: "The shared St. Joseph County and City of South Bend Building Department at 215 S. Martin Luther King Jr. Blvd., Suite 100. The phone number is 574-235-9554." },
+        { question: "How tall does a pool fence need to be in South Bend?", answer: "South Bend follows Indiana's residential pool rule for new pools. It asks for a fence or wall at least 4 feet high with self-closing, latching gates that can be locked. Confirm the details for your lot with the Building Department." },
+        { question: "Can an automatic cover take the place of a fence in South Bend?", answer: "Indiana's rule lists a power safety cover as one accepted way to restrict access to a pool, and South Bend follows that rule for new pools. Ask the Building Department to confirm before you plan around it.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "How close to the property line can a pool be in South Bend?", answer: "Under the city zoning ordinance a pool cannot sit in a front or corner yard, and it may come within 5 feet of the rear lot line. Side setbacks depend on your zoning district." },
+        { question: "How much is a pool permit in South Bend?", answer: "The 2026 fee schedule uses a sliding scale by project cost with a $60 minimum. A project of $99,001 to $100,000 is listed at $545, and pool wiring and bonding is $60. Check the current schedule before you budget." },
+        { question: "How long does a fiberglass pool take to install in South Bend?", answer: "Putting the pool in is a 3 to 5 day process once construction starts. The permit, your model choice and scheduling come before that.", link: { href: "/pool-construction/#installation-timeline", label: "See the installation steps" } }
+      ]
+    },
+    "town-mishawaka": {
+      name: "Mishawaka",
+      sourceNote: "Taken from Mishawaka's code and forms as of December 2026. Call the city to confirm before work starts.",
+      lead: "<p>Mishawaka is one of the places Paradise Pools has installed pools over the years. The pools we build now are one-piece Latham fiberglass, and putting one in takes 3 to 5 days once construction begins.</p><p>Mishawaka runs its own permit offices and has its own pool fence rule. Here is how the city handles it.</p>",
+      leadHeading: "Mishawaka does<br>pools its own way.",
+      notes: [
+        ["Two city offices, one address", "Planning and the Building Department are both at City Hall, 100 Lincolnway West. Planning is (574) 258-1625. Building is (574) 258-1607."],
+        ["Start with the zoning permit", "Planning issues an Improvement Location Permit for pools. The city lists it at $20 for residential pools and fences."],
+        ["Bring a drawing of your lot", "The application asks for a survey, plot plan or scaled drawing that shows your property lines and how far the pool sits from them."],
+        ["A building permit may follow", "The city's form says a building permit may also be required. The cost of a building permit is based on the cost of the project."]
+      ],
+      stripImage: ["front-counter-1448", 1448, 1086, "Front counter at the Paradise Pools store in Elkhart"],
+      stripEyebrow: "Mishawaka's own fence rule",
+      stripHeading: "A fence from<br>12 inches of water.",
+      stripCopy: "Mishawaka's code covers any pool holding 12 inches of water or more. It calls for a fence or wall at least 4 feet high around the property or the pool area. Gates must be self-latching, with the latch 4 feet above the ground, and the fence must keep children from passing through.",
+      placeHeading: "Before you<br>plan the yard.",
+      placeIntro: "A few Mishawaka details that are easy to miss.",
+      placeList: [
+        "The city's rule names a fence or wall. If you want an automatic cover, ask the Building Department how it fits with the fence rule.",
+        "In R-1 neighborhoods, a fence can be up to 7 feet high behind the front building setback line, and up to 4 feet in front of it.",
+        "The Improvement Location Permit is valid for 1 year from approval.",
+        "Planning reviews where the pool sits on your lot. Ask them which setback applies in your zoning district."
+      ],
+      placeNote: "Mishawaka is not covered by the county building department that serves South Bend and Granger. Permits here go through the city.",
+      sources: [
+        ["Mishawaka code, Sec. 137-785, swimming pool safety", "https://library.municode.com/in/mishawaka/codes/code_of_ordinances?nodeId=PTIILADECO_CH137ZO_ARTVSURE"],
+        ["Improvement Location Permit application", "https://mishawaka.in.gov/wp-content/uploads/2026/01/ILP-APPLICATION.pdf"],
+        ["Mishawaka Building Department", "https://mishawaka.in.gov/government/departments/building/"]
+      ],
+      faqTitle: "Mishawaka pool questions.",
+      faqIntro: "What Mishawaka homeowners usually want to know first. Call either store if yours is not here.",
+      faq: [
+        { question: "Do I need a permit for a pool in Mishawaka?", answer: "Yes. Mishawaka's Planning department issues an Improvement Location Permit for pools, and the city's form says a building permit may also be required from the Mishawaka Building Department." },
+        { question: "Who issues pool permits in Mishawaka?", answer: "The City of Mishawaka, at 100 Lincolnway West. Planning and Community Development is (574) 258-1625 and the Building Department is (574) 258-1607." },
+        { question: "What is Mishawaka's pool fence rule?", answer: "Any pool with 12 inches of water or more needs a fence or wall at least 4 feet high around the property or pool area. Gates must be self-latching with latches 4 feet above the ground." },
+        { question: "Can an automatic cover take the place of a fence in Mishawaka?", answer: "Mishawaka's ordinance names a fence or wall and does not mention covers. Ask the Building Department before you plan on a cover alone.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "How much is the zoning permit for a pool in Mishawaka?", answer: "The city's 2026 application lists the Improvement Location Permit at $20 for residential pools and fences. A building permit, if required, is priced by project cost." },
+        { question: "How much does a fiberglass pool cost in Mishawaka?", answer: "Pricing for a fiberglass pool begins in the mid $60,000 to $110,000 range. That is an installed base price. Options and add-ons are priced with your project.", link: { href: "/pool-construction/", label: "Explore fiberglass pools" } }
+      ]
+    },
+    "town-goshen": {
+      name: "Goshen",
+      sourceNote: "From Goshen's published ordinance and department page, December 2026. Fees and rules can be updated, so confirm first.",
+      lead: "<p>Goshen families have had Paradise Pools in their backyards before, and our year-round Elkhart store is on County Road 17. Our new pools are Latham fiberglass.</p><p>Goshen has its own Building Department and its own zoning rules for pools. Here is what the city publishes.</p>",
+      leadHeading: "Backyard pools<br>in the Maple City.",
+      notes: [
+        ["Goshen's own Building Department", "The office is at 204 E. Jefferson St., Suite 5. Phone 574-534-1811."],
+        ["Planning and Zoning next door", "Suite 4 in the same building. Phone 574-534-3600. Ask them about setbacks for your zoning district."],
+        ["A set pool permit fee", "The city's 2026 fee ordinance lists a swimming pool permit at $175. Confirm the current fee with the Building Department."],
+        ["Book inspections ahead", "The Building Department asks for 24 to 48 hours of lead time for inspections."]
+      ],
+      stripImage: ["equipment-display-1448", 1448, 1086, "Pool equipment on display at the Paradise Pools store in Elkhart"],
+      stripEyebrow: "Fence and safety",
+      stripHeading: "Secured to<br>the state standard.",
+      stripCopy: "Goshen's zoning ordinance says all swimming pools shall be secured following applicable state regulations. Under Indiana's rule that means walls or fencing no lower than 4 feet, with gates that close and latch on their own and can be locked. A power safety cover is also on the state's list of accepted options. The Building Department can tell you which applies to your yard.",
+      placeHeading: "Rear yard, yes.<br>Side yard, no.",
+      placeIntro: "These points come from Article V of the Goshen Zoning Ordinance.",
+      placeList: [
+        "A private pool may reach into the rear yard setback.",
+        "It may not reach into a side or front yard setback.",
+        "The enclosure has to be kept secure at all times.",
+        "Pool lighting must be arranged so it does not glare onto neighboring properties."
+      ],
+      placeNote: "Live outside the city limits with a Goshen address? Permits may go through Elkhart County instead. Ask the Building Department which office covers your address.",
+      sources: [
+        ["Goshen Building Department", "https://goshen.in.gov/government/departments/building-department/"],
+        ["Goshen Zoning Ordinance, Article V", "https://goshen.in.gov/wp-content/uploads/2024/12/15005_Article-V-pp-143-198-3-25-24.pdf"],
+        ["Indiana residential pool rule", stateRuleUrl]
+      ],
+      faqTitle: "Goshen pool questions.",
+      faqIntro: "Quick facts for Goshen, straight from the city's own pages.",
+      faq: [
+        { question: "Who issues pool permits in Goshen?", answer: "The City of Goshen Building Department at 204 E. Jefferson St., Suite 5. The phone number is 574-534-1811. Planning and Zoning is in Suite 4 at 574-534-3600." },
+        { question: "How much is a pool permit in Goshen?", answer: "The city's 2026 fee ordinance lists a swimming pool permit at $175. Fees change, so confirm the current amount with the Building Department." },
+        { question: "What is the pool fence rule in Goshen?", answer: "Goshen does not set its own fence height. Its zoning ordinance says pools shall be secured following state regulations, and the state asks for a 4 foot barrier with lockable gates that close and latch on their own." },
+        { question: "Can an automatic cover take the place of a fence in Goshen?", answer: "Goshen defers to state regulations, and the state includes a power safety cover among its accepted options. Check with the Building Department first.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "Where can a pool go on my lot in Goshen?", answer: "A private pool may reach into the rear yard setback but not a side or front yard setback. Ask Planning and Zoning for the setback numbers in your district." },
+        { question: "How long is the install for a fiberglass pool in Goshen?", answer: "About 3 to 5 days for the pool itself, counted from the start of construction. Choosing a model, the city permit and scheduling happen ahead of that.", link: { href: "/pool-construction/#installation-timeline", label: "See the installation steps" } }
+      ]
+    },
+    "town-elkhart-county": {
+      name: "Bristol, Middlebury and Jimtown",
+      sourceNote: "Based on county and town codes as they stood in December 2026. The county office can confirm what applies to your address.",
+      lead: "<p>Bristol, Middlebury and Jimtown are all places where Paradise Pools has put in pools. We build with Latham fiberglass today.</p><p>These three communities share one thing that matters when you plan a pool: the permit comes from Elkhart County, not from a town hall.</p>",
+      leadHeading: "Three towns,<br>one county office.",
+      notes: [
+        ["Elkhart County issues the permit", "Elkhart County Planning and Development is at 4230 Elkhart Road in Goshen. Phone (574) 971-4678."],
+        ["Bristol", "The town has adopted the county's building code and development ordinance, so pool permits for Bristol go through the county."],
+        ["Middlebury", "The Town Council has designated the Elkhart County Building Department to administer and enforce the building code in town."],
+        ["Jimtown", "Jimtown is not an incorporated town. It is part of Baugo Township, in the northwest corner of the county, and the county handles permits."]
+      ],
+      stripImage: ["storefront-side-1774", 1774, 887, "Paradise Pools store front in Elkhart"],
+      stripEyebrow: "Two permits, in order",
+      stripHeading: "Zoning first.<br>Then building.",
+      stripCopy: "The county asks for an Improvement Location Permit, which is the zoning approval, before it issues a building permit. County permit records from 2026 show in-ground pool permits in these three areas with fees from $80 to $155.",
+      placeHeading: "Same office.<br>Local details.",
+      placeIntro: "The office is the same. These local details are not.",
+      placeList: [
+        "Bristol: in the town's overlay area, a new fence needs a permit from the Bristol Town Clerk, and front yard fences are limited to 4 feet. Ask the Town Clerk if your address is in the overlay.",
+        "Middlebury: the town also asks that projects follow its Standard Specifications and Development Guide, kept by Public Works.",
+        "Jimtown: mailing addresses say Elkhart, but most Jimtown homes are outside the Elkhart city limits. If your lot is inside the city, the city's stricter rules apply, including a 6 foot fence.",
+        "All three: county zoning sets a 5 foot side and 10 foot rear minimum for detached accessory structures. Ask the county how that applies to your pool."
+      ],
+      placeNote: "On fencing, the county works from the Indiana Residential Code: a barrier of 4 feet or more with lockable gates that close and latch by themselves, or a power safety cover, which the state also accepts. Check with the county office on which one suits your lot.",
+      sources: [
+        ["Elkhart County Planning and Development", "https://www.elkhartcountyplanninganddevelopment.com/"],
+        ["Bristol Town Code, Chapter 12", "https://library.municode.com/in/bristol/codes/code_of_ordinances?nodeId=CH12LAUS"],
+        ["Middlebury Town Code, 152.04", "https://codelibrary.amlegal.com/codes/middlebury/latest/middlebury_in/0-0-0-2037"],
+        ["Indiana residential pool rule", stateRuleUrl]
+      ],
+      faqTitle: "Bristol, Middlebury and Jimtown pool questions.",
+      faqIntro: "The county office is shared, so most answers fit all three communities.",
+      faq: [
+        { question: "Who issues pool permits in Bristol, Indiana?", answer: "Elkhart County Planning and Development. Bristol has adopted the county's building code and development ordinance. The county office is at 4230 Elkhart Road in Goshen, (574) 971-4678." },
+        { question: "Who issues pool permits in Middlebury, Indiana?", answer: "Elkhart County. Middlebury's Town Council has designated the Elkhart County Building Department to administer and enforce the building code in town." },
+        { question: "Is Jimtown part of the City of Elkhart?", answer: "No. Jimtown is an unincorporated community in Baugo Township. Mailing addresses say Elkhart, but permits for most Jimtown homes come from Elkhart County. If your lot is inside the Elkhart city limits, the city's rules apply." },
+        { question: "What permits does Elkhart County ask for with an in-ground pool?", answer: "An Improvement Location Permit, which is the zoning approval, and then a building permit. The county approves the Improvement Location Permit first." },
+        { question: "What is the pool fence rule in Elkhart County?", answer: "The county has no pool fence rule of its own and works from the Indiana Residential Code, which calls for a barrier of 4 feet or more with lockable, self-closing gates." },
+        { question: "Can an automatic cover take the place of a fence?", answer: "The state code the county uses accepts a power safety cover as one option. Ask Elkhart County how it applies to you. In Bristol's overlay area, a new fence also needs a permit from the Town Clerk.", link: { href: "/automatic-covers/", label: "See automatic pool covers" } },
+        { question: "What does a fiberglass pool cost in Bristol, Middlebury or Jimtown?", answer: "The town does not change the price. Fiberglass pool pricing begins in the mid $60,000 to $110,000 range as an installed base price, with options and add-ons priced for your project.", link: { href: "/pool-construction/", label: "Explore fiberglass pools" } }
+      ]
+    }
+  };
+
+  function townGuideLinks(current) {
+    const guides = [
+      ["town-south-bend", "South Bend"], ["town-mishawaka", "Mishawaka"], ["town-goshen", "Goshen"],
+      ["town-elkhart-county", "Bristol, Middlebury & Jimtown"], ["elkhart-store", "Elkhart", "#building-a-pool"], ["granger-store", "Granger", "#building-a-pool"]
+    ];
+    const paths = { "town-south-bend": "/pool-installation-south-bend/", "town-mishawaka": "/pool-installation-mishawaka/", "town-goshen": "/pool-installation-goshen/", "town-elkhart-county": "/pool-installation-bristol-middlebury-jimtown/", "elkhart-store": "/elkhart-store/", "granger-store": "/granger-store/" };
+    return `<p class="town-guides"><strong>Local pool guides:</strong> ${guides.filter(([route]) => route !== current).map(([route, label, hash = ""]) => `<a href="${paths[route]}${hash}">${label}</a>`).join(" · ")}</p>`;
+  }
+
+  function townPage(route) {
+    const town = towns[route];
+    const [img, w, h, alt] = town.stripImage;
+    return `${hero(pages[route])}
+      <section class="section split-section">
+        <div><p class="eyebrow">Latham fiberglass pools · ${town.name}</p><h2>${town.leadHeading}</h2>${town.lead}<a class="button button-dark" href="${townQuoteHref}">Start your pool project <span aria-hidden="true">&#8594;</span></a><a class="text-link" href="/pool-construction/">Explore our fiberglass pools <span aria-hidden="true">&#8594;</span></a></div>
+        <div class="split-note">${town.notes.map(([title, copy]) => `<h3>${title}</h3><p>${copy}</p>`).join("")}</div>
+      </section>
+      <section class="feature-strip town-strip"><img src="/assets/images/elkhart-store-${img}.webp" width="${w}" height="${h}" alt="${alt}" loading="lazy"><div><p class="eyebrow light">${town.stripEyebrow}</p><h2>${town.stripHeading}</h2><p>${town.stripCopy}</p></div></section>
+      <section class="section split-section split-section-plain town-rules">
+        <div><p class="eyebrow">Local rules</p><h2>${town.placeHeading}</h2><p>${town.placeIntro}</p>${townGuideLinks(route)}</div>
+        <div class="split-note"><ul class="town-list">${town.placeList.map((item) => `<li>${item}</li>`).join("")}</ul><p>${town.placeNote}</p>
+          <p class="town-sources"><strong>Where this comes from.</strong> ${town.sourceNote} ${town.sources.map(([label, url]) => `<a href="${url}" target="_blank" rel="noreferrer">${label}</a>`).join(" · ")}</p>
+        </div>
+      </section>`;
+  }
+
+  function townFaq(route) {
+    const town = towns[route];
+    return faqSection(`${town.name} pools`, town.faqTitle, town.faqIntro, town.faq) + faqSchema(town.faq);
+  }
+
+  // Pool-building notes on the two store pages. Sources: same research folder.
+  function storeBuildSection(location) {
+    const isElkhart = location === elkhart;
+    const heading = isElkhart ? "Building a pool<br>in Elkhart?" : "Building a pool<br>in Granger?";
+    const intro = isElkhart
+      ? "We have installed pools in Elkhart, and our store is right here on County Road 17. The City of Elkhart has its own pool rules, and they are stricter than the state's."
+      : "Granger is one of the places we have installed pools. It is not a city or town, so permits come from the county.";
+    const notes = isElkhart ? [
+      ["City permits", "Inside the city limits, a pool needs a building permit and a zoning permit from the City of Elkhart Permit Center at 229 S. 2nd Street. The city's packet lists $50 for the building permit, $20 or $40 for zoning by pool size, and $20 for a fence permit."],
+      ["A 6 foot fence", "The city asks for a fence 6 feet high around every pool, with a self-closing and self-locking gate."],
+      ["Where it can sit", "A pool may not be closer than 6 feet to an adjacent property line or under utility lines. In-ground pools need a deck at least 2 feet wide around them."],
+      ["Outside the city limits", "Many Elkhart addresses are in the county, where Elkhart County issues the permit and the state's 4 foot fence rule applies. Ask which office covers your address."]
+    ] : [
+      ["One shared office", "The St. Joseph County and City of South Bend Building Department issues the permit. Phone 574-235-9554. A 5 digit house number means you are in the county's area."],
+      ["Fence and safety", "The county follows Indiana's pool rule: a fence or wall at least 4 feet high with self-closing, latching gates that can be locked. The rule also lists a power safety cover as an accepted option. Confirm with the department."],
+      ["Where it can sit", "County zoning keeps a pool out of the minimum front, side and rear yards. The rear minimum is 8 feet from the property line."],
+      ["Septic, well and covenants", "The county's pool checklist asks you to show your septic system and well on the site plan. It also reminds owners that subdivision covenants can be stricter than the county."]
+    ];
+    const sources = isElkhart ? [
+      ["City of Elkhart Permit Center", "https://www.cityofelkhartin.gov/departments/permit-center/permit-applications-instructions/"],
+      ["City pool permit packet", "https://media-002-us.cdn.govstack.com/elkhartindiana-us/media/i2affbsr/residential-pools-building-permit-application-packet-updated.pdf"]
+    ] : [
+      ["County and South Bend Building Department", "https://southbendin.gov/department/building"],
+      ["County pool permit application", "https://southbendin.gov/wp-content/uploads/2026/01/COUNTY-SWIMMING-POOL-PERMIT-APPLICATION.pdf"],
+      ["Indiana residential pool rule", stateRuleUrl]
+    ];
+    return `<section class="section split-section store-build" id="building-a-pool">
+        <div><p class="eyebrow">New pools · ${location.name}</p><h2>${heading}</h2><p>${intro}</p><a class="button button-dark" href="/pool-construction/">Explore fiberglass pools <span aria-hidden="true">&#8594;</span></a>${townGuideLinks(location.route)}</div>
+        <div class="split-note">${notes.map(([title, copy]) => `<h3>${title}</h3><p>${copy}</p>`).join("")}
+          <p class="town-sources"><strong>Where this comes from.</strong> Rules as published in December 2026. They can change, so confirm with the office before you build. ${sources.map(([label, url]) => `<a href="${url}" target="_blank" rel="noreferrer">${label}</a>`).join(" · ")}</p>
+        </div>
+      </section>`;
+  }
+
   function contactPage() {
     return `${hero(pages.contact)}<section class="contact-layout">${quoteForm()}<aside class="contact-aside"><p class="eyebrow">Rather talk it through?</p><h2>We're right here.</h2><p>Reach the store that's closest to you. For seasonal hours or product availability, a quick call is always a good idea.</p><a class="contact-number" href="tel:${elkhart.tel}"><small>ELKHART</small>${elkhart.phone}</a><a class="contact-number" href="tel:${granger.tel}"><small>GRANGER</small>${granger.phone}</a><a class="contact-email" href="mailto:service@thinkparadisepools.com">service@thinkparadisepools.com</a><p class="contact-hours-note">Serving Michiana with pool construction, service and supplies since 1963.</p></aside></section>`;
   }
@@ -811,6 +1097,7 @@ export function renderRawPage(route) {
   if (route === 'automatic-covers') content += poolCoversFaq();
   if (route === 'water-problems') content += waterProblemsFaq() + '<section class="faq-follow-up"><p>Not sure what your water needs?</p><a class="button button-coral" href="/pool-water-testing/">Get a free water test <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'liner-replacement') content += linerReplacementFaq() + '<section class="faq-follow-up"><p>Ready for a new liner?</p><a class="button button-coral" href="/contact/?topic=Pool%20service%20or%20repair#contact-inquiry">Ask about a liner replacement <span aria-hidden="true">&#8594;</span></a></section>';
+  if (route.startsWith('town-')) content += townFaq(route) + '<section class="faq-follow-up"><p>Thinking about a pool?</p><a class="button button-coral" href="/contact/?topic=New%20fiberglass%20pool#contact-inquiry">Start your pool project <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'water-testing') content += waterTestingFaq() + '<section class="faq-follow-up"><p>Ready when you are.</p><a class="button button-coral" href="/locations/">Find store hours &amp; directions <span aria-hidden="true">&#8594;</span></a></section>';
   return content;
 }

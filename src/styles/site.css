@@ -319,6 +319,13 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .equipment-brands > div > p:not(.eyebrow) { margin-bottom: 0; }
 .seasonal-includes > h2, .liner-steps > h2 { margin-bottom: 8px; }
 .liner-any-pool > div > p:not(.eyebrow) { margin-bottom: 0; }
+.town-strip > div > p:not(.eyebrow) { margin-bottom: 0; }
+.town-list { margin: 0 0 22px; padding-left: 20px; }
+.town-list li { margin-bottom: 10px; }
+.town-sources { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(16, 58, 74, .14); font-size: 13px; line-height: 1.7; }
+.town-sources a { text-decoration: underline; }
+.town-guides { margin-top: 26px; font-size: 14px; line-height: 1.8; }
+.town-guides a { text-decoration: underline; }
 .visit-note > p:last-child { max-width: 540px; margin: 0 auto; }
 .contact-layout { display: grid; grid-template-columns: 1.3fr .7fr; gap: 10%; padding: 85px 12%; background: var(--paper-deep); }
 .inquiry-form { display: grid; grid-template-columns: .8fr 1.2fr; gap: 32px; }

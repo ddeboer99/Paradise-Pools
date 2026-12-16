@@ -16,6 +16,10 @@ export const routePaths = {
   "photo-gallery": "/photo-gallery/",
   "seasonal-service": "/service/pool-opening-and-closing-contract/",
   "liner-replacement": "/vinyl-liner-replacement/",
+  "town-south-bend": "/pool-installation-south-bend/",
+  "town-mishawaka": "/pool-installation-mishawaka/",
+  "town-goshen": "/pool-installation-goshen/",
+  "town-elkhart-county": "/pool-installation-bristol-middlebury-jimtown/",
   "privacy-policy": "/privacy-policy/",
   "image-use": "/image-license-and-use/",
   "contact": "/contact/"
