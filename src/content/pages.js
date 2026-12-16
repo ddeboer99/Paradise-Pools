@@ -212,8 +212,8 @@ export const pages = {
       render: poolCoversPage
     },
     equipment: {
-      title: "Pool Equipment & Repair | Paradise Pools Michiana",
-      description: "Pool equipment sales, troubleshooting and repair for pumps, heaters, filters, cleaners, salt systems and automatic covers.",
+      title: "Pentair & Hayward Pool Equipment & Repair | Paradise Pools",
+      description: "Pentair and Hayward pool equipment in Elkhart and Granger, plus troubleshooting and repair for pumps, heaters, filters, cleaners, salt systems and covers.",
       eyebrow: "Equipment · Sales, repair & know-how",
       heading: "The right parts.\nThe right people.",
       intro: "When equipment needs attention, get guidance from a team that works with pools every day. We repair many of the systems that keep your water moving, warm and clean.",
@@ -306,6 +306,18 @@ export const pages = {
       primaryHref: "/contact/?topic=Pool%20service%20or%20repair#contact-inquiry",
       primaryLabel: "Ask about seasonal service",
       render: seasonalInquiryPage
+    },
+    "water-problems": {
+      title: "Green or Cloudy Pool Water? How to Fix It | Paradise Pools",
+      description: "Pool turned green or cloudy? See the steps to clear it and the BioGuard products we carry, then bring a sample for a free water test in Elkhart or Granger.",
+      eyebrow: "Water care · Green & cloudy water",
+      heading: "Green or cloudy\npool water?",
+      intro: "Color and cloudiness are clues, not a complete diagnosis. Start with a free water test at Paradise Pools, then treat what the results show with the right BioGuard product.",
+      image: cleanPhoto,
+      imageAlt: "Bright, clean swimming pool water",
+      primaryHref: "/pool-water-testing/",
+      primaryLabel: "Get a free water test",
+      render: waterProblemsPage
     },
     "liner-replacement": {
       title: "Pool Liner Replacement in Elkhart & Granger | Paradise Pools",
@@ -431,7 +443,7 @@ export const pages = {
   }
 
   function equipmentPage() {
-    return `${hero(pages.equipment)}<section class="section split-section"><div><p class="eyebrow">Keep the water moving</p><h2>Equipment that<br>works for you.</h2><p>Pumps, filters and heaters are the behind-the-scenes essentials of a healthy pool. Paradise Pools can help you troubleshoot, repair or explore a replacement when your system needs attention.</p><a class="button button-dark" href="/contact/">Ask about equipment <span aria-hidden="true">&#8594;</span></a></div><div class="equipment-list"><h3>We repair</h3><p>Pumps & motors</p><p>Heaters</p><p>Filters</p><p>Automatic cleaners</p><p>Salt systems</p><p>Automatic pool covers</p><p>And more</p></div></section><section class="bottom-cta"><div><p class="eyebrow">Not sure what you need?</p><h2>Describe the issue. We'll help you sort it out.</h2></div><a class="button button-coral" href="/contact/">Request a repair <span aria-hidden="true">&#8594;</span></a></section>`;
+    return `${hero(pages.equipment)}<section class="section split-section"><div><p class="eyebrow">Keep the water moving</p><h2>Equipment that<br>works for you.</h2><p>Pumps, filters and heaters are the behind-the-scenes essentials of a healthy pool. Paradise Pools can help you troubleshoot, repair or explore a replacement when your system needs attention.</p><a class="button button-dark" href="/contact/">Ask about equipment <span aria-hidden="true">&#8594;</span></a></div><div class="equipment-list"><h3>We repair</h3><p>Pumps & motors</p><p>Heaters</p><p>Filters</p><p>Automatic cleaners</p><p>Salt systems</p><p>Automatic pool covers</p><p>And more</p></div></section><section class="feature-strip equipment-brands" id="equipment-brands"><img src="/assets/images/elkhart-store-equipment-display-1448.webp" width="1448" height="1086" alt="Pool equipment on display at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">Brands we sell</p><h2>Pentair and<br>Hayward.</h2><p>We primarily sell Pentair and Hayward equipment. Tell us what you have now and what it is doing, and we will help you choose a replacement that fits your pool.</p></div></section><section class="bottom-cta"><div><p class="eyebrow">Not sure what you need?</p><h2>Describe the issue. We'll help you sort it out.</h2></div><a class="button button-coral" href="/contact/">Request a repair <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
       function faqSection(eyebrow, title, introduction, questions) {
@@ -455,7 +467,7 @@ export const pages = {
           { question: "What colors do fiberglass pools come in?", answer: "Latham offers Crystite Classic and Crystite Crystal finishes in colors such as Sapphire Blue, Ocean Blue, Night Sky, Coastal Bronze and Shale Grey, plus Whisper White in Classic and Pearl White in Crystal. Each one changes how the water looks.", link: { href: "#finishes", label: "See colors and finishes" } },
           { question: "Do you still build vinyl liner or gunite pools?", answer: "Our history includes gunite, vinyl liner and fiberglass pools. Today our new pool construction is focused on Latham fiberglass. If you already own a vinyl liner pool, we replace more than 50 liners a year.", link: { href: "/service/", label: "Explore pool service" } },
           { question: "Can I add an automatic cover to a new fiberglass pool?", answer: "Yes. Paradise Pools installs and services Coverstar automatic covers, and several Latham models in our catalog are listed as automatic-cover ready. We will confirm what fits your selected model.", link: { href: "/automatic-covers/", label: "Explore pool covers" } },
-          { question: "Where do you install pools?", answer: "We install pools across Michiana, including Elkhart, Granger, Edwardsburg, Osceola, Mishawaka, Niles, Goshen, Bristol and South Bend. Not sure if you are in our area? Ask us." },
+          { question: "Where do you install pools?", answer: "Across Michiana. We have installed pools in Granger, Elkhart, Bristol, Goshen, Mishawaka, South Bend, Edwardsburg, Niles, Middlebury, Osceola, Jimtown and Buchanan. Not sure if you are in our area? Ask us." },
           { question: "How do I get a quote for a fiberglass pool?", answer: "Send us a message through the contact page or call our Elkhart or Granger store. Tell us about your backyard and the models you like, and our team will follow up.", link: { href: "/contact/", label: "Request a fiberglass pool quote" } }
         ];
         return faqSection("Fiberglass pool installation questions", "Straight answers before you dig.", "A few things homeowners ask us first. For anything about your own backyard, our team is glad to talk it through.", questions) + faqSchema(questions);
@@ -479,7 +491,7 @@ export const pages = {
           { question: "Do you test spa and hot tub water too?", answer: "Yes. Bring a spa water sample the same way you would a pool sample and we will test it in store." },
           { question: "What does the water test check?", answer: "Our BioGuard ALEX analysis reports chlorine, pH, total alkalinity, total hardness, stabilizer (cyanuric acid), total dissolved solids, copper, iron and phosphate, plus salt for saltwater pools. It also gives an overall water balance reading." },
           { question: "How often should I have my pool water tested?", answer: "BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Test again after heavy use, storms or a noticeable change in the water." },
-          { question: "My pool is green or cloudy. Should I bring a sample?", answer: "Yes. Color and cloudiness are clues, not a complete diagnosis. Testing first lets us match the treatment to what your water actually needs.", link: { href: "/pool-chemicals/", label: "Explore water care" } },
+          { question: "My pool is green or cloudy. Should I bring a sample?", answer: "Yes. Color and cloudiness are clues, not a complete diagnosis. Testing first lets us match the treatment to what your water actually needs.", link: { href: "/green-cloudy-pool-water/", label: "Green or cloudy water: step by step" } },
           { question: "Where can I get my pool water tested?", answer: "At our Elkhart store, 655 County Road 17, Suite 11, which is open year-round, and at our Granger store, 15065 State Road 23, during its season. Check store hours before you come.", link: { href: "/locations/", label: "See both retail locations" } }
         ];
         return faqSection("Water testing questions", "Good to know before you stop in.", "Quick answers about bringing in a sample. Call either store if you have a question we did not cover.", questions) + faqSchema(questions);
@@ -500,6 +512,7 @@ export const pages = {
 
       function equipmentFaq() {
         return faqSection("Pool equipment help", "Common problems, safer next steps.", "A few observations can help our technicians narrow down a repair. Don't open electrical, gas or pressurized equipment; contact us when a problem persists or a safety device trips.", [
+          { question: "What brands of pool equipment do you sell?", answer: "We primarily sell Pentair and Hayward equipment. Contact us or stop by a retail location to talk through a pump, filter, heater or other replacement for your pool." },
           { question: "The pump won't start. What can I check?", answer: "Check that the timer or controller is set to run and look for a tripped breaker or GFCI. If a breaker trips again, leave it off and call for service. Don't open the motor, wiring or control panel." },
           { question: "The pump runs, but water flow is weak or bubbles appear. What does that mean?", answer: "A low pool water level, full skimmer basket, clogged pump basket or restricted filter can reduce flow. Turn equipment off before opening a basket or filter, and never let a pump run dry. If flow doesn't return after safe basic checks, request a service visit." },
           { question: "Why is filter pressure rising or the return flow dropping?", answer: "The filter may need cleaning or backwashing according to its type and manufacturer instructions. A blocked basket, closed valve or circulation issue can also affect flow. If pressure stays abnormal after routine maintenance, stop and have the system inspected." },
@@ -571,7 +584,7 @@ export const pages = {
           <h3>Green water or visible algae</h3><p>Check sanitizer and water balance, then use BioGuard algae care matched to the type of growth. BioGuard offers products for prevention as well as problem algae.</p>
           <h3>Cloudy or hazy water</h3><p>Check sanitizer, water balance and filtration. BioGuard shock helps oxidize swimmer and environmental contaminants that contribute to cloudy water.</p>
           <h3>Scale, staining or irritation</h3><p>These can have different causes. An on-site water analysis can look at pH, minerals and related factors before you add a corrective product.</p>
-          <p>Bring a water sample to either retail location for frequent testing and a BioGuard product recommendation based on the results. Product selection depends on pool surface, sanitation system and test results.</p>
+          <p>Bring a water sample to either retail location for frequent testing and a BioGuard product recommendation based on the results. Product selection depends on pool surface, sanitation system and test results.</p><a class="text-link" href="/green-cloudy-pool-water/">Green or cloudy water: step by step <span aria-hidden="true">&#8594;</span></a>
         </div>
       </section>
       <section class="feature-strip"><img src="${cleanPhoto}" alt="Clear water in a Latham fiberglass pool" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, free on-site water testing and the right supplies for your pool.</p><a class="button button-light" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a></div></section>`;
@@ -703,6 +716,52 @@ export const pages = {
     return faqSection("Opening and closing questions", "Before you book.", "Rates and details for 2027. Call either store if your pool or cover arrangement is not covered here.", questions).replace('class="section faq-section"', 'class="section faq-section faq-section-plain"') + faqSchema(questions);
   }
 
+  function waterProblemsPage() {
+    return `${hero(pages["water-problems"])}
+      <section class="section section-centered water-problem-steps">
+        <p class="eyebrow">Start here</p><h2>Three steps before<br>you add anything.</h2>
+        ${serviceCards([
+          { title: "Clean out the debris", copy: "Leaves, grit and visible debris need physical cleaning first. Empty the skimmer and pump baskets, brush surfaces, and vacuum as appropriate.", href: "#green-pool", link: "Green water steps" },
+          { title: "Test the water", copy: "Bring a sample to either store. We test it on site at no charge and explain the results, so you treat the real cause.", href: "/pool-water-testing/", link: "How free testing works" },
+          { title: "Treat what the test shows", copy: "Product choice depends on your test results, pool surface and sanitation system. Follow the product label for your pool type.", href: "/pool-chemicals/", link: "Explore BioGuard water care" }
+        ])}
+      </section>
+      <section class="section split-section" id="green-pool">
+        <div><p class="eyebrow">Green pool fix</p><h2>How to clear<br>a green pool.</h2><p>Green water or visible growth usually points to algae. Sanitizer and shock alone may not prevent every type of growth, so algae control is its own step.</p><a class="button button-dark" href="/pool-water-testing/">Bring a sample for a free test <span aria-hidden="true">&#8594;</span></a></div>
+        <div class="split-note">
+          <h3>1. Remove debris</h3><p>Clear leaves and debris, empty the baskets and brush the surfaces.</p>
+          <h3>2. Check sanitizer and water balance</h3><p>Have the water tested before treating, so the treatment can work.</p>
+          <h3>3. Identify the algae</h3><p>The right treatment depends on the type of algae and your pool.</p>
+          <h3>4. Treat with BioGuard algae care</h3><p>BioGuard Algae Complete is one product option for algae prevention and treatment. BioGuard offers products for prevention as well as problem algae.</p>
+          <h3>5. Keep it from coming back</h3><p>Stay on the three-step routine: sanitize, shock and prevent algae.</p>
+        </div>
+      </section>
+      <section class="feature-strip water-problem-store"><img src="/assets/images/elkhart-store-chemical-aisle-1448.webp" width="1448" height="1086" alt="BioGuard pool chemicals on the shelves at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">BioGuard dealer · Elkhart &amp; Granger</p><h2>Test first.<br>Then treat.</h2><p>Our BioGuard ALEX water analysis looks at your water as a whole, which helps avoid guesswork and unnecessary treatments. We carry BioGuard and Mineral Springs products at both stores.</p><a class="button button-light" href="/locations/">Find a store <span aria-hidden="true">&#8594;</span></a></div></section>
+      <section class="section split-section split-section-plain" id="cloudy-pool">
+        <div><p class="eyebrow">Cloudy pool fix</p><h2>How to clear<br>cloudy pool water.</h2><p>Cloudy or hazy water can have more than one cause. Organic contaminants from swimmers and the environment are a common one.</p><a class="button button-dark" href="/pool-chemicals/">Explore BioGuard water care <span aria-hidden="true">&#8594;</span></a></div>
+        <div class="split-note">
+          <h3>1. Check circulation and filtration</h3><p>Make sure the pump and filter are circulating properly. A full basket or restricted filter can reduce flow.</p>
+          <h3>2. Check sanitizer and water balance</h3><p>Bring a sample in so both can be tested together.</p>
+          <h3>3. Shock to oxidize contaminants</h3><p>BioGuard shock helps oxidize the contaminants that contribute to cloudy water. After testing, our team may recommend a BioGuard shock such as Smart Shock.</p>
+          <h3>4. Still hazy?</h3><p>If the water stays hazy after circulation and cleaning, bring in another sample before adding more product.</p>
+        </div>
+      </section>`;
+  }
+
+  function waterProblemsFaq() {
+    const questions = [
+      { question: "How do I fix a green pool?", answer: "Remove debris and test the water, then identify the type of algae before treating it. BioGuard Algae Complete is one product option for algae prevention and treatment. The right choice depends on the test results, pool surface and sanitation system." },
+      { question: "What kills algae in a pool?", answer: "Algae control is its own step. Sanitizer and shock alone may not prevent every type of growth. We carry BioGuard algae care for prevention as well as problem algae, and we match it to the type of growth after a water test." },
+      { question: "Why is my pool water cloudy?", answer: "Cloudy water can have more than one cause. Common ones are low sanitizer, water balance that is off, poor circulation or filtration, and organic contaminants from swimmers and the environment. A water test helps narrow it down." },
+      { question: "How do I clear cloudy pool water?", answer: "Check sanitizer and water balance, and make sure the pump and filter are circulating properly. After testing, our team may recommend a BioGuard shock such as Smart Shock. Follow the product label for your pool and sanitation system." },
+      { question: "Should I add chemicals before I test the water?", answer: "Test first. Leaves, grit and visible debris need physical cleaning, and color or cloudiness alone is not a complete diagnosis. Testing before treating helps avoid guesswork and unnecessary treatments." },
+      { question: "How do I keep my pool from turning green again?", answer: "Stay on a routine: sanitize, shock and prevent algae. BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month, and again after heavy use or storms." },
+      { question: "Is the water test really free?", answer: "Yes. Bring a pool or spa water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step.", link: { href: "/pool-water-testing/", label: "How free water testing works" } },
+      { question: "Which BioGuard products do you carry for green or cloudy water?", answer: "Examples include BioGuard Smart Shock for cloudy water, Algae Complete for green water or algae, and BioGuard Balancers for pH and balance. These are examples, not prescriptions, and availability may vary by retail location.", link: { href: "/pool-chemicals/", label: "See BioGuard water care" } }
+    ];
+    return faqSection("Green and cloudy water questions", "Clear answers for clearer water.", "Water problems can have more than one cause. Test first, then match the next step to your pool.", questions) + faqSchema(questions);
+  }
+
   function linerReplacementPage() {
     return `${hero(pages["liner-replacement"])}
       <section class="section split-section">
@@ -750,6 +809,7 @@ export function renderRawPage(route) {
   if (route === 'equipment') content += equipmentFaq() + '<section class="faq-follow-up"><p>Still can’t get it to work?</p><a class="button button-coral" href="/contact/">Schedule a service call today <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'new-pools') content += installationFaq() + poolCompareControls() + poolReviewSection(poolModels);
   if (route === 'automatic-covers') content += poolCoversFaq();
+  if (route === 'water-problems') content += waterProblemsFaq() + '<section class="faq-follow-up"><p>Not sure what your water needs?</p><a class="button button-coral" href="/pool-water-testing/">Get a free water test <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'liner-replacement') content += linerReplacementFaq() + '<section class="faq-follow-up"><p>Ready for a new liner?</p><a class="button button-coral" href="/contact/?topic=Pool%20service%20or%20repair#contact-inquiry">Ask about a liner replacement <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'water-testing') content += waterTestingFaq() + '<section class="faq-follow-up"><p>Ready when you are.</p><a class="button button-coral" href="/locations/">Find store hours &amp; directions <span aria-hidden="true">&#8594;</span></a></section>';
   return content;

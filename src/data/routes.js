@@ -8,6 +8,7 @@ export const routePaths = {
   "equipment": "/equipment/",
   "chemicals": "/pool-chemicals/",
   "water-testing": "/pool-water-testing/",
+  "water-problems": "/green-cloudy-pool-water/",
   "about-us": "/about-us/",
   "locations": "/locations/",
   "elkhart-store": "/elkhart-store/",

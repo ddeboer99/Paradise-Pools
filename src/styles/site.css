@@ -313,7 +313,10 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .water-testing-habit > div > p:not(.eyebrow) { margin-bottom: 0; }
 .locations-grid-plain { background: var(--paper); }
 .faq-section.faq-section-plain { background: var(--paper); }
-.seasonal-includes, .liner-steps { padding-top: 72px; padding-bottom: 64px; }
+.seasonal-includes, .liner-steps, .water-problem-steps { padding-top: 72px; padding-bottom: 64px; }
+.water-problem-steps > h2 { margin-bottom: 8px; }
+.section.split-section.split-section-plain { background: var(--paper); }
+.equipment-brands > div > p:not(.eyebrow) { margin-bottom: 0; }
 .seasonal-includes > h2, .liner-steps > h2 { margin-bottom: 8px; }
 .liner-any-pool > div > p:not(.eyebrow) { margin-bottom: 0; }
 .visit-note > p:last-child { max-width: 540px; margin: 0 auto; }
