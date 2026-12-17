@@ -1,0 +1,74 @@
+[
+  {
+    "family": "Crystite Classic",
+    "name": "Sapphire Blue",
+    "water": "/assets/images/latham-water-classic-sapphire-blue-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-sapphire-blue-160.webp"
+  },
+  {
+    "family": "Crystite Classic",
+    "name": "Coastal Bronze",
+    "water": "/assets/images/latham-water-classic-coastal-bronze-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-coastal-bronze-160.webp"
+  },
+  {
+    "family": "Crystite Classic",
+    "name": "Shale Grey",
+    "water": "/assets/images/latham-water-classic-shale-grey-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-shale-grey-160.webp"
+  },
+  {
+    "family": "Crystite Classic",
+    "name": "Ocean Blue",
+    "water": "/assets/images/latham-water-classic-ocean-blue-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-ocean-blue-160.webp"
+  },
+  {
+    "family": "Crystite Classic",
+    "name": "Night Sky",
+    "water": "/assets/images/latham-water-classic-night-sky-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-night-sky-160.webp"
+  },
+  {
+    "family": "Crystite Classic",
+    "name": "Whisper White",
+    "water": "/assets/images/latham-water-classic-whisper-white-400.webp",
+    "swatch": "/assets/images/latham-swatch-classic-whisper-white-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Sapphire Blue",
+    "water": "/assets/images/latham-water-crystal-sapphire-blue-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-sapphire-blue-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Coastal Bronze",
+    "water": "/assets/images/latham-water-crystal-coastal-bronze-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-coastal-bronze-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Shale Grey",
+    "water": "/assets/images/latham-water-crystal-shale-grey-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-shale-grey-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Ocean Blue",
+    "water": "/assets/images/latham-water-crystal-ocean-blue-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-ocean-blue-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Night Sky",
+    "water": "/assets/images/latham-water-crystal-night-sky-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-night-sky-160.webp"
+  },
+  {
+    "family": "Crystite Crystal",
+    "name": "Pearl White",
+    "water": "/assets/images/latham-water-crystal-pearl-white-400.webp",
+    "swatch": "/assets/images/latham-swatch-crystal-pearl-white-160.webp"
+  }
+]
