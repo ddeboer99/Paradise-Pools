@@ -2,7 +2,7 @@
 import { routePaths } from '../data/routes.js';
 const { route } = Astro.props;
 const isStorePage = route === 'elkhart-store' || route === 'granger-store';
-const activeSection = route === 'seasonal-service' ? 'pool-service' : route === 'photo-gallery' ? 'new-pools' : route;
+const activeSection = route === 'seasonal-service' ? 'pool-service' : route === 'photo-gallery' ? 'new-pools' : route?.endsWith('-repair') ? 'equipment' : route;
 const phone = route === 'granger-store'
   ? { tel: '+15742776444', display: '(574) 277-6444' }
   : { tel: '+15742642488', display: '(574) 264-2488' };

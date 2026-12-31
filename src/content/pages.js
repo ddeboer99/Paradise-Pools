@@ -88,6 +88,7 @@ import lathamColors from "../data/latham-colors.json" with { type: "json" };
     ];
     return `<section class="cover-benefits" aria-labelledby="cover-benefits-title"><div class="cover-benefits-heading"><p class="eyebrow">Automatic cover features & benefits</p><h2 id="cover-benefits-title">A simpler routine, from day one.</h2><p>Coverstar automatic safety covers combine convenient operation with everyday pool-care benefits. Manufacturer performance figures are estimates, not guarantees; pool size, weather, installation and use affect results.</p></div><div class="cover-benefits-grid">${benefits.map((benefit, index) => `<article><span>0${index + 1}</span><h3>${benefit.title}</h3><p>${benefit.copy}</p></article>`).join("")}</div><a class="text-link" href="https://coverstarcentral.com/content/why-choose-us" target="_blank" rel="noopener noreferrer">See Coverstar’s product information <span aria-hidden="true">&#8599;&#65038;</span></a></section>`;
   }
+  const repairHref = "/contact/?topic=Pool%20service%20or%20repair#contact-inquiry";
   const poolPhoto = "https://www.lathampool.com/wp-content/uploads/2024/06/Main-Astoria-vid.jpg";
   const couplePhoto = "https://www.lathampool.com/wp-content/uploads/2020/01/aruba-fiberglass-pool.jpg";
   const cleanPhoto = "https://www.lathampool.com/wp-content/uploads/2020/01/gemini-fiberglass-pool-03.jpg";
@@ -195,7 +196,7 @@ export const pages = {
             <p class="eyebrow">More ways we can help</p><h2>Support between seasons.</h2>
             ${serviceCards([
               { id: "automatic-pool-covers", title: "Automatic pool covers", copy: "Paradise Pools installs and services Coverstar automatic pool covers. Explore cover options or ask our team about your existing system.", href: "/automatic-covers/", link: "Explore pool covers" },
-              { id: "equipment-repair", title: "Equipment repair", copy: "We service pumps, heaters, filters, cleaners, automatic covers, salt systems and more.", href: "/equipment/", link: "Explore equipment repair" },
+              { id: "equipment-repair", title: "Equipment repair", copy: 'We service <a href="/pool-pump-repair/">pumps</a>, <a href="/pool-heater-repair/">heaters</a>, <a href="/pool-filter-repair/">filters</a>, cleaners, automatic covers, salt systems and more.', href: "/equipment/", link: "Explore equipment repair" },
               { title: "Replacement liners", copy: "Paradise Pools replaces more than 50 vinyl liners a year, with experienced measuring and fitting.", href: "/contact/", link: "Ask about liner replacement" },
               { id: "pool-inspections", title: "Pool inspections", copy: "Buying or selling a home with an in-ground pool? Arrange an inspection with a qualified technician.", href: "/contact/", link: "Request an inspection" }
             ])}
@@ -332,6 +333,42 @@ export const pages = {
       primaryHref: "/contact/?topic=Pool%20service%20or%20repair#contact-inquiry",
       primaryLabel: "Ask about a liner replacement",
       render: linerReplacementPage
+    },
+    "pump-repair": {
+      title: "Pool Pump Repair in Elkhart & Granger | Paradise Pools",
+      description: "Pool pump won't start, won't prime or losing flow? See what to check safely, what a repair visit costs and when to replace. Elkhart, Granger and Michiana.",
+      eyebrow: "Pump repair & replacement · Michiana",
+      heading: "Pool pump\nrepair.",
+      intro: "The pump moves every gallon your pool filters and heats. When it won't start, won't prime or starts to leak, Paradise Pools can find the cause and tell you what it takes to fix it.",
+      image: "/assets/images/pool-pump-store-display-628.webp",
+      imageAlt: "Pool pump on display at the Paradise Pools Elkhart store",
+      primaryHref: repairHref,
+      primaryLabel: "Request a pump repair",
+      render: () => repairPage("pump-repair")
+    },
+    "filter-repair": {
+      title: "Pool Filter Repair & Sand Changes in Elkhart | Paradise Pools",
+      description: "Pool filter pressure too high, weak flow or sand in the pool? Safe checks for sand, cartridge and DE filters, plus sand change and repair prices in Michiana.",
+      eyebrow: "Filter repair, sand changes & replacement · Michiana",
+      heading: "Pool filter\nrepair.",
+      intro: "A filter that is clogged, leaking or worn out leaves you with weak flow and cloudy water. Paradise Pools repairs pool filters, changes filter sand and helps you choose a replacement.",
+      image: "/assets/images/pool-filter-store-display-860.webp",
+      imageAlt: "Sand and cartridge pool filters, cut away to show the inside, at the Paradise Pools Elkhart store",
+      primaryHref: repairHref,
+      primaryLabel: "Request filter service",
+      render: () => repairPage("filter-repair")
+    },
+    "heater-repair": {
+      title: "Pool Heater Repair in Elkhart & Granger | Paradise Pools",
+      description: "Pool heater not heating or showing an error code? See the safe checks to make first, what a repair visit costs and when to call. Elkhart, Granger and Michiana.",
+      eyebrow: "Heater repair & replacement · Michiana",
+      heading: "Pool heater\nrepair.",
+      intro: "A working heater stretches a Michiana pool season at both ends. If yours won't fire, keeps shutting off or shows a code, Paradise Pools can diagnose it and explain your options.",
+      image: "/assets/images/pool-heater-store-display-640.webp",
+      imageAlt: "Pool heater on display at the Paradise Pools Elkhart store",
+      primaryHref: repairHref,
+      primaryLabel: "Request a heater repair",
+      render: () => repairPage("heater-repair")
     },
     "town-south-bend": {
       title: "Fiberglass Pool Installation in South Bend | Paradise Pools",
@@ -522,7 +559,7 @@ export const pages = {
   }
 
   function equipmentPage() {
-    return `${hero(pages.equipment)}<section class="section split-section"><div><p class="eyebrow">Keep the water moving</p><h2>Equipment that<br>works for you.</h2><p>Pumps, filters and heaters are the behind-the-scenes essentials of a healthy pool. Paradise Pools can help you troubleshoot, repair or explore a replacement when your system needs attention.</p><a class="button button-dark" href="/contact/">Ask about equipment <span aria-hidden="true">&#8594;</span></a></div><div class="equipment-list"><h3>We repair</h3><p>Pumps & motors</p><p>Heaters</p><p>Filters</p><p>Automatic cleaners</p><p>Salt systems</p><p>Automatic pool covers</p><p>And more</p></div></section><section class="feature-strip equipment-brands" id="equipment-brands"><img src="/assets/images/elkhart-store-equipment-display-1448.webp" width="1448" height="1086" alt="Pool equipment on display at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">Brands we sell</p><h2>Pentair and<br>Hayward.</h2><p>We primarily sell Pentair and Hayward equipment. Tell us what you have now and what it is doing, and we will help you choose a replacement that fits your pool.</p></div></section><section class="bottom-cta"><div><p class="eyebrow">Not sure what you need?</p><h2>Describe the issue. We'll help you sort it out.</h2></div><a class="button button-coral" href="/contact/">Request a repair <span aria-hidden="true">&#8594;</span></a></section>`;
+    return `${hero(pages.equipment)}<section class="section split-section"><div><p class="eyebrow">Keep the water moving</p><h2>Equipment that<br>works for you.</h2><p>Pumps, filters and heaters are the behind-the-scenes essentials of a healthy pool. Paradise Pools can help you troubleshoot, repair or explore a replacement when your system needs attention.</p><a class="button button-dark" href="/contact/">Ask about equipment <span aria-hidden="true">&#8594;</span></a></div><div class="equipment-list"><h3>We repair</h3><p><a href="/pool-pump-repair/">Pumps & motors</a></p><p><a href="/pool-heater-repair/">Heaters</a></p><p><a href="/pool-filter-repair/">Filters</a></p><p>Automatic cleaners</p><p>Salt systems</p><p>Automatic pool covers</p><p>And more</p></div></section><section class="feature-strip equipment-brands" id="equipment-brands"><img src="/assets/images/elkhart-store-equipment-display-1448.webp" width="1448" height="1086" alt="Pool equipment on display at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">Brands we sell</p><h2>Pentair and<br>Hayward.</h2><p>We primarily sell Pentair and Hayward equipment. Tell us what you have now and what it is doing, and we will help you choose a replacement that fits your pool.</p></div></section><section class="bottom-cta"><div><p class="eyebrow">Not sure what you need?</p><h2>Describe the issue. We'll help you sort it out.</h2></div><a class="button button-coral" href="/contact/">Request a repair <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
       function faqSection(eyebrow, title, introduction, questions) {
@@ -592,10 +629,10 @@ export const pages = {
       function equipmentFaq() {
         return faqSection("Pool equipment help", "Common problems, safer next steps.", "A few observations can help our technicians narrow down a repair. Don't open electrical, gas or pressurized equipment; contact us when a problem persists or a safety device trips.", [
           { question: "What brands of pool equipment do you sell?", answer: "We primarily sell Pentair and Hayward equipment. Contact us or stop by a retail location to talk through a pump, filter, heater or other replacement for your pool." },
-          { question: "The pump won't start. What can I check?", answer: "Check that the timer or controller is set to run and look for a tripped breaker or GFCI. If a breaker trips again, leave it off and call for service. Don't open the motor, wiring or control panel." },
+          { question: "The pump won't start. What can I check?", answer: "Check that the timer or controller is set to run and look for a tripped breaker or GFCI. If a breaker trips again, leave it off and call for service. Don't open the motor, wiring or control panel.", link: { href: "/pool-pump-repair/", label: "Pool pump repair" } },
           { question: "The pump runs, but water flow is weak or bubbles appear. What does that mean?", answer: "A low pool water level, full skimmer basket, clogged pump basket or restricted filter can reduce flow. Turn equipment off before opening a basket or filter, and never let a pump run dry. If flow doesn't return after safe basic checks, request a service visit." },
-          { question: "Why is filter pressure rising or the return flow dropping?", answer: "The filter may need cleaning or backwashing according to its type and manufacturer instructions. A blocked basket, closed valve or circulation issue can also affect flow. If pressure stays abnormal after routine maintenance, stop and have the system inspected." },
-          { question: "The heater won't heat the pool. Should I restart it?", answer: "Confirm the pool is circulating and check the thermostat or controller setting. Error codes, repeated shutdowns, gas odor or electrical issues need a qualified technician. Don't remove heater panels or attempt gas or electrical repairs." },
+          { question: "Why is filter pressure rising or the return flow dropping?", answer: "The filter may need cleaning or backwashing according to its type and manufacturer instructions. A blocked basket, closed valve or circulation issue can also affect flow. If pressure stays abnormal after routine maintenance, stop and have the system inspected.", link: { href: "/pool-filter-repair/", label: "Pool filter repair" } },
+          { question: "The heater won't heat the pool. Should I restart it?", answer: "Confirm the pool is circulating and check the thermostat or controller setting. Error codes, repeated shutdowns, gas odor or electrical issues need a qualified technician. Don't remove heater panels or attempt gas or electrical repairs.", link: { href: "/pool-heater-repair/", label: "Pool heater repair" } },
           { question: "My salt system shows a warning or low output. What should I do?", answer: "Check the display message and make sure the system has normal circulation. Test the water independently; a control reading does not replace a water test. Cell cleaning and maintenance must follow the equipment manual. Contact us for persistent warnings or compatibility questions." },
           { question: "My automatic cover stops or moves unevenly. Can I force it?", answer: "No. Stop operating it, keep people clear of the mechanism, and check only for an obvious obstruction without reaching into the tracks. Don't bypass switches or adjust the drive system. Paradise Pools services automatic covers, including Coverstar systems." }
         ]);
@@ -887,6 +924,171 @@ export const pages = {
       { question: "Do you still build new vinyl liner pools?", answer: "No. Our new pools today are Latham fiberglass. We continue to replace liners and service existing vinyl liner pools.", link: { href: "/pool-construction/", label: "Explore fiberglass pools" } }
     ];
     return faqSection("Liner replacement questions", "Good to know before you call.", "Quick answers about replacing a vinyl liner. For anything about your own pool, our team is glad to talk it through.", questions) + faqSchema(questions);
+  }
+
+  // Repair pages. Prices match the Pool Service page. Equipment facts were read in the
+  // linked manufacturer and federal sources on December 30, 2026; re-check before editing.
+  const repairs = {
+    "pump-repair": {
+      name: "pump",
+      leadEyebrow: "Pumps & motors",
+      leadHeading: "No flow,<br>no clean water.",
+      lead: "<p>Your filter, heater and salt system all depend on the pump. When it stops, everything after it stops too, and warm still water can turn quickly.</p><p>We repair pool pumps and motors across Michiana. If a repair no longer makes sense, we will help you choose a replacement that fits your pool.</p>",
+      notes: [
+        ["Safe to check yourself", "The timer or controller setting, the pool water level, and the skimmer basket. The water should sit at about the middle of the skimmer opening."],
+        ["Turn the power off first", "Switch the pump off at the breaker before you open the strainer lid or empty the pump basket."],
+        ["Never run it dry", "Running without water damages the shaft seal, and then the pump starts to leak."],
+        ["If it ran without priming, let it cool", "Pentair warns that a pump in this state can hold pressure and scalding water. Leave the lid closed until it has cooled."]
+      ],
+      signsHeading: "What is your<br>pump doing?",
+      signs: [
+        ["It won't start", "The timer or controller is not calling for it, or a breaker or GFCI has tripped.", "Check the schedule and reset the breaker once. If it trips again, leave it off and call us."],
+        ["It runs but won't prime", "Air is getting in on the suction side, the strainer pot is low on water, or a valve is closed.", "With the power off, check the water level, the lid and its gasket, and that the suction valve is open."],
+        ["Flow is weak or you see bubbles", "A full basket, an air leak in the suction line, or debris caught in the impeller.", "Empty the skimmer and pump baskets. If flow stays weak, the line or impeller needs a closer look."],
+        ["Water drips under the pump", "Often a worn shaft seal, especially after the pump has run dry.", "Turn it off and have it looked at before water reaches the motor."],
+        ["It hums, grinds or shuts itself off", "A motor or electrical problem that should not be guessed at.", "Turn it off at the breaker and call. Don't open the motor or wiring."]
+      ],
+      image: ["pool-pump-equipment-pad-495", 495, 420, "Pool pump connected to a sand filter beside a house"],
+      stripEyebrow: "Repair or replace?",
+      stripHeading: "New motors<br>have new rules.",
+      stripCopy: "Federal rules now require most replacement pool pump motors from 1.15 to 5 total horsepower, made since September 29, 2025, to be variable speed. Smaller motors, from 0.5 horsepower, follow for those made from September 28, 2027. The rule is based on when a motor was made, so a working pump can stay. It can change what a motor swap costs, so compare it with a whole new pump first.",
+      priceHeading: "What a pump<br>visit costs.",
+      priceExtra: ["Brands we sell: Pentair and Hayward", "These are the main equipment brands we sell. Bring us the details from your pump's label and we will talk through a match."],
+      sources: [
+        ["Pentair SuperFlo pump guide", "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/pumps/superflo/user-manuals/superflo-pump-manual-english.pdf"],
+        ["Hayward pump help", "https://www.hayward.com/knowledge-base/pumps/"],
+        ["Federal pump motor rule", "https://www.law.cornell.edu/cfr/text/10/431.485"],
+        ["ENERGY STAR pool pumps", "https://www.energystar.gov/products/pool_pumps"]
+      ],
+      faqTitle: "Pump questions, answered.",
+      faq: [
+        { question: "Why won't my pool pump prime?", answer: "The usual reasons are air leaking in on the suction side, not enough water in the strainer pot, a worn lid gasket, a closed valve, or a pool level so low that the skimmer pulls air. Turn the power off before opening the pump, and let it cool if it has been running dry." },
+        { question: "Should I repair or replace my pool pump?", answer: "It depends on what failed, the age of the pump and the price of the part. A basket, gasket or seal is usually a repair. If the motor has failed, compare the motor with a complete new pump. We diagnose the problem first and explain the cost before any repair." },
+        { question: "Do I have to buy a variable-speed pump?", answer: "Not while your current pump works. The federal rule applies to newly made replacement motors. Since September 29, 2025, most motors made from 1.15 to 5 total horsepower must be variable speed. We can tell you which size yours is." },
+        { question: "Does a variable-speed pump save energy?", answer: "It can, because it can run slower for everyday filtering. ENERGY STAR says cutting pump speed in half lets the pump use just one-eighth as much energy. What you save depends on your pool, your schedule and your electric rate." },
+        { question: "How much does pool pump repair cost?", answer: "A diagnostic visit is $100. If you approve the repair, labor is $100 for up to the first 60 minutes, then $50 for each additional hour. Parts are separate.", link: { href: "/service/#service-pricing-title", label: "See the full price list" } },
+        { question: "Can I swim while the pump is broken?", answer: "It is better to wait. Without the pump, water is not being filtered and sanitizer does not circulate. Once it is running again, bring us a sample for a free water test before you swim.", link: { href: "/pool-water-testing/", label: "How free water testing works" } }
+      ],
+      followUp: "Pump still not right?"
+    },
+    "filter-repair": {
+      name: "filter",
+      leadEyebrow: "Sand, cartridge & DE filters",
+      leadHeading: "Start with<br>the gauge.",
+      lead: "<p>The pressure gauge on your filter tells you more than anything else on the equipment pad. Write down the reading when the filter is freshly cleaned. That is your starting point.</p><p>When the needle climbs 8 to 10 psi above that number, most filters are ready for cleaning. If cleaning does not bring it back down, something else is going on, and we can find it.</p>",
+      notes: [
+        ["Sand filters", "Cleaned by backwashing, which reverses the water flow and sends the dirt out the waste line. The sand itself wears out and needs changing after some years."],
+        ["Cartridge filters", "No backwashing. The pleated element comes out of the tank and is hosed clean, then replaced when it no longer comes clean."],
+        ["DE filters", "A fine powder coats the grids inside and catches the smallest particles. After backwashing, fresh DE has to be added."],
+        ["Not sure which you have?", "Read us the name and model from the label on the tank and we will tell you."]
+      ],
+      signsHeading: "What is your<br>filter telling you?",
+      signs: [
+        ["Pressure is high", "The filter is dirty, or algae in the pool is loading it up.", "Backwash or clean it. If the pressure stays up, stop and have it checked."],
+        ["Pressure climbs back within days", "Algae, water that is out of balance, or sand that has crusted over on top.", "Bring a water sample to either store for a free test, then look at the sand."],
+        ["Pressure is low and flow is weak", "The problem is usually before the filter: full baskets, an air leak or the pump.", "Empty the baskets and look for bubbles at the returns. Then check the pump."],
+        ["Sand or powder in the pool", "A part inside the tank may be cracked or worn.", "Turn the system off and call us. Adding more sand or DE will not fix it."],
+        ["Water runs out the waste line", "The multiport valve may not be sealing.", "Turn the pump off, check that the handle is fully on Filter, and call if it keeps running."]
+      ],
+      image: ["pool-filter-equipment-pad-520", 520, 420, "Sand filter with a multiport valve beside a house"],
+      stripEyebrow: "Sand change service · $265",
+      stripHeading: "Fresh sand,<br>better filtering.",
+      stripCopy: "Hayward suggests roughly five years before the first sand change. If your sand filter needs constant backwashing or the water never quite clears, old sand may be why. We replace the sand in your filter for $265.",
+      priceHeading: "What filter<br>service costs.",
+      priceExtra: ["Sand change: $265", "Replacement of the sand in your pool filter, to help maintain proper filtration."],
+      sources: [
+        ["Hayward sand filter manual", "https://hayward.com/media/akeneo_connector/asset_files/P/r/ProSeriesTopMount_270T_64b9.pdf"],
+        ["Hayward filter types", "https://ca.hayward.com/blog/post/what-are-the-differences-between-filter-types"],
+        ["Hayward filter help", "https://www.hayward.com/knowledge-base/filters/"],
+        ["Pentair cartridge filter guide", "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/clean-and-clear-family/clean-and-clear-plus/clean-and-clear-plus-guides-manuals/clean-and-clear-plus-install-guide-english.pdf"]
+      ],
+      faqTitle: "Filter questions, answered.",
+      faq: [
+        { question: "When should I backwash my pool filter?", answer: "When the gauge reads about 8 to 10 psi higher than it did with a clean filter. Turn the pump off every time before you move the valve handle. On a sand filter, backwash until the sight glass runs clear, then rinse before going back to Filter. Your own manual comes first." },
+        { question: "How often should pool filter sand be changed?", answer: "Hayward suggests roughly five years before the first change. If the filter needs constant backwashing before then, have the sand checked. Paradise Pools changes filter sand for $265.", link: { href: repairHref, label: "Ask about a sand change" } },
+        { question: "Why is there sand in my pool?", answer: "Sand coming back through the returns can mean a broken part at the bottom of the filter tank or a problem in the valve. If you just changed the sand, a little can also come through if the filter was not rinsed. If it continues, turn the system off and call us." },
+        { question: "Is it safe to open a pool filter?", answer: "Only with the pump off and the pressure fully released. Pentair warns that trapped air can blow the lid off with great force. Open the air relief valve and make sure the gauge reads zero first. If you are not comfortable doing that, let us handle it." },
+        { question: "Can a bad filter make pool water cloudy?", answer: "Yes. Poor filtration is one common cause, along with low sanitizer and water that is out of balance. A free water test helps sort out which one you have.", link: { href: "/green-cloudy-pool-water/#cloudy-pool", label: "How to clear cloudy water" } },
+        { question: "How much does pool filter repair cost?", answer: "A diagnostic visit is $100. If you approve the repair, labor is $100 for up to the first 60 minutes, then $50 for each additional hour. Parts are separate. A sand change is $265.", link: { href: "/service/#service-pricing-title", label: "See the full price list" } }
+      ],
+      followUp: "Pressure still off?"
+    },
+    "heater-repair": {
+      name: "heater",
+      leadEyebrow: "Pool heaters",
+      leadHeading: "Often it is<br>the water flow.",
+      lead: "<p>A pool heater will not run unless enough water is moving through it. That is why a dirty filter or a closed valve can look just like a broken heater.</p><p>Check the simple things below first. If the heater still won't run, we can diagnose it, explain the repair and give you the cost before we start.</p>",
+      notes: [
+        ["Safe to check yourself", "The pump is running, the filter is clean, the valves are open, and the heater is set higher than the water temperature now."],
+        ["Leave the panels on", "Gas, burner and electrical parts are for a qualified technician."],
+        ["If you smell gas", "Don't try to light anything or touch a switch. Leave the area, then call your gas supplier from somewhere else. If you can't reach them, call the fire department."],
+        ["Write down the code", "The letters on the display help us know what to look for before we arrive."]
+      ],
+      signsHeading: "What is your<br>heater doing?",
+      signs: [
+        ["Nothing on the display", "No power to the heater.", "Check the breaker once. If it trips again, leave it off and call."],
+        ["It is on, but the water stays cold", "The set temperature is too low, the wrong mode is on, or the heater is bypassed.", "Raise the setting above the current water temperature and check the mode."],
+        ["A flow or pressure message", "Not enough water is reaching the heater.", "Clean the filter, empty the baskets and open the valves. Call if the message returns."],
+        ["An ignition code, such as IF on a Hayward", "The burner did not light. It can be the gas supply or a part inside.", "Make sure the gas is turned on. Don't keep resetting it. Call for service."],
+        ["Water under the heater", "It can be a leak in the heat exchanger inside.", "Turn it off and have it looked at. Winter freezing and unbalanced water can both damage the exchanger."]
+      ],
+      image: ["pool-heater-equipment-pad-480", 480, 390, "Pool heater on an equipment pad beside a house"],
+      stripEyebrow: "Repair or replace?",
+      stripHeading: "Gas or<br>heat pump?",
+      stripCopy: "A gas heater burns fuel and suits a pool you want to warm up quickly now and then. A heat pump moves heat from the outside air into the water, so it gives less heat as the air cools. In Michiana, that matters most in spring and fall. Tell us when you swim and we will help you weigh the two.",
+      priceHeading: "What a heater<br>visit costs.",
+      priceExtra: ["Brands we sell: Pentair and Hayward", "These are the main equipment brands we sell. If your heater is past fixing, we will help you choose a replacement that fits your pool."],
+      sources: [
+        ["Hayward heater troubleshooting", "https://www.hayward.com/knowledge-base/how-to-troubleshoot-heater-problems/"],
+        ["Hayward heater help", "https://www.hayward.com/knowledge-base/heaters/"],
+        ["Hayward heat pump help", "https://www.hayward.com/knowledge-base/heat-pumps/"],
+        ["Pentair MasterTemp 125 guide", "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/heaters/mastertemp-125/manual/mastertemp125-pool-and-spa-heater-installation-and-users-guide-english.pdf"],
+        ["ENERGY STAR on pool heating", "https://www.energystar.gov/products/pool_pumps"]
+      ],
+      faqTitle: "Heater questions, answered.",
+      faq: [
+        { question: "Why is my pool heater not heating?", answer: "Start with water flow. The pump has to be running, the filter clean and the valves open. Then make sure the heater is set higher than the current water temperature. If it still won't heat, or a code comes back, it needs a technician." },
+        { question: "What do the codes on my pool heater mean?", answer: "They vary by brand and model. On many Hayward heaters, IF is an ignition failure, LO points to a pressure switch problem and BO means bypass mode. Your manual has the full list. Tell us the code when you call." },
+        { question: "Can I repair a gas pool heater myself?", answer: "No. Checking the settings, the filter and the valves is fine. Anything behind the panel involves gas, flame or wiring and needs a qualified technician. Poor work on a gas heater can create carbon monoxide." },
+        { question: "What damages a pool heater?", answer: "Two common causes are water chemistry that is out of balance and water that freezes inside over winter. Regular water testing and a proper closing help protect it.", link: { href: "/service/pool-opening-and-closing-contract/", label: "Plan your pool closing" } },
+        { question: "Is a gas heater or a heat pump better in Michiana?", answer: "It depends on how you swim. ENERGY STAR says gas suits pools that need occasional rapid heating. Heat pumps draw warmth from the air, so they do best in warm weather and fall off as it cools." },
+        { question: "How much does pool heater repair cost?", answer: "A diagnostic visit is $100. If you approve the repair, labor is $100 for up to the first 60 minutes, then $50 for each additional hour. Parts are separate.", link: { href: "/service/#service-pricing-title", label: "See the full price list" } }
+      ],
+      followUp: "Heater still not heating?"
+    }
+  };
+
+  function repairPage(route) {
+    const repair = repairs[route];
+    const [img, w, h, alt] = repair.image;
+    const others = [["pump-repair", "Pumps", "/pool-pump-repair/"], ["filter-repair", "Filters", "/pool-filter-repair/"], ["heater-repair", "Heaters", "/pool-heater-repair/"], ["equipment", "All equipment", "/equipment/"]];
+    const priceNotes = [
+      ["Diagnostic visit: $100", `We come to your home, look at the ${repair.name}, find the problem and explain the next step.`],
+      ["Repair labor: $100, then $50", "If you approve the repair, labor is $100 for up to the first 60 minutes and $50 for each additional hour. Parts are separate."],
+      ["If a part has to be ordered", "We come back to finish the job. You pay the repair labor and the part, with no second visit fee."],
+      repair.priceExtra
+    ];
+    return `${hero(pages[route])}
+      <section class="section split-section">
+        <div><p class="eyebrow">${repair.leadEyebrow}</p><h2>${repair.leadHeading}</h2>${repair.lead}<a class="button button-dark" href="${repairHref}">${pages[route].primaryLabel} <span aria-hidden="true">&#8594;</span></a></div>
+        <div class="split-note">${repair.notes.map(([title, copy]) => `<h3>${title}</h3><p>${copy}</p>`).join("")}</div>
+      </section>
+      <section class="section repair-signs" aria-labelledby="repair-signs-title">
+        <p class="eyebrow">Common signs</p><h2 id="repair-signs-title">${repair.signsHeading}</h2>
+        <ul class="repair-list">${repair.signs.map(([sign, cause, next]) => `<li><h3>${sign}</h3><p><strong>What it can mean</strong>${cause}</p><p><strong>What to do</strong>${next}</p></li>`).join("")}</ul>
+      </section>
+      <section class="feature-strip repair-strip"><img src="/assets/images/${img}.webp" width="${w}" height="${h}" alt="${alt}" loading="lazy"><div><p class="eyebrow light">${repair.stripEyebrow}</p><h2>${repair.stripHeading}</h2><p>${repair.stripCopy}</p></div></section>
+      <section class="section split-section split-section-plain">
+        <div><p class="eyebrow">2027 repair pricing</p><h2>${repair.priceHeading}</h2><p>We explain the recommended repair and the cost before we go ahead.</p><a class="button button-dark" href="/service/#service-pricing-title">See all service prices <span aria-hidden="true">&#8594;</span></a><p class="town-guides"><strong>More repair help:</strong> ${others.filter(([other]) => other !== route).map(([, label, path]) => `<a href="${path}">${label}</a>`).join(" · ")}</p></div>
+        <div class="split-note">${priceNotes.map(([title, copy]) => `<h3>${title}</h3><p>${copy}</p>`).join("")}
+          <p class="town-sources"><strong>Where the equipment facts come from.</strong> Read in December 2026. Models differ, so follow the manual for yours. ${repair.sources.map(([label, url]) => `<a href="${url}" target="_blank" rel="noreferrer">${label}</a>`).join(" · ")}</p>
+        </div>
+      </section>`;
+  }
+
+  function repairFaq(route) {
+    const repair = repairs[route];
+    return faqSection(`Pool ${repair.name} questions`, repair.faqTitle, "Short answers to what pool owners ask most. For your own equipment, our team is glad to help.", repair.faq) + faqSchema(repair.faq) + `<section class="faq-follow-up"><p>${repair.followUp}</p><a class="button button-coral" href="${repairHref}">Schedule a service visit <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
   // Town pages. Local rules come from official sources read December 15 and 16, 2026:
@@ -1226,6 +1428,7 @@ export function renderRawPage(route) {
   if (route === 'automatic-covers') content += poolCoversFaq();
   if (route === 'water-problems') content += waterProblemsFaq() + '<section class="faq-follow-up"><p>Not sure what your water needs?</p><a class="button button-coral" href="/pool-water-testing/">Get a free water test <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'liner-replacement') content += linerReplacementFaq() + '<section class="faq-follow-up"><p>Ready for a new liner?</p><a class="button button-coral" href="/contact/?topic=Pool%20service%20or%20repair#contact-inquiry">Ask about a liner replacement <span aria-hidden="true">&#8594;</span></a></section>';
+  if (route.endsWith('-repair')) content += repairFaq(route);
   if (route.startsWith('town-')) content += townFaq(route) + '<section class="faq-follow-up"><p>Thinking about a pool?</p><a class="button button-coral" href="/contact/?topic=New%20fiberglass%20pool#contact-inquiry">Start your pool project <span aria-hidden="true">&#8594;</span></a></section>';
   if (route === 'water-testing') content += waterTestingFaq() + '<section class="faq-follow-up"><p>Ready when you are.</p><a class="button button-coral" href="/locations/">Find store hours &amp; directions <span aria-hidden="true">&#8594;</span></a></section>';
   return content;

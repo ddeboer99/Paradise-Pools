@@ -811,3 +811,14 @@ body { font-variant-emoji: text; }
 .color-grid figcaption { margin-top: 10px; font-size: 13px; font-weight: 600; }
 @media (max-width: 900px) { .color-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 480px) { .color-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
+
+/* Pump, filter and heater repair pages */
+.repair-signs { background: var(--paper); }
+.repair-list { margin: 40px 0 0; padding: 0; list-style: none; border-bottom: 1px solid var(--line); }
+.repair-list li { display: grid; grid-template-columns: .8fr 1fr 1fr; gap: 5%; padding: 24px 0; border-top: 1px solid var(--line); }
+.repair-list h3 { margin: 0; font-size: 17px; line-height: 1.4; }
+.repair-list p { margin: 0; color: #59655f; font-size: 14px; line-height: 1.7; }
+.repair-list strong { display: block; margin-bottom: 4px; color: var(--ink); font-size: 12px; }
+.repair-strip > div > p:not(.eyebrow) { margin-bottom: 0; }
+.equipment-list a, #equipment-repair p a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 740px) { .repair-list li { grid-template-columns: 1fr; gap: 12px; } }
