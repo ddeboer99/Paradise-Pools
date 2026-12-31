@@ -822,3 +822,8 @@ body { font-variant-emoji: text; }
 .repair-strip > div > p:not(.eyebrow) { margin-bottom: 0; }
 .equipment-list a, #equipment-repair p a { text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 740px) { .repair-list li { grid-template-columns: 1fr; gap: 12px; } }
+.repair-list p a, .split-note p a { text-decoration: underline; text-underline-offset: 3px; }
+.repair-list li[id] { scroll-margin-top: 110px; }
+.chemical-types-note { margin: 22px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.water-product-section.water-product-section-plain { background: var(--paper); }
+.water-help-heading .text-link { margin-top: 14px; }

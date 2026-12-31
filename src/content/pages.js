@@ -14,7 +14,7 @@ import lathamColors from "../data/latham-colors.json" with { type: "json" };
           { issue: "Green water or algae", product: "Algae Complete", image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/d75f57a6ac902f03dff37783bda41fab/algae-product-feature.png", alt: "BioGuard algae-care product visual", url: "https://bioguard.com/pool-products/algae-killing-and-prevention/" },
           { issue: "Balance and pH", product: "BioGuard Balancers", image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/b82f3ccfea543e5bff307bfbf4fee33d/balancer-product-feature.png", alt: "BioGuard water-balancing product visual", url: "https://bioguard.com/pool-products/water-balancers/" }
         ];
-        return `<section class="section water-product-section"><div class="water-help-heading"><p class="eyebrow">Test results guide product choice</p><h2>BioGuard options for common water needs.</h2><p>These are examples, not prescriptions. Bring a sample for on-site testing before choosing a product; current availability may vary by retail location.</p></div><div class="water-product-grid">${products.map((product) => `<article class="water-product-item"><a href="${product.url}" target="_blank" rel="noreferrer"><img src="${product.image}" alt="${product.alt}" loading="lazy"></a><p class="product-issue">${product.issue}</p><h3>${product.product}</h3><a class="text-link" href="${product.url}" target="_blank" rel="noreferrer">BioGuard product details <span aria-hidden="true">&#8599;&#65038;</span></a></article>`).join("")}</div></section>`;
+        return `<section class="section water-product-section water-product-section-plain"><div class="water-help-heading"><p class="eyebrow">Test results guide product choice</p><h2>BioGuard options for common water needs.</h2><p>These are examples, not prescriptions. Bring a sample for on-site testing before choosing a product; current availability may vary by retail location.</p><a class="text-link" href="/green-cloudy-pool-water/">Green or cloudy water: step by step <span aria-hidden="true">&#8594;</span></a></div><div class="water-product-grid">${products.map((product) => `<article class="water-product-item"><a href="${product.url}" target="_blank" rel="noreferrer"><img src="${product.image}" alt="${product.alt}" loading="lazy"></a><p class="product-issue">${product.issue}</p><h3>${product.product}</h3><a class="text-link" href="${product.url}" target="_blank" rel="noreferrer">BioGuard product details <span aria-hidden="true">&#8599;&#65038;</span></a></article>`).join("")}</div></section>`;
       }
 
       function waterCareVideoSection() {
@@ -225,9 +225,9 @@ export const pages = {
       render: equipmentPage
     },
     chemicals: {
-      title: "Water Care & BioGuard Pool Chemicals | Paradise Pools",
-      description: "Free in-store pool water testing, plus BioGuard and Mineral Springs chemicals in Elkhart and Granger. Help with green, cloudy or unbalanced water.",
-      eyebrow: "Water care · BioGuard dealer · Elkhart & Granger",
+      title: "Pool Chemicals in Elkhart & Granger | Paradise Pools",
+      description: "Chlorine, salt, shock, filter sand and weekly pool care from BioGuard and Mineral Springs in Elkhart and Granger, matched to your pool with a free water test.",
+      eyebrow: "Pool chemicals · BioGuard dealer · Elkhart & Granger",
       heading: "Water care,\nmade simpler.",
       intro: "BioGuard is more than a shelf of chemicals: its three-step approach pairs sanitizing, shock treatment and algae prevention. Paradise Pools carries BioGuard and Mineral Springs products to help Michiana pool owners care for their water.",
       image: cleanPhoto,
@@ -614,16 +614,23 @@ export const pages = {
       }
 
       function waterCareFaq() {
-        return faqSection("Water care questions", "Clear answers for clearer water.", "Water problems can have more than one cause. Test first, then match the next step to your pool and its equipment.", [
+        const questions = [
           { question: "Is pool water testing free?", answer: "Yes. Bring a pool water sample to a Paradise Pools retail location and our team will test it on site at no charge, then explain the results and the next step for your pool." },
           { question: "How often should I test my pool water?", answer: "BioGuard recommends testing when you open and close your pool, then every two weeks in season or at least once a month. Test again after heavy use, storms or a noticeable change in the water. Bring a sample to an Elkhart or Granger retail location for on-site testing and help interpreting the results." },
+          { question: "What chemicals does a pool need every week?", answer: "In swim season, plan on a sanitizer, a maintenance shock and an algae preventive, plus a balancer when a test calls for it. Salt pools on the Mineral Springs program use Renewal weekly. The amounts depend on your pool and the product label.", link: { href: "#weekly-care", label: "See the weekly routine" } },
+          { question: "How often should I shock my pool?", answer: "BioGuard recommends shocking as part of weekly care, and more often when the pool gets heavy use. Read the label for how long to wait before swimming." },
+          { question: "Is a saltwater pool chlorine free?", answer: "No. A salt system makes chlorine from the salt in the water. You still need to test the water and keep it balanced." },
+          { question: "What kind of salt goes in a pool?", answer: "High-purity sodium chloride made for pools. Hayward calls for salt that is more than 99% pure and Pentair for 99.8%. Both warn against rock salt and iodized salt. Check the manual for your system." },
           { question: "What should I do if my pool water turns cloudy?", answer: "Start with circulation, sanitizer and water balance, then have a sample tested. Our step-by-step guide walks through what to do next.", link: { href: "/green-cloudy-pool-water/#cloudy-pool", label: "How to clear cloudy pool water" }, image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/24362d65c32110d487a5a879addfaae4/shock-product-feature.png", imageAlt: "BioGuard Smart Shock product visual" },
           { question: "The water looks dirty. Should I add chemicals?", answer: "Leaves, grit and visible debris need physical cleaning first: empty skimmer and pump baskets, brush surfaces, and vacuum as appropriate. If the water stays hazy after circulation and cleaning, bring in a sample so the water can be tested before selecting BioGuard treatment." },
           { question: "What if the pool is green or has algae?", answer: "Clear out debris and have a sample tested before you treat. Our step-by-step guide covers algae and the BioGuard care we carry for it.", link: { href: "/green-cloudy-pool-water/#green-pool", label: "How to clear a green pool" }, image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/d75f57a6ac902f03dff37783bda41fab/algae-product-feature.png", imageAlt: "BioGuard algae-care product visual" },
           { question: "What if my pH or water balance is off?", answer: "Have the sample tested before adding a balancer. BioGuard offers products for adjusting pH and total alkalinity in either direction; the right one depends on the test results and the pool's sanitation system.", image: "https://dpbvj4a9anukr.cloudfront.net/303ea2c8-8d4b-4eaa-916a-124b41d84728/ff73366c-3241-497a-ad7a-7dc8668c5ff2/b82f3ccfea543e5bff307bfbf4fee33d/balancer-product-feature.png", imageAlt: "BioGuard water-balancing product visual" },
+          { question: "What causes scale, staining or irritation?", answer: "These can have different causes. An on-site water analysis can look at pH, minerals and related factors before you add a corrective product." },
           { question: "Can I combine pool chemicals to clear water faster?", answer: "No. Never mix pool chemicals together or combine products in a container. Use one product at a time as directed on its label, and ask the retail team to review your test results if you're unsure what to add." },
+          { question: "How should I store pool chemicals?", answer: "Keep them dry, in their original labeled containers, and locked away from children and animals. Never store or mix different products together, including two kinds of chlorine. The CDC has a full safety guide.", link: { href: "https://www.cdc.gov/healthy-swimming/toolkit/pool-chemical-safety.html", label: "CDC pool chemical safety" } },
           { question: "When should I ask for in-store help?", answer: "Bring a fresh water sample when you see a persistent color, clarity or comfort problem, or before making a major water adjustment. The Elkhart and Granger teams can test the sample on site and discuss BioGuard or Mineral Springs solutions." }
-        ]);
+        ];
+        return faqSection("Pool chemical questions", "Clear answers for clearer water.", "Water problems can have more than one cause. Test first, then match the next step to your pool and its equipment.", questions) + faqSchema(questions);
       }
 
       function equipmentFaq() {
@@ -669,6 +676,17 @@ export const pages = {
       <section class="bottom-cta"><div><p class="eyebrow">Automatic, solid or mesh</p><h2>Let's find your cover solution.</h2></div><a class="button button-dark" href="/contact/">Ask about pool covers <span aria-hidden="true">&#8594;</span></a></section>`;
   }
 
+  // Product groups follow Dan's own list: chlorine, salt, shock, sand and weekly care.
+  // BioGuard, Hayward and CDC facts were read December 30, 2026.
+  const chemicalTypes = [
+    ["chlorine", "Chlorine", "Sanitizes the water day to day. It comes as slow-dissolving tabs or sticks for steady feeding, granules that dissolve quickly, and liquid.", "BioGuard tabs, sticks or granules that suit your pool surface and how you feed it: floater, skimmer or chlorinator."],
+    ["salt", "Pool salt", "Feeds a salt system, which turns the salt into chlorine. A saltwater pool is still a chlorine pool, so it still needs testing and balancing.", "High-purity pool salt, or the Mineral Springs line for salt pools: Beginnings to start the season and Renewal each week."],
+    ["shock", "Shock", "Breaks down sweat, sunscreen and other waste that regular chlorine leaves behind. A maintenance shock keeps water clear. A stronger one helps after a problem.", "A weekly maintenance shock, or Smart Shock for cloudy water. BioGuard also makes a non-chlorine shock. Tell us if you have a vinyl liner or a salt system."],
+    ["filter-sand", "Filter sand", "Traps dirt inside a sand filter. It is not a chemical, but tired sand can leave water hazy no matter what you add.", "The grade and amount listed in your filter's manual. Would you rather not do it yourself? We <a href=\"/pool-filter-repair/\">change filter sand</a> for $265."],
+    ["balancers", "Balancers", "Bring pH, alkalinity and hardness into range, which is easier on swimmers, surfaces and equipment and helps your sanitizer work.", "The BioGuard balancer your test calls for. Please test before you buy one."],
+    ["algae-care", "Algae care", "Helps stop algae before it shows. Sanitizer and shock alone may not prevent every type.", "A weekly preventive such as BioGuard Algae Complete. Already green? Follow our <a href=\"/green-cloudy-pool-water/#green-pool\">green pool steps</a>."]
+  ];
+
   function waterCarePage() {
     return `${hero(pages.chemicals)}
       <section class="section split-section">
@@ -686,24 +704,30 @@ export const pages = {
           <a href="https://bioguard.com/bioguard-alex-professional-water-testing" target="_blank" rel="noreferrer">How ALEX water testing works <span aria-hidden="true">&#8599;&#65038;</span></a>
         </div>
       </section>
+      <section class="section repair-signs" aria-labelledby="chemical-types-title">
+        <p class="eyebrow">Pool chemicals by type</p><h2 id="chemical-types-title">What it does.<br>What to ask for.</h2>
+        <ul class="repair-list">${chemicalTypes.map(([id, name, does, ask]) => `<li id="${id}"><h3>${name}</h3><p><strong>What it does</strong>${does}</p><p><strong>What to ask for</strong>${ask}</p></li>`).join("")}</ul>
+        <p class="chemical-types-note">Not every product fits every pool, and stock can vary by store. Test first and follow the product label.</p>
+      </section>
+      <section class="feature-strip"><img src="/assets/images/elkhart-store-chemical-aisle-1448.webp" width="1448" height="1086" alt="BioGuard pool chemicals on the shelves at the Paradise Pools Elkhart store" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, free on-site water testing and the right supplies for your pool. Have a spa? We carry spa chemicals and test spa water too.</p><a class="button button-light" href="/locations/">Find store hours &amp; directions <span aria-hidden="true">&#8594;</span></a></div></section>
       <section class="section section-centered">
         <p class="eyebrow">BioGuard's three-step approach</p><h2>Clear water is a routine.</h2>
         ${serviceCards([
-          { title: "1 · Sanitize", copy: "A sanitizer helps control bacteria and algae and is the foundation of routine pool care. Match the sanitizer to your pool and equipment.", href: "https://bioguard.com/pool-products/sanitizers-to-clean-water", link: "Explore BioGuard sanitizers" },
-          { title: "2 · Shock", copy: "Shock oxidizes organic contaminants from swimmers and the environment, and can help restore clarity. Use as part of routine care, not only after a problem appears.", href: "https://bioguard.com/pool-products/shock-to-remove-contaminants", link: "Explore BioGuard shock" },
-          { title: "3 · Prevent algae", copy: "Algae control is its own step; sanitizer and shock alone may not prevent every type of growth. The right treatment depends on the algae and pool.", href: "https://bioguard.com/pool-products/algae-killing-and-prevention", link: "Explore BioGuard algae care" }
+          { title: "1 · Sanitize", copy: "A sanitizer helps control bacteria and algae and is the foundation of routine pool care. Match the sanitizer to your pool and equipment.", href: "#chlorine", link: "Chlorine options" },
+          { title: "2 · Shock", copy: "Shock oxidizes organic contaminants from swimmers and the environment, and can help restore clarity. Use as part of routine care, not only after a problem appears.", href: "#shock", link: "Shock options" },
+          { title: "3 · Prevent algae", copy: "Algae control is its own step; sanitizer and shock alone may not prevent every type of growth. The right treatment depends on the algae and pool.", href: "/green-cloudy-pool-water/#green-pool", link: "Green pool help" }
         ])}
       </section>
-      <section class="section split-section">
-        <div><p class="eyebrow">Start with what you see</p><h2>Common water problems.<br>A smarter next step.</h2><p>Color and cloudiness are clues, not a complete diagnosis. Test the water before choosing a treatment, and follow the product label for your pool type.</p></div>
+      <section class="section split-section" id="weekly-care">
+        <div><p class="eyebrow">Weekly pool care</p><h2>A little each week<br>beats a big fix.</h2><p>A steady routine is easier than clearing a green pool. These steps follow BioGuard's pool care guides for the swim season. Your label and your test results set the amounts.</p><a class="button button-dark" href="/pool-water-testing/">Start with a free water test <span aria-hidden="true">&#8594;</span></a></div>
         <div class="split-note">
-          <h3>Green water or visible algae</h3><p>Check sanitizer and water balance, then use BioGuard algae care matched to the type of growth. BioGuard offers products for prevention as well as problem algae.</p>
-          <h3>Cloudy or hazy water</h3><p>Check sanitizer, water balance and filtration. BioGuard shock helps oxidize swimmer and environmental contaminants that contribute to cloudy water.</p>
-          <h3>Scale, staining or irritation</h3><p>These can have different causes. An on-site water analysis can look at pH, minerals and related factors before you add a corrective product.</p>
-          <p>Bring a water sample to either retail location for frequent testing and a BioGuard product recommendation based on the results. Product selection depends on pool surface, sanitation system and test results.</p><a class="text-link" href="/green-cloudy-pool-water/">Green or cloudy water: step by step <span aria-hidden="true">&#8594;</span></a>
+          <h3>Test at home</h3><p>Check your water two to three times a week when the pool is in regular use.</p>
+          <h3>Keep the sanitizer steady</h3><p>Refill the feeder, floater or skimmer as the label directs, or check that your salt system is running.</p>
+          <h3>Add your maintenance shock and algae care</h3><p>BioGuard recommends both as part of the weekly routine. Add them one at a time, never together.</p>
+          <h3>Brush, vacuum and empty the baskets</h3><p>Do the walls and floor at least once a week. Products work better in a clean pool.</p>
+          <h3>Look at the filter gauge</h3><p>Clean or backwash when it reads 8 to 10 psi above normal. <a href="/pool-filter-repair/">More on pool filters</a></p>
         </div>
-      </section>
-      <section class="feature-strip"><img src="${cleanPhoto}" alt="Clear water in a Latham fiberglass pool" loading="lazy"><div><p class="eyebrow light">Bring us your water questions</p><h2>Let's get the<br>water right.</h2><p>Ask about BioGuard, Mineral Springs, free on-site water testing and the right supplies for your pool.</p><a class="button button-light" href="/locations/">Visit a retail location for more help <span aria-hidden="true">&#8594;</span></a></div></section>`;
+      </section>`;
   }
 
   function waterTestingPage() {
