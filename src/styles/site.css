@@ -186,6 +186,8 @@ h1 em, h2 em { color: var(--lime); font-weight: 500; }
 .model-compare-toggle input { width: 16px; height: 16px; accent-color: var(--coral); }
 .compare-dock { position: fixed; z-index: 12; right: 20px; bottom: 18px; left: 20px; display: flex; align-items: center; justify-content: flex-end; gap: 14px; max-width: 960px; margin: 0 auto; padding: 12px 16px; color: white; background: var(--ink-deep); box-shadow: 0 8px 28px rgba(8, 44, 59, .25); }
 .compare-dock[hidden] { display: none; }
+/* Website chat bubble: clear the comparison buttons while the dock is showing. */
+@media (max-width: 1160px) { body:has(.compare-dock:not([hidden])) .sa-widget-container { bottom: calc(var(--action-bar, 0px) + 90px + env(safe-area-inset-bottom, 0px)) !important; } }
 .compare-dock p { margin: 0 auto 0 0; color: rgba(255, 255, 255, .8); font-size: 11px; }
 .compare-dock button:disabled { cursor: not-allowed; opacity: .55; }
 .compare-clear { min-height: 38px; padding: 0 10px; color: white; border: 1px solid rgba(255, 255, 255, .35); background: transparent; cursor: pointer; font-size: 11px; }
@@ -793,6 +795,8 @@ body { font-variant-emoji: text; }
   .mobile-action-contact { background: var(--coral); }
   body { padding-bottom: calc(var(--action-bar) + env(safe-area-inset-bottom, 0px)); }
   .compare-dock { bottom: calc(var(--action-bar) + 8px + env(safe-area-inset-bottom, 0px)); }
+  /* Website chat bubble: sit above the bar so it never covers the Contact button. */
+  body:not([data-route="contact"]) .sa-widget-container { bottom: calc(var(--action-bar) + 12px + env(safe-area-inset-bottom, 0px)) !important; }
   /* Out of the way on the contact page and while someone is typing in a form. */
   body[data-route="contact"] .mobile-action-bar, body:has(input:focus, textarea:focus, select:focus) .mobile-action-bar { display: none; }
   body[data-route="contact"] { padding-bottom: 0; }
